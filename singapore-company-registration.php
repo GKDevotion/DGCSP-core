@@ -886,8 +886,6 @@ include ROOT_PATH . '/elements/header.php';
   </section>
 
   <script>
-    // Initialize AOS
-    AOS.init({ duration: 800, once: true });
 
     // Smooth Scroll Helper
     function scrollToSection(id) {

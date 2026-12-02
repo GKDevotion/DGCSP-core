@@ -463,12 +463,6 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
 
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-        // Initialize AOS Animation
-        AOS.init({
-            duration: 800,
-            once: true,
-            easing: 'ease-in-out'
-        });
 
         // Animated Counter Logic
         const counters = document.querySelectorAll('.stat-number-gold');

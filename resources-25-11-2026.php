@@ -588,11 +588,6 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
 
 <script>
     document.addEventListener("DOMContentLoaded", function () {
-        // Initialize AOS Animations
-        AOS.init({
-            duration: 800,
-            once: true
-        });
 
         // 1. Counter Animation for Stat Cards
         const counters = document.querySelectorAll('.counter');

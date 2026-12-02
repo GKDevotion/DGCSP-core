@@ -945,14 +945,6 @@ include ROOT_PATH . '/elements/header.php';
     </div>
 
     <script>
-        // Initialize AOS Animations
-        document.addEventListener('DOMContentLoaded', function() {
-            AOS.init({
-                duration: 800,
-                once: true,
-                offset: 100
-            });
-        });
 
         // Form submission handler without alert()
         function handleFormSubmit() {

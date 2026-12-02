@@ -652,13 +652,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
 
 <!-- Custom Interactive Logic -->
 <script>
-    // Initialize AOS animations
-    AOS.init({
-        duration: 800,
-        once: true,
-        offset: 100
-    });
-
+   
     // Estimator Interactive Dataset
     const programData = {
         stkitts: { minInv: "$250,000 USD", time: "4 - 6 Months", visaFree: "157 Countries", stay: "0 Days/Year" },

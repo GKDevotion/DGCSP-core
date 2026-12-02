@@ -1211,13 +1211,7 @@ include ROOT_PATH . '/elements/header.php';
     </section>
 
     <script>
-        // Initialize Animate On Scroll
-        AOS.init({
-            duration: 800,
-            once: true,
-            offset: 100
-        });
-
+        
         // Form submission handling
         document.getElementById('hkRegistrationForm').addEventListener('submit', function(e) {
             e.preventDefault();

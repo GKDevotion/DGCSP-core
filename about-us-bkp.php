@@ -810,15 +810,4 @@ include ROOT_PATH . '/elements/header.php';
     </div>
   </section>
 
-  <!-- AOS Initialization -->
-  <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      AOS.init({
-        duration: 800,
-        easing: 'ease-in-out',
-        once: true,
-        offset: 80
-      });
-    });
-  </script>
 <?php include ROOT_PATH . '/elements/footer.php'; ?>

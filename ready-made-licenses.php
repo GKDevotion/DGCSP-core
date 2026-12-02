@@ -398,20 +398,6 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
     </div>
 </section>
 
-<script>
-    document.addEventListener("DOMContentLoaded", function () {
-        // Initialize AOS cleanly
-        if (typeof AOS !== "undefined") {
-            AOS.init({
-                once: true,
-                offset: 60,
-                duration: 850,
-                easing: "ease-out-cubic"
-            });
-        }
-    });
-</script>
-
 <!-- Ready-Made License Benefits Section -->
 <section class="rml-benefits-section py-5">
     <style>

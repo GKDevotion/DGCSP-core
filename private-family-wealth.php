@@ -986,13 +986,6 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
 
 <script>
   document.addEventListener('DOMContentLoaded', function () {
-    // 1. Initialize AOS
-    if (typeof AOS !== 'undefined') {
-      AOS.init({
-        once: true,
-        offset: 80
-      });
-    }
 
     // 2. Interactive Leaf & Feature Sync (Mouse + Keyboard)
     const hotspots = document.querySelectorAll('.leaf-hotspot');

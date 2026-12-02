@@ -633,13 +633,6 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
 <!-- Dynamic JavaScript Functionality -->
 <script>
     document.addEventListener('DOMContentLoaded', function() {
-        // 1. Initialize AOS Animation Library
-        AOS.init({
-            duration: 800,
-            once: true,
-            easing: 'ease-out-cubic'
-        });
-
         // 2. Stat Counter Animation
         const counters = document.querySelectorAll('.stat-number');
         const counterObserver = new IntersectionObserver((entries, observer) => {

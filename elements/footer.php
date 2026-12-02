@@ -264,7 +264,17 @@
 
         <script>
        
-            AOS.init({ duration: 900, once: false, mirror: true });
+            document.addEventListener('DOMContentLoaded', function () {
+                if (typeof AOS !== 'undefined') {
+                AOS.init({
+                    once: false,        // Allow re-triggering on scroll up/down
+                    mirror: true,       // Animate elements out when scrolling past them upward
+                    offset: 40,
+                    duration: 600,
+                    easing: 'ease-out-cubic'
+                });
+                }
+            });
 
             if( $('.accordion-header').length > 0 ){
                 // Simple Accordion Toggle Logic

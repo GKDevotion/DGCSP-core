@@ -302,17 +302,6 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
   }
 </style>
 
-<script>
-  document.addEventListener('DOMContentLoaded', function () {
-    if (typeof AOS !== 'undefined') {
-      AOS.init({
-        once: true,
-        offset: 40
-      });
-    }
-  });
-</script>
-
 <!-- Featured Spotlight Section — Editorial Split-Stage Variation -->
 <section class="editorial-spotlight-v2 position-relative overflow-hidden py-5" aria-label="Featured Insight Spotlight">
   <!-- Slow Up-Down Floating Corner Objects -->

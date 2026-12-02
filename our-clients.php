@@ -1534,15 +1534,6 @@ $trophyImgFile = file_exists(ROOT_PATH . $imgDir . '/trophy-executive-desk.webp'
 
 <script>
   document.addEventListener('DOMContentLoaded', () => {
-    // 1. Initialize AOS safely (in case header/footer loads AOS)
-    if (typeof AOS !== 'undefined') {
-      AOS.init({
-        once: true,
-        offset: 70,
-        duration: 800,
-        easing: 'ease-out-cubic'
-      });
-    }
 
     // 2. Smooth RequestAnimationFrame Stat Counters
     const counters = document.querySelectorAll('.clients-page .counter');

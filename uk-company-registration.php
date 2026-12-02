@@ -1112,12 +1112,6 @@ include ROOT_PATH . '/elements/header.php';
     </section>
 
     <script>
-        // Initialize AOS Animations
-        AOS.init({
-            duration: 800,
-            once: true,
-            easing: 'ease-out'
-        });
 
         // Form Submit Handler
         function handleFormSubmit(event) {

@@ -1169,7 +1169,6 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
 <script src="<?= BASE_URL.BASE_FOLDER ?>/assets/js/inner-pages.js?v=<?= FILE_VERSISON ?>"></script>
 
 <script>
-    AOS.init({ duration: 800, once: true });
 
     function filterJurisdictions() {
         var query = document.getElementById('jurisdictionSearch').value.toLowerCase();

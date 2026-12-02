@@ -1112,15 +1112,6 @@ include ROOT_PATH . '/elements/header.php';
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
     <script>
-        // Initialize AOS Animations
-        document.addEventListener('DOMContentLoaded', function() {
-            AOS.init({
-                duration: 800,
-                once: true,
-                offset: 100
-            });
-            calculateCost();
-        });
 
         // Free Zone Filtering Functionality
         function filterFZ(category, btnElement) {

@@ -972,12 +972,6 @@ include ROOT_PATH . '/elements/header.php';
     </div>
 
     <script>
-        // Initialize AOS
-        AOS.init({
-            duration: 800,
-            once: true,
-            easing: 'ease-out'
-        });
 
         // Fee Calculator
         function calculateFee() {
