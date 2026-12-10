@@ -8,161 +8,137 @@ $obj    = BASE_URL . BASE_FOLDER . '/assets/images/objects';
 $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
 ?>
 
-<!-- JSON-LD Structured Data (SEO, AEO, GEO Optimization) -->
-<script type="application/ld+json">
-{
-    "@context": "https://schema.org",
-    "@type": "FinancialService",
-    "name": "Devotion Global Customer Service Provider",
-    "url": "https://www.devotionglobal.com",
-    "logo": "https://www.devotionglobal.com/assets/logo.png",
-    "description": "Devotion Global specializes in legal entity setup, Payment Service Provider (PSP) licensing, Electronic Money Institution (EMI) registration, Crypto VASP approvals, and Forex brokerage setups.",
-    "areaServed": "Global",
-    "serviceType": "Payment Solution & Financial Licensing",
-    "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Financial Services Catalog",
-    "itemListElement": [
-        {
-        "@type": "Offer",
-        "itemOffered": {
-            "@type": "Service",
-            "name": "Payment Service Provider (PSP) & EMI Licensing"
-        }
-        },
-        {
-        "@type": "Offer",
-        "itemOffered": {
-            "@type": "Service",
-            "name": "Cryptocurrency & VASP Registration"
-        }
-        },
-        {
-        "@type": "Offer",
-        "itemOffered": {
-            "@type": "Service",
-            "name": "Forex Broker Licensing (Offshore & Tier-1)"
-        }
-        }
-    ]
-    }
-}
-</script>
-
 <style>
-    :root {
-        --brand-gold: #b58932;
-        --brand-gold-hover: #9a7224;
-        --brand-dark: #1d1d1f;
-        --brand-muted: #5c5f66;
-    }
-
-    .payment-hero-section {
-        background-color: #ffffff;
-        background-image: linear-gradient(90deg, #ffffff 35%, rgba(255, 255, 255, 0) 60%), 
-                        url('<?= $img ?>/Payment-Solution-Financial-Licensing.png');
-        background-repeat: no-repeat;
-        background-position: right bottom;
-        background-size: contain;
-        min-height: 460px;
+    /* =========================================
+    New Design Template - Hero Banner Section
+    ========================================= */
+    .payment-hero-v2 {
+        background: #ebedf0;
+        min-height: 490px;
         display: flex;
         align-items: center;
+        position: relative;
         overflow: hidden;
     }
 
-    .gold-accent-line {
-        width: 65px;
-        height: 4px;
-        background-color: var(--brand-gold);
-        border-radius: 2px;
-        margin-bottom: 1.25rem;
-    }
-
-    .hero-title {
-        font-size: clamp(2.1rem, 3.8vw, 3.1rem);
+    .hero-v2-title {
+        font-size: clamp(2.1rem, 3.8vw, 3.15rem);
         font-weight: 800;
         line-height: 1.15;
-        color: var(--brand-dark);
+        color: var(--brand-dark, #1d1d1f);
         letter-spacing: -0.02em;
     }
 
-    .hero-title span {
-        color: var(--brand-gold);
+    .hero-v2-title span {
+        color: var(--brand-gold, #b58932);
         display: block;
     }
 
-    .hero-description {
-        font-size: 1.05rem;
+    .hero-v2-desc {
+        font-size: 1.02rem;
         line-height: 1.65;
-        color: var(--brand-muted);
+        color: var(--brand-muted, #5c5f66);
         max-width: 490px;
     }
 
-    .btn-gold {
-        background-color: var(--brand-gold);
-        border-color: var(--brand-gold);
+    .btn-consultation {
+        background-color: var(--brand-gold, #b58932);
+        border: 1px solid var(--brand-gold, #b58932);
         color: #ffffff;
         font-weight: 600;
-        padding: 0.75rem 1.75rem;
-        border-radius: 6px;
-        transition: all 0.3s ease;
+        font-size: 0.95rem;
+        padding: 0.72rem 1.75rem;
+        border-radius: 3px;
         display: inline-flex;
         align-items: center;
         gap: 0.5rem;
+        text-decoration: none;
+        transition: all 0.3s ease;
     }
 
-    .btn-gold:hover,
-    .btn-gold:focus {
-        background-color: var(--brand-gold-hover);
-        border-color: var(--brand-gold-hover);
+    .btn-consultation:hover,
+    .btn-consultation:focus {
+        background-color: #9a7224;
+        border-color: #9a7224;
         color: #ffffff;
         transform: translateY(-2px);
-        box-shadow: 0 8px 20px rgba(181, 137, 50, 0.25);
+        box-shadow: 0 10px 22px rgba(181, 137, 50, 0.25);
     }
 
-    .btn-gold svg {
-        transition: transform 0.3s ease;
+    /* Right 3D Illustration Blend & Float */
+    .payment-solution-license{
+        background-color: #ebedf0;
     }
 
-    .btn-gold:hover svg {
-        transform: translateX(4px);
+    .hero-v2-visual {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: transparent;
+    }
+
+    .hero-v2-visual img {
+        max-width: 100%;
+        height: auto;
+        mix-blend-mode: multiply;
+        /* animation: heroFloat 5.5s ease-in-out infinite; */
+        background: transparent;
+        mix-blend-mode: multiply;
+    }
+
+    @keyframes heroFloat {
+        0%, 100% {
+            transform: translateY(0px);
+        }
+        50% {
+            transform: translateY(-10px);
+        }
     }
 
     @media (max-width: 991.98px) {
-        .payment-hero-section {
-            background-image: none;
+        .payment-hero-v2 {
             min-height: auto;
+            padding-top: 3.5rem;
+            padding-bottom: 3.5rem;
         }
 
-        .hero-description {
+        .hero-v2-desc {
             max-width: 100%;
+        }
+
+        .hero-v2-visual img {
+            max-width: 460px;
         }
     }
 </style>
 
-<section class="payment-hero-section py-5">
-    <div class="container">
-        <div class="row align-items-center">
-            <div class="col-lg-6" data-aos="fade-right" data-aos-duration="800">
-                <div class="gold-accent-line"></div>
-                <h1 class="hero-title mb-3">
+<section class="payment-hero-v2 py-5">
+    <div class="container py-lg-3">
+        <div class="row align-items-center g-4 g-lg-5">
+            <!-- Left Text Content -->
+            <div class="col-lg-6" data-aos="fade-right" data-aos-duration="850">
+                <h1 class="hero-v2-title mb-3">
                     Payment Solution &amp;
                     <span>Financial Licensing</span>
                 </h1>
-                <p class="hero-description mb-4">
+
+                <p class="hero-v2-desc mb-4">
                     Devotion Global Customer Service Provider authorizes fintech companies, PSPs, Electronic Money Institutions (EMIs), Crypto exchanges, and Forex brokerages with global regulatory licenses.
                 </p>
-                <a href="#license-types" class="btn btn-gold">
-                    Explore License Types
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="5" y1="12" x2="19" y2="12"></line>
-                        <polyline points="12 5 19 12 12 19"></polyline>
-                    </svg>
+
+                <a href="#contact" class="btn-consultation">
+                    Request Consultation
                 </a>
             </div>
 
-            <div class="col-lg-6 d-lg-none mt-4 text-center" data-aos="fade-up" data-aos-duration="800">
-                <img src="Payment-Solution-Financial-Licensing.png" alt="Payment Solution and Financial Licensing" class="img-fluid">
+            <!-- Right 3D Shield & Fintech Illustration -->
+            <div class="col-lg-6 text-center payment-solution-license" data-aos="fade-left" data-aos-duration="850">
+                <div class="hero-v2-visual">
+                    <img src="<?= $img; ?>/payment-solution-license-hero-banner.png" 
+                         alt="Payment Solution and Financial Licensing" 
+                         class="img-fluid">
+                </div>
             </div>
         </div>
     </div>
@@ -170,473 +146,411 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
 
 <style>
     /* =========================================
-    About Licensing Section
+    About Licensing V2 - Scattered 3D Ecosystem
     ========================================= */
-    .about-licensing-section {
-        background-color: #f7f7f7;
+    .about-licensing-v2 {
+        background-color: #ffffff;
+        position: relative;
         overflow: hidden;
     }
 
-    .about-badge {
-        display: inline-block;
-        background-color: var(--brand-gold, #b58932);
-        color: #ffffff;
-        font-size: 0.78rem;
-        font-weight: 600;
-        padding: 0.35rem 1rem;
-        border-radius: 50px;
-        letter-spacing: 0.03em;
-    }
-
-    .about-title {
-        font-size: clamp(1.85rem, 3vw, 2.5rem);
+    .about-v2-title {
+        font-size: clamp(1.9rem, 3.2vw, 2.6rem);
         font-weight: 800;
-        line-height: 1.2;
+        line-height: 1.22;
         color: var(--brand-dark, #1d1d1f);
+        letter-spacing: -0.02em;
     }
 
-    .about-title span {
-        color: var(--brand-gold, #b58932);
-        display: block;
-    }
-
-    .about-description {
-        font-size: 0.98rem;
-        line-height: 1.7;
+    .about-v2-desc {
+        font-size: 1rem;
+        line-height: 1.75;
         color: var(--brand-muted, #5c5f66);
     }
 
-    /* =========================================
-    Left Composite Graphic (Part-Wise AOS)
-    ========================================= */
-    .licensing-visual-wrapper {
+    /* Left Interactive 3D Icon Canvas */
+    .ecosystem-canvas {
         position: relative;
         width: 100%;
         max-width: 560px;
-        min-height: 440px;
+        height: 440px;
         margin: 0 auto;
+    }
+
+    .eco-item {
+        position: absolute;
         display: flex;
+        flex-direction: column;
         align-items: center;
-        justify-content: center;
+        text-align: center;
+        transition: transform 0.35s ease;
     }
 
-    /* Center Skewed Frame */
-    .visual-center-frame {
-        position: relative;
-        width: 240px;
-        height: 360px;
-        z-index: 2;
+    .eco-item img {
+        width: 90px;
+        height: 90px;
+        object-fit: contain;
+        mix-blend-mode: multiply;
+        transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
     }
 
-    /* Decorative Gold Geometric Accents */
-    .visual-gold-shape-top {
-        position: absolute;
-        top: -12px;
-        right: 26px;
-        width: 75px;
-        height: 24px;
-        background-color: var(--brand-gold, #b58932);
-        transform: skewY(-10deg);
-        border-radius: 4px;
-        z-index: 1;
+    .eco-item:hover img {
+        transform: scale(1.12) translateY(-5px);
     }
 
-    .visual-gold-shape-bottom {
-        position: absolute;
-        bottom: -10px;
-        left: -14px;
-        width: 160px;
-        height: 180px;
-        background-color: var(--brand-gold, #b58932);
-        transform: skewY(-10deg);
-        border-radius: 12px;
-        z-index: 1;
-    }
-
-    .visual-gold-outline {
-        position: absolute;
-        inset: -6px 8px 4px -8px;
-        border: 1.5px solid var(--brand-gold, #b58932);
-        transform: skewY(-10deg);
-        border-radius: 16px;
-        z-index: 3;
-        pointer-events: none;
-    }
-
-    .visual-image-mask {
-        position: relative;
-        width: 100%;
-        height: 100%;
-        border-radius: 16px;
-        overflow: hidden;
-        transform: skewY(-10deg);
-        box-shadow: 0 20px 45px rgba(0, 0, 0, 0.14);
-        z-index: 2;
-        background-color: #162231;
-    }
-
-    .visual-image-mask img {
-        width: 100%;
-        height: 125%;
-        object-fit: cover;
-        object-position: center;
-        transform: skewY(10deg) translateY(-10%);
-    }
-
-    /* 4 Floating Cards */
-    .visual-floating-card {
-        position: absolute;
-        width: 240px;
-        background: #fcfaf7;
-        border: 1px solid #f0ebe1;
-        border-radius: 16px;
-        padding: 0.9rem 1rem;
-        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
-        z-index: 4;
-        display: flex;
-        align-items: flex-start;
-        gap: 0.7rem;
-        text-align: left;
-        transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
-
-    .visual-floating-card:hover {
-        transform: translateY(-4px);
-        box-shadow: 0 16px 35px rgba(181, 137, 50, 0.14);
-    }
-
-    .visual-floating-card::after {
-        content: "";
-        position: absolute;
-        right: 10px;
-        top: 22%;
-        bottom: 22%;
-        width: 2px;
-        background-color: var(--brand-gold, #b58932);
-        border-radius: 2px;
-        opacity: 0.75;
-    }
-
-    .v-card-icon {
-        width: 40px;
-        height: 40px;
-        border-radius: 10px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        flex-shrink: 0;
-        color: #ffffff;
-        font-size: 1.15rem;
-    }
-
-    .v-card-icon.gold {
-        background-color: var(--brand-gold, #b58932);
-    }
-
-    .v-card-icon.navy {
-        background-color: #132232;
-    }
-
-    .v-card-content h6 {
-        font-size: 0.85rem;
-        font-weight: 700;
-        color: var(--brand-dark, #1d1d1f);
-        margin-bottom: 0.25rem;
-        line-height: 1.25;
-    }
-
-    .v-card-content p {
-        font-size: 0.72rem;
-        line-height: 1.4;
+    .eco-label {
+        font-size: 0.92rem;
+        font-weight: 500;
         color: var(--brand-muted, #5c5f66);
+        line-height: 1.35;
+        white-space: nowrap;
+    }
+
+    .eco-label.gold {
+        color: var(--brand-gold, #b58932);
+        font-weight: 600;
+    }
+
+    /* 1. Top-Left Gold Tag */
+    .eco-tag-top-left {
+        top: 38px;
+        left: 24px;
+        animation: ecoFloatA 5.5s ease-in-out infinite;
+    }
+
+    /* 2. Regulatory Filing (Top Center) */
+    .eco-filing {
+        top: 6px;
+        left: 195px;
+        animation: ecoFloatB 6s ease-in-out infinite;
+    }
+
+    .eco-filing .eco-label {
+        position: absolute;
+        top: -25px;
+        left: 125px;
+        font-size: 1.2rem;
+    }
+
+    /* 3. Corporate Structuring (Mid Left) */
+    .eco-corporate {
+        top: 108px;
+        left: 12px;
+        animation: ecoFloatB 5.8s ease-in-out infinite;
+    }
+
+    .eco-corporate .eco-label {
+        margin-top: 0.65rem;
+        font-size: 1.08rem;
+    }
+
+    /* 4. PCI-DSS Compliance Guidance (Center) */
+    .eco-pci {
+        top: 155px;
+        left: 265px;
+        animation: ecoFloatA 6.2s ease-in-out infinite;
+    }
+
+    .eco-pci .eco-label {
+        position: absolute;
+        top: 16px;
+        left: 94px;
+    }
+
+    /* 5. Hierarchy / Org Node (Mid Right - Bootstrap Icon) */
+    .eco-hierarchy {
+        top: 50px;
+        right: 80px;
+        animation: ecoFloatA 5.4s ease-in-out infinite;
+    }
+
+    .eco-hierarchy-box {
+        width: 76px;
+        height: 76px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2.9rem;
+        color: #162b44;
+        filter: drop-shadow(0 6px 12px rgba(181, 137, 50, 0.25));
+        transition: transform 0.35s ease;
+    }
+
+    .eco-hierarchy:hover .eco-hierarchy-box {
+        transform: scale(1.1);
+        color: var(--brand-gold, #b58932);
+    }
+
+    /* 6. Correspondent Bank (Bottom Left) */
+    .eco-bank {
+        bottom: 22px;
+        left: 95px;
+        animation: ecoFloatA 6.4s ease-in-out infinite;
+    }
+
+    .eco-bank .eco-label {
+        margin-top: 0.55rem;
+        font-size: 1.05rem;
+    }
+
+    /* 7. Physical Substance (Bottom Center-Right) */
+    .eco-substance {
+        bottom: 75px;
+        left: 320px;
+        animation: ecoFloatB 5.6s ease-in-out infinite;
+    }
+
+    .eco-substance .eco-label {
+        position: absolute;
+        top: 14px;
+        left: 92px;
+    }
+
+    @keyframes ecoFloatA {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-7px); }
+    }
+
+    @keyframes ecoFloatB {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(7px); }
+    }
+
+    /* Responsive Grid Fallback for Tablet & Mobile */
+    @media (max-width: 1199.98px) {
+        .ecosystem-canvas {
+            transform: scale(0.9);
+            transform-origin: center center;
+        }
+    }
+
+    @media (max-width: 767.98px) {
+        .ecosystem-canvas {
+            height: auto;
+            transform: none;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.25rem;
+        }
+
+        .eco-tag-top-left {
+            grid-column: 1 / -1;
+            position: relative;
+            top: auto;
+            left: auto;
+            animation: none;
+        }
+
+        .eco-item {
+            position: relative;
+            top: auto !important;
+            bottom: auto !important;
+            left: auto !important;
+            right: auto !important;
+            background: #fcfaf7;
+            border: 1px solid #f0e8d8;
+            border-radius: 14px;
+            padding: 1rem 0.75rem;
+            animation: none;
+        }
+
+        .eco-item img {
+            width: 66px;
+            height: 66px;
+        }
+
+        .eco-item .eco-label {
+            position: static !important;
+            margin-top: 0.6rem !important;
+            font-size: 0.88rem !important;
+            white-space: normal;
+        }
+    }
+</style>
+
+<section class="about-licensing-v2 py-5">
+    <div class="container py-lg-4">
+        <div class="row align-items-center g-5">
+            <!-- Left Side: Child Images Ecosystem with AOS -->
+            <div class="col-lg-6">
+                <div class="ecosystem-canvas">
+                    <!-- Top Left Subtitle -->
+                    <div class="eco-tag-top-left" data-aos="fade-down" data-aos-delay="100">
+                        <span class="eco-label gold">Payment Solution License</span>
+                    </div>
+
+                    <!-- Regulatory Filing -->
+                    <div class="eco-item eco-filing" data-aos="zoom-in" data-aos-delay="150">
+                        <img src="<?= $img; ?>/regular-filing.png" alt="Regulatory filing">
+                        <span class="eco-label">Regulatory filing</span>
+                    </div>
+
+                    <!-- Corporate Structuring -->
+                    <div class="eco-item eco-corporate" data-aos="fade-right" data-aos-delay="220">
+                        <img src="<?= $img; ?>/corporate-structuring.png" alt="Corporate structuring">
+                        <span class="eco-label">Corporate structuring</span>
+                    </div>
+
+                    <!-- Governance Structure Node -->
+                    <div class="eco-item eco-hierarchy" data-aos="fade-left" data-aos-delay="280">
+                        <!-- <div class="eco-hierarchy-box">
+                            <i class="bi bi-diagram-3-fill"></i>
+                        </div> -->
+                        <img src="<?= $img; ?>/multi-level-group.png" alt="Regulatory filing">
+                    </div>
+
+                    <!-- PCI-DSS Compliance Guidance -->
+                    <div class="eco-item eco-pci" data-aos="zoom-in" data-aos-delay="340">
+                        <img src="<?= $img; ?>/pci-dss-guidelince.png" alt="PCI-DSS compliance guidance">
+                        <span class="eco-label gold">PCI-DSS compliance <br>guidance</span>
+                    </div>
+
+                    <!-- Physical Substance -->
+                    <div class="eco-item eco-substance" data-aos="fade-left" data-aos-delay="400">
+                        <img src="<?= $img; ?>/physical-substane.png" alt="Physical substance">
+                        <span class="eco-label">Physical substance</span>
+                    </div>
+
+                    <!-- Correspondent Bank -->
+                    <div class="eco-item eco-bank" data-aos="fade-up" data-aos-delay="460">
+                        <img src="<?= $img; ?>/swift-access.png" alt="Correspondent bank">
+                        <span class="eco-label gold">Correspondent bank</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Content Column -->
+            <div class="col-lg-6" data-aos="fade-left" data-aos-duration="850">
+                <h2 class="about-v2-title mb-4">
+                    What is a Payment Solution<br>
+                    License by Devotion Global?
+                </h2>
+
+                <p class="about-v2-desc mb-0">
+                    A Payment Solution License (such as a PSP, EMI, PI, or Money Transmitter License) allows companies to process online merchant transactions, issue electronic money/IBANs, provide e-wallets, and facilitate international cross-border fund transfers legally. Devotion Global delivers complete turnkey setups including corporate structuring, regulatory filing, physical substance, PCI-DSS compliance guidance, and correspondent bank integrations globally.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* =========================================
+    Key Highlights / Stats Banner Section
+    ========================================= */
+    .licensing-stats-banner {
+        background: linear-gradient(135deg, #ab7e2b 0%, #9b7021 100%);
+        color: #ffffff;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .stat-highlight-col {
+        position: relative;
+        display: flex;
+        justify-content: center;
+    }
+
+    /* Vertical Dividers Between Items on Desktop */
+    @media (min-width: 992px) {
+        .stat-highlight-col:not(:last-child)::after {
+            content: "";
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 1px;
+            height: 62px;
+            background-color: rgba(255, 255, 255, 0.35);
+        }
+    }
+
+    .stat-highlight-item {
+        text-align: left;
+        padding: 0.5rem 1rem;
+        transition: transform 0.3s ease;
+    }
+
+    .stat-highlight-item:hover {
+        transform: translateY(-4px);
+    }
+
+    .stat-highlight-title {
+        font-size: clamp(1.55rem, 2.3vw, 2.05rem);
+        font-weight: 700;
+        line-height: 1.2;
+        color: #ffffff;
+        margin-bottom: 0.45rem;
+        letter-spacing: -0.01em;
+    }
+
+    .stat-highlight-desc {
+        font-size: 0.95rem;
+        line-height: 1.45;
+        color: rgba(255, 255, 255, 0.92);
         margin-bottom: 0;
     }
 
-    /* Card Positions */
-    .v-card-top-left {
-        top: 38px;
-        left: 0;
-    }
-
-    .v-card-bottom-left {
-        bottom: 42px;
-        left: 0;
-    }
-
-    .v-card-top-right {
-        top: 28px;
-        right: 0;
-    }
-
-    .v-card-bottom-right {
-        bottom: 42px;
-        right: 0;
+    @media (max-width: 991.98px) {
+        .stat-highlight-col {
+            justify-content: flex-start;
+        }
     }
 
     @media (max-width: 575.98px) {
-        .licensing-visual-wrapper {
-            min-height: auto;
-            flex-direction: column;
-            gap: 1rem;
+        .stat-highlight-col {
+            justify-content: center;
         }
-
-        .visual-center-frame {
-            margin: 1.5rem 0;
-            height: 280px;
+        .stat-highlight-item {
+            text-align: center;
         }
-
-        .visual-floating-card {
-            position: relative;
-            top: auto;
-            bottom: auto;
-            left: auto;
-            right: auto;
-            width: 100%;
-        }
-    }
-
-    /* Feature Checklist Grid */
-    .licensing-features {
-        position: relative;
-    }
-
-    @media (min-width: 768px) {
-        .licensing-features-divider {
-            border-right: 1px solid #e5e7eb;
-        }
-    }
-
-    .feature-item {
-        display: flex;
-        align-items: center;
-        gap: 0.75rem;
-        font-weight: 600;
-        font-size: 0.92rem;
-        color: var(--brand-dark, #1d1d1f);
-    }
-
-    .feature-icon {
-        width: 28px;
-        height: 28px;
-        border-radius: 6px;
-        background-color: rgba(181, 137, 50, 0.14);
-        color: var(--brand-gold, #b58932);
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        flex-shrink: 0;
-        font-size: 0.9rem;
-    }
-
-    /* License Types Box */
-    .license-types-box {
-        border: 1px solid #e2d5b8;
-        border-radius: 14px;
-        padding: 0.65rem;
-        background-color: #ffffff;
-        box-shadow: 0 6px 24px rgba(0, 0, 0, 0.03);
-    }
-
-    .license-types-badge {
-        background-color: var(--brand-gold, #b58932);
-        color: #ffffff;
-        border-radius: 10px;
-        padding: 1rem 1.15rem;
-        display: flex;
-        align-items: center;
-        gap: 0.75rem;
-        height: 100%;
-    }
-
-    .license-types-badge i {
-        font-size: 1.5rem;
-        opacity: 0.9;
-    }
-
-    .license-types-badge span {
-        font-weight: 700;
-        font-size: 0.85rem;
-        line-height: 1.25;
-        letter-spacing: 0.04em;
-        text-transform: uppercase;
-    }
-
-    .license-pill {
-        display: flex;
-        align-items: center;
-        gap: 0.5rem;
-        border: 1px solid #eceef2;
-        border-radius: 50px;
-        padding: 0.45rem 0.9rem;
-        font-size: 0.82rem;
-        color: var(--brand-muted, #5c5f66);
-        background-color: #fcfcfd;
-        transition: all 0.25s ease;
-    }
-
-    .license-pill:hover {
-        border-color: var(--brand-gold, #b58932);
-        background-color: rgba(181, 137, 50, 0.05);
-    }
-
-    .license-pill strong {
-        color: var(--brand-dark, #1d1d1f);
-        font-weight: 700;
     }
 </style>
 
-<section class="about-licensing-section py-5">
-    <div class="container py-lg-4">
-        <div class="row align-items-center g-5">
-            <!-- Left Graphic Column (Part-Wise Scroll Animations) -->
-            <div class="col-lg-6">
-                <div class="licensing-visual-wrapper">
-
-                    <!-- Center Skewed Image Frame -->
-                    <div class="visual-center-frame" data-aos="zoom-in" data-aos-duration="800">
-                        <div class="visual-gold-shape-top" data-aos="fade-down" data-aos-delay="250"></div>
-                        <div class="visual-gold-shape-bottom" data-aos="fade-up" data-aos-delay="250"></div>
-                        <div class="visual-gold-outline"></div>
-                        <div class="visual-image-mask">
-                            <!-- Center Laptop / Dubai Skyline Photo -->
-                            <img src="<?= $img; ?>/What-is-a-Payment-Solution-License-by-Devotion-Global.png" 
-                                 alt="Payment Solution Infrastructure">
-                        </div>
-                    </div>
-
-                    <!-- Card 1: Top Left (EMI) -->
-                    <div class="visual-floating-card v-card-top-left" data-aos="fade-right" data-aos-delay="200" data-aos-duration="750">
-                        <div class="v-card-icon gold">
-                            <i class="bi bi-globe2"></i>
-                        </div>
-                        <div class="v-card-content">
-                            <h6>Electronic Money (EMI)</h6>
-                            <p>Store and transfer digital money securely.</p>
-                        </div>
-                    </div>
-
-                    <!-- Card 2: Bottom Left (PSP) -->
-                    <div class="visual-floating-card v-card-bottom-left" data-aos="fade-right" data-aos-delay="350" data-aos-duration="750">
-                        <div class="v-card-icon navy">
-                            <i class="bi bi-credit-card-2-front"></i>
-                        </div>
-                        <div class="v-card-content">
-                            <h6>Payment Service Provider (PSP)</h6>
-                            <p>Comprehensive payment solutions for your business.</p>
-                        </div>
-                    </div>
-
-                    <!-- Card 3: Top Right (MTL) -->
-                    <div class="visual-floating-card v-card-top-right" data-aos="fade-left" data-aos-delay="300" data-aos-duration="750">
-                        <div class="v-card-icon gold">
-                            <i class="bi bi-send"></i>
-                        </div>
-                        <div class="v-card-content">
-                            <h6>Money Transfer (MTL)</h6>
-                            <p>Fast, secure &amp; compliant money transfers.</p>
-                        </div>
-                    </div>
-
-                    <!-- Card 4: Bottom Right (Forex) -->
-                    <div class="visual-floating-card v-card-bottom-right" data-aos="fade-left" data-aos-delay="450" data-aos-duration="750">
-                        <div class="v-card-icon navy">
-                            <i class="bi bi-bank"></i>
-                        </div>
-                        <div class="v-card-content">
-                            <h6>Forex Broker Licensing</h6>
-                            <p>Build a forex or investment firm with confidence.</p>
-                        </div>
-                    </div>
-
+<section class="licensing-stats-banner py-5">
+    <div class="container py-lg-2">
+        <div class="row g-4 justify-content-center align-items-center">
+            <!-- Item 1 -->
+            <div class="col-sm-6 col-lg-3 stat-highlight-col" data-aos="fade-up" data-aos-delay="100" data-aos-duration="700">
+                <div class="stat-highlight-item">
+                    <h3 class="stat-highlight-title">PSP &amp; EMI</h3>
+                    <p class="stat-highlight-desc">
+                        Fintech<br>
+                        Approvals
+                    </p>
                 </div>
             </div>
 
-            <!-- Right Content Column -->
-            <div class="col-lg-6" data-aos="fade-left" data-aos-duration="850">
-                <span class="about-badge mb-3">About Licensing</span>
-
-                <h2 class="about-title mb-3">
-                    What is a Payment Solution
-                    <span>License by Devotion Global?</span>
-                </h2>
-
-                <p class="about-description mb-4">
-                    A Payment Solution License (such as a PSP, EMI, PI or Money Transmitter License) allows companies to process online merchant transactions, issue electronic money/IBANs, provide e-wallets, and facilitate international cross-border fund transfers legally. Devotion Global delivers complete turnkey setups including corporate structuring, regulatory filing, physical substance, PCI-DSS compliance guidance, and correspondent bank integrations globally.
-                </p>
-
-                <!-- Feature Checklist -->
-                <div class="row licensing-features g-3 mb-4">
-                    <div class="col-md-6 licensing-features-divider">
-                        <div class="d-flex flex-column gap-3">
-                            <div class="feature-item" data-aos="fade-up" data-aos-delay="100">
-                                <span class="feature-icon"><i class="bi bi-bank"></i></span>
-                                <span>Corporate structuring</span>
-                            </div>
-                            <div class="feature-item" data-aos="fade-up" data-aos-delay="150">
-                                <span class="feature-icon"><i class="bi bi-building-check"></i></span>
-                                <span>Physical substance</span>
-                            </div>
-                            <div class="feature-item" data-aos="fade-up" data-aos-delay="200">
-                                <span class="feature-icon"><i class="bi bi-link-45deg"></i></span>
-                                <span>Correspondent bank integrations</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6 ps-md-4">
-                        <div class="d-flex flex-column gap-3">
-                            <div class="feature-item" data-aos="fade-up" data-aos-delay="250">
-                                <span class="feature-icon"><i class="bi bi-shield-check"></i></span>
-                                <span>Regulatory filing</span>
-                            </div>
-                            <div class="feature-item" data-aos="fade-up" data-aos-delay="300">
-                                <span class="feature-icon"><i class="bi bi-lock"></i></span>
-                                <span>PCI-DSS compliance guidance</span>
-                            </div>
-                        </div>
-                    </div>
+            <!-- Item 2 -->
+            <div class="col-sm-6 col-lg-2 stat-highlight-col" data-aos="fade-up" data-aos-delay="200" data-aos-duration="700">
+                <div class="stat-highlight-item">
+                    <h3 class="stat-highlight-title">60+</h3>
+                    <p class="stat-highlight-desc">
+                        Global<br>
+                        Regulators
+                    </p>
                 </div>
             </div>
 
-            <div class="col-lg-8 m-auto mt-4 d-none" id="license-types" data-aos="fade-up" data-aos-duration="850">
-                <!-- License Types Bottom Box -->
-                <div class="license-types-box" data-aos="fade-up" data-aos-delay="350">
-                    <div class="row g-2 align-items-center">
-                        <div class="col-sm-4">
-                            <div class="license-types-badge">
-                                <i class="bi bi-layers"></i>
-                                <span>License Types</span>
-                            </div>
-                        </div>
-                        <div class="col-sm-8">
-                            <div class="row g-2">
-                                <div class="col-md-6">
-                                    <div class="license-pill">
-                                        <strong>PSP</strong>
-                                        <span>Payment Service Provider</span>
-                                    </div>
-                                </div>
-                                <div class="col-md-6">
-                                    <div class="license-pill">
-                                        <strong>EMI</strong>
-                                        <span>Electronic Money Institution</span>
-                                    </div>
-                                </div>
-                                <div class="col-md-6">
-                                    <div class="license-pill">
-                                        <strong>PI</strong>
-                                        <span>Payment Institution</span>
-                                    </div>
-                                </div>
-                                <div class="col-md-6">
-                                    <div class="license-pill">
-                                        <strong>MTL</strong>
-                                        <span>Money Transmitter License</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+            <!-- Item 3 -->
+            <div class="col-sm-6 col-lg-4 stat-highlight-col" data-aos="fade-up" data-aos-delay="300" data-aos-duration="700">
+                <div class="stat-highlight-item">
+                    <h3 class="stat-highlight-title">IBAN &amp; Clearing</h3>
+                    <p class="stat-highlight-desc">
+                        Banking<br>
+                        Integrations
+                    </p>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="col-sm-6 col-lg-3 stat-highlight-col" data-aos="fade-up" data-aos-delay="400" data-aos-duration="700">
+                <div class="stat-highlight-item">
+                    <h3 class="stat-highlight-title">PCI &amp; AML</h3>
+                    <p class="stat-highlight-desc">
+                        Turnkey<br>
+                        Compliance
+                    </p>
                 </div>
             </div>
         </div>
@@ -645,605 +559,345 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
 
 <style>
     /* =========================================
-    Our Services - Fintech Licensing Section
+    Payment Solution & Fintech Licensing V2
     ========================================= */
-    .fintech-services-section {
+    .fintech-licensing-v2 {
+        background-color: #eaecf1;
         position: relative;
-        background-color: #ffffff;
-        background-image: url('<?= $img; ?>/Payment-Solution-Fintech-Licensing.png');
-        background-repeat: no-repeat;
-        background-position: right bottom;
-        background-size: 46% auto;
         overflow: hidden;
     }
 
-    .services-badge {
-        display: inline-block;
-        background-color: var(--brand-gold, #b58932);
-        color: #ffffff;
-        font-size: 0.78rem;
-        font-weight: 600;
-        padding: 0.35rem 1.05rem;
-        border-radius: 50px;
-        letter-spacing: 0.03em;
-    }
-
-    .services-title {
-        font-size: clamp(1.9rem, 3.1vw, 2.55rem);
+    .fl-v2-title {
+        font-size: clamp(1.9rem, 3.2vw, 2.55rem);
         font-weight: 800;
-        line-height: 1.18;
-        color: var(--brand-dark, #1d1d1f);
+        color: #0b0c10;
         letter-spacing: -0.02em;
     }
 
-    .services-title span {
-        color: var(--brand-gold, #b58932);
-        display: block;
-    }
-
-    .services-subtitle {
+    .fl-v2-subtitle {
         font-size: 0.96rem;
         line-height: 1.65;
-        color: var(--brand-muted, #5c5f66);
+        color: #6b707b;
+        max-width: 470px;
+        margin: 0 auto;
     }
 
-    /* Service Cards */
-    .fintech-service-card {
+    /* Card Wrapper with Top Overlap Space */
+    .fl-v2-card-col {
+        padding-top: 48px;
+    }
+
+    .fl-v2-card {
         position: relative;
-        background: rgba(255, 255, 255, 0.96);
-        backdrop-filter: blur(6px);
-        border: 1px solid #e7d9bc;
+        background-color: #ffffff;
+        border: 1px solid #e1e4ea;
         border-radius: 16px;
-        padding: 1.75rem 1.5rem 1.6rem;
+        padding: 4.5rem 1.65rem 2.1rem;
         height: 100%;
         display: flex;
-        align-items: flex-start;
-        gap: 1.15rem;
-        overflow: hidden;
-        transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
-        box-shadow: 0 10px 28px rgba(0, 0, 0, 0.03);
+        flex-direction: column;
+        transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+        box-shadow: 0 8px 24px rgba(15, 23, 42, 0.03);
     }
 
-    .fintech-service-card::before {
-        content: "";
-        position: absolute;
-        bottom: 0;
-        left: 0;
-        width: 0%;
-        height: 3px;
-        background: linear-gradient(90deg, var(--brand-gold, #b58932), #d9b05b);
-        transition: width 0.4s ease;
-    }
-
-    .fintech-service-card:hover {
-        transform: translateY(-6px);
+    .fl-v2-card:hover {
+        transform: translateY(-8px);
         border-color: var(--brand-gold, #b58932);
-        box-shadow: 0 18px 40px rgba(181, 137, 50, 0.14);
+        box-shadow: 0 20px 42px rgba(181, 137, 50, 0.14);
     }
 
-    .fintech-service-card:hover::before {
-        width: 100%;
-    }
-
-    /* Top-Right Angled Number Badge */
-    .service-number-tag {
+    /* Top-Left Overlapping 3D Icon */
+    .fl-v2-icon-wrap {
         position: absolute;
-        top: 0;
-        right: 0;
-        background-color: var(--brand-gold, #b58932);
-        color: #ffffff;
-        font-size: 0.82rem;
-        font-weight: 700;
-        padding: 0.35rem 1rem 0.4rem 1.25rem;
-        border-bottom-left-radius: 16px;
-        letter-spacing: 0.04em;
-        transition: background-color 0.3s ease, padding-right 0.3s ease;
-    }
-
-    .fintech-service-card:hover .service-number-tag {
-        background-color: #9a7224;
-        padding-right: 1.2rem;
-    }
-
-    /* Animated Icon Container */
-    .service-icon-box {
-        width: 54px;
-        height: 54px;
-        border-radius: 12px;
-        background-color: #fbf7ef;
-        border: 1px solid #efe3ca;
-        color: var(--brand-gold, #b58932);
+        top: -65px;
+        left: 25px;
+        width: 120px;
+        height: 120px;
         display: flex;
         align-items: center;
-        justify-content: center;
-        flex-shrink: 0;
-        font-size: 1.5rem;
-        transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        justify-content: flex-start;
+        transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+        pointer-events: none;
     }
 
-    .fintech-service-card:hover .service-icon-box {
-        background-color: var(--brand-gold, #b58932);
-        color: #ffffff;
-        border-color: var(--brand-gold, #b58932);
-        transform: scale(1.08) rotate(-5deg);
-        box-shadow: 0 8px 18px rgba(181, 137, 50, 0.28);
+    .fl-v2-icon-wrap img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        mix-blend-mode: multiply;
     }
 
-    .service-card-body h5 {
-        font-size: 1.05rem;
+    .fl-v2-card:hover .fl-v2-icon-wrap {
+        transform: translateY(-7px) scale(1.06);
+    }
+
+    .fl-v2-card h4 {
+        font-size: 1.25rem;
         font-weight: 700;
         line-height: 1.32;
-        color: var(--brand-dark, #1d1d1f);
-        margin-bottom: 0.55rem;
-        padding-right: 2.2rem;
+        color: #111318;
+        margin-bottom: 1rem;
+        transition: color 0.3s ease;
     }
 
-    .service-card-body p {
-        font-size: 0.86rem;
+    .fl-v2-card:hover h4 {
+        color: var(--brand-gold, #b58932);
+    }
+
+    /* Gold Horizontal Divider */
+    .fl-v2-divider {
+        width: 68px;
+        height: 2px;
+        background-color: var(--brand-gold, #b58932);
+        border-radius: 2px;
+        margin-bottom: 1.15rem;
+        transition: width 0.35s ease;
+    }
+
+    .fl-v2-card:hover .fl-v2-divider {
+        width: 96px;
+    }
+
+    .fl-v2-card p {
+        font-size: 0.88rem;
+        line-height: 1.65;
+        color: #4f545e;
+        margin-bottom: 0;
+    }
+</style>
+
+<section class="fintech-licensing-v2 py-5">
+    <div class="container py-lg-4">
+        <!-- Section Header -->
+        <div class="text-center mb-4 mb-lg-5" data-aos="fade-down" data-aos-duration="750">
+            <h2 class="fl-v2-title mb-3">Payment Solution &amp; Fintech Licensing</h2>
+            <p class="fl-v2-subtitle">
+                Legal infrastructure tailored for payment gateways, money remitters, and digital banks.
+            </p>
+        </div>
+
+        <!-- 4-Column Cards Grid -->
+        <div class="row g-4 align-items-stretch">
+            <!-- Card 1: PSP -->
+            <div class="col-md-6 col-lg-3 fl-v2-card-col" data-aos="fade-up" data-aos-delay="100" data-aos-duration="800">
+                <div class="fl-v2-card">
+                    <div class="fl-v2-icon-wrap">
+                        <img src="<?= $img; ?>/payment-service-provider.png" alt="Payment Service Provider (PSP)">
+                    </div>
+                    <h4>Payment Service<br>Provider (PSP)</h4>
+                    <div class="fl-v2-divider"></div>
+                    <p>
+                        Process credit card transactions and alternative payment methods (APMs) for high-risk and low-risk merchant accounts globally.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 2: EMI -->
+            <div class="col-md-6 col-lg-3 fl-v2-card-col" data-aos="fade-up" data-aos-delay="220" data-aos-duration="800">
+                <div class="fl-v2-card">
+                    <div class="fl-v2-icon-wrap">
+                        <img src="<?= $img; ?>/electronic-money-institution.png" alt="Electronic Money Institution (EMI)">
+                    </div>
+                    <h4>Electronic Money<br>Institution (EMI)</h4>
+                    <div class="fl-v2-divider"></div>
+                    <p>
+                        Issue e-money, create multi-currency virtual IBANs, offer prepaid cards, and operate digital wallet accounts for retail and business clients.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 3: PI -->
+            <div class="col-md-6 col-lg-3 fl-v2-card-col" data-aos="fade-up" data-aos-delay="340" data-aos-duration="800">
+                <div class="fl-v2-card">
+                    <div class="fl-v2-icon-wrap">
+                        <img src="<?= $img; ?>/payment-institution.png" alt="Payment Institution (PI)">
+                    </div>
+                    <h4>Payment<br>Institution (PI)</h4>
+                    <div class="fl-v2-divider"></div>
+                    <p>
+                        Authorize money remittance, direct debits, credit transfers, and account information services (Open Banking / PSD2 standard).
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 4: MTL -->
+            <div class="col-md-6 col-lg-3 fl-v2-card-col" data-aos="fade-up" data-aos-delay="460" data-aos-duration="800">
+                <div class="fl-v2-card">
+                    <div class="fl-v2-icon-wrap">
+                        <img src="<?= $img; ?>/money-transmitter-license.png" alt="Money Transmitter License (MTL)">
+                    </div>
+                    <h4>Money Transmitter<br>License (MTL)</h4>
+                    <div class="fl-v2-divider"></div>
+                    <p>
+                        Secure regulatory permission for cross-border money transfers, peer-to-peer payout solutions, and currency conversion operations.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<style>
+    /* =========================================
+    Cryptocurrency & VASP Licensing V2 Section
+    ========================================= */
+    .crypto-vasp-v2 {
+        position: relative;
+        background-color: #ffffff;
+        overflow: hidden;
+    }
+
+    .vasp-v2-title {
+        font-size: clamp(1.9rem, 3.1vw, 2.55rem);
+        font-weight: 800;
+        color: #0b0c10;
+        letter-spacing: -0.02em;
+    }
+
+    .vasp-v2-subtitle {
+        font-size: 1.02rem;
         line-height: 1.6;
-        color: var(--brand-muted, #5c5f66);
+        color: #6b707b;
+        max-width: 520px;
+    }
+
+    /* 3 Feature Sub-Columns */
+    .vasp-feature-block {
+        height: 100%;
+        padding-right: 0.35rem;
+        transition: transform 0.3s ease;
+    }
+
+    .vasp-feature-block:hover {
+        transform: translateY(-4px);
+    }
+
+    .vasp-feature-block h5 {
+        font-size: 0.96rem;
+        font-weight: 700;
+        line-height: 1.38;
+        color: #111318;
+        margin-bottom: 0.6rem;
+        transition: color 0.3s ease;
+    }
+
+    .vasp-feature-block:hover h5 {
+        color: var(--brand-gold, #b58932);
+    }
+
+    .vasp-feature-block p {
+        font-size: 0.84rem;
+        line-height: 1.65;
+        color: #6b707b;
         margin-bottom: 0;
     }
 
-    @media (max-width: 1199.98px) {
-        .fintech-services-section {
-            background-size: 55% auto;
+    /* Right Side Image Container (Full Laptop + Shield + Clipboard Visible) */
+    .vasp-visual-col {
+        position: relative;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+    }
+
+    .vasp-visual-wrap {
+        position: relative;
+        width: 100%;
+    }
+
+    .vasp-visual-wrap::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        background: linear-gradient(90deg, #ffffff 0%, rgba(255, 255, 255, 0) 100%);
+        z-index: 2;
+        pointer-events: none;
+    }
+
+    .vasp-visual-wrap img {
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: contain;
+        transition: transform 0.5s ease;
+    }
+
+    .vasp-visual-wrap:hover img {
+        transform: scale(1.02);
+    }
+
+    @media (min-width: 992px) {
+        .vasp-visual-wrap {
+            width: 112%;
+            margin-right: -45%;
         }
     }
 
     @media (max-width: 991.98px) {
-        .fintech-services-section {
-            background-image: linear-gradient(rgba(255, 255, 255, 0.92), rgba(255, 255, 255, 0.92)),
-                              url('<?= $img; ?>/Payment-Solution-Fintech-Licensing.png');
-            background-size: cover;
-            background-position: right center;
+        .vasp-v2-subtitle {
+            max-width: 100%;
         }
-    }
-</style>
 
-<section class="fintech-services-section py-5">
-    <div class="container py-lg-5">
-        <div class="row align-items-start g-4 g-xl-5">
-            <!-- Left Heading Column -->
-            <div class="col-lg-4" data-aos="fade-right" data-aos-duration="800">
-                <span class="services-badge mb-3">Our Services</span>
-                <h2 class="services-title mb-3">
-                    Payment Solution &amp;
-                    <span>Fintech Licensing</span>
-                </h2>
-                <p class="services-subtitle mb-0">
-                    Legal infrastructure tailored for payment gateways, money remitters, and digital banks.
-                </p>
-            </div>
-
-            <!-- Right 2x2 Cards Grid -->
-            <div class="col-lg-8">
-                <div class="row g-4">
-                    <!-- Card 01 -->
-                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="100" data-aos-duration="750">
-                        <div class="fintech-service-card">
-                            <span class="service-number-tag">01</span>
-                            <div class="service-icon-box">
-                                <i class="bi bi-credit-card-2-front"></i>
-                            </div>
-                            <div class="service-card-body">
-                                <h5>Payment Service Provider (PSP)</h5>
-                                <p>
-                                    Process credit card transactions and alternative payment methods (APMs) for high-risk and low-risk merchant accounts globally.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Card 02 -->
-                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="200" data-aos-duration="750">
-                        <div class="fintech-service-card">
-                            <span class="service-number-tag">02</span>
-                            <div class="service-icon-box">
-                                <i class="bi bi-wallet2"></i>
-                            </div>
-                            <div class="service-card-body">
-                                <h5>Electronic Money Institution (EMI)</h5>
-                                <p>
-                                    Issue e-money, create multi-currency virtual IBANs, offer prepaid cards, and operate digital wallet accounts for retail and business clients.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Card 03 -->
-                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="300" data-aos-duration="750">
-                        <div class="fintech-service-card">
-                            <span class="service-number-tag">03</span>
-                            <div class="service-icon-box">
-                                <i class="bi bi-bank"></i>
-                            </div>
-                            <div class="service-card-body">
-                                <h5>Payment Institution (PI) License</h5>
-                                <p>
-                                    Authorize money remittance, direct debits, credit transfers, and account information services (Open Banking / PSD2 standard).
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Card 04 -->
-                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="400" data-aos-duration="750">
-                        <div class="fintech-service-card">
-                            <span class="service-number-tag">04</span>
-                            <div class="service-icon-box">
-                                <i class="bi bi-file-earmark-check"></i>
-                            </div>
-                            <div class="service-card-body">
-                                <h5>Money Transmitter License (MTL)</h5>
-                                <p>
-                                    Secure regulatory permission for cross-border money transfers, peer-to-peer payout solutions, and currency conversion operations.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<style>
-    /* =========================================
-    Our Licensing Framework Section
-    ========================================= */
-    .licensing-framework-section {
-        background-color: #f7f7f7;
-        position: relative;
-        overflow: hidden;
-    }
-
-    .process-badge {
-        display: inline-block;
-        background-color: var(--brand-gold, #b58932);
-        color: #ffffff;
-        font-size: 0.78rem;
-        font-weight: 600;
-        padding: 0.35rem 1.2rem;
-        border-radius: 50px;
-        letter-spacing: 0.04em;
-    }
-
-    .framework-title {
-        font-size: clamp(1.9rem, 3.2vw, 2.6rem);
-        font-weight: 800;
-        color: var(--brand-dark, #1d1d1f);
-        letter-spacing: -0.02em;
-    }
-
-    .framework-title span {
-        color: var(--brand-gold, #b58932);
-    }
-
-    .framework-subtitle {
-        font-size: 0.96rem;
-        color: var(--brand-muted, #5c5f66);
-    }
-
-    /* Step Cards Wrapper */
-    .framework-step-col {
-        position: relative;
-    }
-
-    .framework-card {
-        position: relative;
-        border-radius: 16px;
-        overflow: hidden;
-        height: 100%;
-        display: flex;
-        flex-direction: column;
-        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
-        transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
-        border: 1px solid rgba(181, 137, 50, 0.18);
-    }
-
-    .framework-card:hover {
-        transform: translateY(-10px);
-        box-shadow: 0 22px 45px rgba(181, 137, 50, 0.2);
-    }
-
-    /* Light & Gold Card Themes */
-    .framework-card.card-light {
-        background-color: #ffffff;
-        color: var(--brand-dark, #1d1d1f);
-    }
-
-    .framework-card.card-gold {
-        background: linear-gradient(160deg, #b88c35 0%, #9c7222 100%);
-        color: #ffffff;
-    }
-
-    /* Top Image Container with Diagonal Cut */
-    .framework-card-img-wrap {
-        position: relative;
-        height: 155px;
-        width: 100%;
-        overflow: hidden;
-        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 76%);
-    }
-
-    .framework-card-img-wrap img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .framework-card:hover .framework-card-img-wrap img {
-        transform: scale(1.1);
-    }
-
-    /* Step Number Pill */
-    .framework-step-num {
-        position: absolute;
-        top: 14px;
-        left: 14px;
-        z-index: 3;
-        background-color: #ffffff;
-        color: var(--brand-gold, #b58932);
-        font-weight: 800;
-        font-size: 0.95rem;
-        padding: 0.3rem 0.72rem;
-        border-radius: 8px;
-        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
-        transition: transform 0.35s ease, background-color 0.35s ease, color 0.35s ease;
-    }
-
-    .framework-card:hover .framework-step-num {
-        transform: scale(1.08);
-    }
-
-    /* Overlapping Icon Box */
-    .framework-icon-box {
-        position: relative;
-        z-index: 4;
-        width: 48px;
-        height: 48px;
-        margin: -34px 0 0.85rem 1.35rem;
-        background-color: #ffffff;
-        border: 1.5px solid #e7d8b9;
-        border-radius: 10px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: var(--brand-gold, #b58932);
-        font-size: 1.35rem;
-        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-        transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
-    }
-
-    .framework-card:hover .framework-icon-box {
-        transform: translateY(-4px) rotate(6deg);
-    }
-
-    /* Card Content */
-    .framework-card-body {
-        padding: 0 1.35rem 1.5rem;
-        display: flex;
-        flex-direction: column;
-        flex-grow: 1;
-    }
-
-    .framework-card-body h5 {
-        font-size: 1.05rem;
-        font-weight: 700;
-        margin-bottom: 0.6rem;
-    }
-
-    .framework-card-body p {
-        font-size: 0.82rem;
-        line-height: 1.58;
-        margin-bottom: 1.15rem;
-    }
-
-    .card-light .framework-card-body p {
-        color: var(--brand-muted, #5c5f66);
-    }
-
-    .card-gold .framework-card-body p {
-        color: rgba(255, 255, 255, 0.9);
-    }
-
-    /* Checklist inside cards */
-    .framework-checklist {
-        list-style: none;
-        padding: 0;
-        margin: auto 0 0;
-        display: flex;
-        flex-direction: column;
-        gap: 0.45rem;
-    }
-
-    .framework-checklist li {
-        display: flex;
-        align-items: flex-start;
-        gap: 0.5rem;
-        font-size: 0.78rem;
-        font-weight: 600;
-        line-height: 1.35;
-    }
-
-    .card-light .framework-checklist li {
-        color: var(--brand-dark, #1d1d1f);
-    }
-
-    .card-light .framework-checklist li i {
-        color: var(--brand-gold, #b58932);
-    }
-
-    .card-gold .framework-checklist li {
-        color: #ffffff;
-    }
-
-    .card-gold .framework-checklist li i {
-        color: #ffffff;
-    }
-
-    /* Connector Arrow Between Cards */
-    .step-connector-arrow {
-        position: absolute;
-        top: 52%;
-        right: -19px;
-        transform: translateY(-50%);
-        width: 34px;
-        height: 34px;
-        border-radius: 50%;
-        background-color: var(--brand-gold, #b58932);
-        border: 3px solid #ffffff;
-        color: #ffffff;
-        /* display: flex; */
-        align-items: center;
-        justify-content: center;
-        font-size: 0.85rem;
-        z-index: 10;
-        box-shadow: 0 6px 16px rgba(181, 137, 50, 0.35);
-        animation: pulseArrow 2s infinite ease-in-out;
-        display: none;
-    }
-
-    @keyframes pulseArrow {
-        0%, 100% {
-            transform: translateY(-50%) scale(1);
-            box-shadow: 0 0 0 0 rgba(181, 137, 50, 0.45);
-        }
-        50% {
-            transform: translateY(-50%) translateX(3px) scale(1.08);
-            box-shadow: 0 0 0 8px rgba(181, 137, 50, 0);
-        }
-    }
-
-    @media (max-width: 991.98px) {
-        .step-connector-arrow {
+        .vasp-visual-wrap::before {
             display: none;
         }
     }
 </style>
 
-<section class="licensing-framework-section py-5">
+<section class="crypto-vasp-v2 py-5">
     <div class="container py-lg-4">
-        <!-- Section Header -->
-        <div class="text-center mb-5" data-aos="fade-down" data-aos-duration="750">
-            <span class="process-badge mb-2">Our Process</span>
-            <h2 class="framework-title mb-2">
-                Our Licensing <span>Framework</span>
-            </h2>
-            <p class="framework-subtitle mb-0">
-                A structured step-by-step roadmap to achieving operational compliance.
-            </p>
-        </div>
+        <div class="row align-items-center g-4 g-lg-5">
+            <!-- Left Content Column (6 Columns) -->
+            <div class="col-lg-7" data-aos="fade-right" data-aos-duration="850">
+                <h2 class="vasp-v2-title mb-2">Cryptocurrency &amp; VASP Licensing</h2>
 
-        <!-- 4-Step Process Grid -->
-        <div class="row g-4 align-items-stretch">
-            <!-- Step 01 -->
-            <div class="col-md-6 col-lg-3 framework-step-col" data-aos="fade-up" data-aos-delay="100" data-aos-duration="800">
-                <div class="framework-card card-light">
-                    <span class="framework-step-num">01</span>
-                    <div class="framework-card-img-wrap">
-                        <img src="<?= $img; ?>/Fintech-Strategy.png" alt="Fintech Strategy">
+                <p class="vasp-v2-subtitle mb-4 pb-lg-2">
+                    Regulatory frameworks for digital asset exchanges, Web3 companies, and custodians.
+                </p>
+
+                <!-- 3-Column Feature Breakdown -->
+                <div class="row g-4">
+                    <!-- Feature 1 -->
+                    <div class="col-sm-4" data-aos="fade-up" data-aos-delay="100" data-aos-duration="750">
+                        <div class="vasp-feature-block">
+                            <h5>VASP Exchange<br>Registration</h5>
+                            <p>
+                                Legal setups in Lithuania, Dubai (VARA), El Salvador, or Czech Republic for crypto-to-fiat trading platforms.
+                            </p>
+                        </div>
                     </div>
-                    <div class="framework-icon-box">
-                        <i class="bi bi-credit-card-2-front"></i>
+
+                    <!-- Feature 2 -->
+                    <div class="col-sm-4" data-aos="fade-up" data-aos-delay="220" data-aos-duration="750">
+                        <div class="vasp-feature-block">
+                            <h5>Crypto Merchant &amp; Off-Ramp</h5>
+                            <p>
+                                Integrate crypto payment gateways with card-to-crypto buying infrastructure and auto-fiat settlements.
+                            </p>
+                        </div>
                     </div>
-                    <div class="framework-card-body">
-                        <h5>Fintech Strategy</h5>
-                        <p>
-                            We review your software architecture, payment flows, business model, and target corridors to choose the proper license type.
-                        </p>
-                        <ul class="framework-checklist">
-                            <li><i class="bi bi-check-lg"></i> Software architecture review</li>
-                            <li><i class="bi bi-check-lg"></i> Payment flow analysis</li>
-                            <li><i class="bi bi-check-lg"></i> License type selection</li>
-                        </ul>
+
+                    <!-- Feature 3 -->
+                    <div class="col-sm-4" data-aos="fade-up" data-aos-delay="340" data-aos-duration="750">
+                        <div class="vasp-feature-block">
+                            <h5>Custodial Wallet<br>Licensing</h5>
+                            <p>
+                                Authorizations to securely store client digital assets with cold-storage compliance and insurance protocols.
+                            </p>
+                        </div>
                     </div>
-                </div>
-                <!-- Animated Connector -->
-                <div class="step-connector-arrow">
-                    <i class="bi bi-chevron-right"></i>
                 </div>
             </div>
 
-            <!-- Step 02 -->
-            <div class="col-md-6 col-lg-3 framework-step-col" data-aos="fade-up" data-aos-delay="250" data-aos-duration="800">
-                <div class="framework-card card-gold">
-                    <span class="framework-step-num">02</span>
-                    <div class="framework-card-img-wrap">
-                        <img src="<?= $img; ?>/Corporate-Substation.png" alt="Corporate Substation">
-                    </div>
-                    <div class="framework-icon-box">
-                        <i class="bi bi-bank"></i>
-                    </div>
-                    <div class="framework-card-body">
-                        <h5>Corporate Substation</h5>
-                        <p>
-                            Establishment of legal entities, local office space, resident compliance officers, and required share capital structures.
-                        </p>
-                        <ul class="framework-checklist">
-                            <li><i class="bi bi-check-lg"></i> Legal entity set-up</li>
-                            <li><i class="bi bi-check-lg"></i> Local office &amp; compliance officer</li>
-                            <li><i class="bi bi-check-lg"></i> Share capital structure</li>
-                        </ul>
-                    </div>
-                </div>
-                <!-- Animated Connector -->
-                <div class="step-connector-arrow">
-                    <i class="bi bi-chevron-right"></i>
-                </div>
-            </div>
-
-            <!-- Step 03 -->
-            <div class="col-md-6 col-lg-3 framework-step-col" data-aos="fade-up" data-aos-delay="400" data-aos-duration="800">
-                <div class="framework-card card-light">
-                    <span class="framework-step-num">03</span>
-                    <div class="framework-card-img-wrap">
-                        <img src="<?= $img; ?>/Filing-Policy-Build.png" alt="Filing & Policy Build">
-                    </div>
-                    <div class="framework-icon-box">
-                        <i class="bi bi-file-earmark-text"></i>
-                    </div>
-                    <div class="framework-card-body">
-                        <h5>Filing &amp; Policy Build</h5>
-                        <p>
-                            Preparing AML/CTF frameworks, business plans, security procedures, and submitting formal applications to regulators.
-                        </p>
-                        <ul class="framework-checklist">
-                            <li><i class="bi bi-check-lg"></i> AML/CTF framework</li>
-                            <li><i class="bi bi-check-lg"></i> Business plan &amp; security procedures</li>
-                            <li><i class="bi bi-check-lg"></i> Formal regulator application</li>
-                        </ul>
-                    </div>
-                </div>
-                <!-- Animated Connector -->
-                <div class="step-connector-arrow">
-                    <i class="bi bi-chevron-right"></i>
-                </div>
-            </div>
-
-            <!-- Step 04 -->
-            <div class="col-md-6 col-lg-3 framework-step-col" data-aos="fade-up" data-aos-delay="550" data-aos-duration="800">
-                <div class="framework-card card-gold">
-                    <span class="framework-step-num">04</span>
-                    <div class="framework-card-img-wrap">
-                        <img src="<?= $img; ?>/Banking-Activation.png" alt="Banking & Activation">
-                    </div>
-                    <div class="framework-icon-box">
-                        <i class="bi bi-shield-check"></i>
-                    </div>
-                    <div class="framework-card-body">
-                        <h5>Banking &amp; Activation</h5>
-                        <p>
-                            Opening central bank safeguarding accounts, acquiring network sponsorships, and integrating payment processing rails.
-                        </p>
-                        <ul class="framework-checklist">
-                            <li><i class="bi bi-check-lg"></i> Safeguarding accounts</li>
-                            <li><i class="bi bi-check-lg"></i> Network sponsorships</li>
-                            <li><i class="bi bi-check-lg"></i> Payment rails integration</li>
-                        </ul>
-                    </div>
+            <!-- Right Image Column (6 Columns - Full Image Uncropped) -->
+            <div class="col-lg-5 vasp-visual-col" data-aos="fade-left" data-aos-duration="850">
+                <div class="vasp-visual-wrap">
+                    <img src="<?= $img; ?>/VASP-Licensing-Crypto-Compliance.png" 
+                         alt="Cryptocurrency & VASP Licensing" 
+                         class="img-fluid">
                 </div>
             </div>
         </div>
@@ -1252,300 +906,627 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
 
 <style>
     /* =========================================
-    Cryptocurrency & VASP Licensing Section
+    Our Licensing Framework V2 - Tree Graph Section
     ========================================= */
-    .crypto-vasp-section {
-        background-color: #ffffff;
+    .licensing-tree-section {
+        background-color: #eceeef;
         position: relative;
         overflow: hidden;
     }
 
-    /* Pill Badge with Flanking Gold Lines */
-    .vasp-badge-wrap {
-        display: inline-flex;
-        align-items: center;
-        gap: 1rem;
-    }
-
-    .vasp-badge-line {
-        width: 55px;
-        height: 1.5px;
-        background: linear-gradient(90deg, transparent, var(--brand-gold, #b58932));
-    }
-
-    .vasp-badge-line.right {
-        background: linear-gradient(90deg, var(--brand-gold, #b58932), transparent);
-    }
-
-    .vasp-badge {
-        background-color: var(--brand-gold, #b58932);
-        color: #ffffff;
-        font-size: 0.78rem;
-        font-weight: 600;
-        padding: 0.35rem 1.25rem;
-        border-radius: 50px;
-        letter-spacing: 0.04em;
-    }
-
-    .vasp-title {
-        font-size: clamp(1.85rem, 3.2vw, 2.6rem);
+    .tree-v2-title {
+        font-size: clamp(1.9rem, 3.2vw, 2.55rem);
         font-weight: 800;
-        color: var(--brand-dark, #1d1d1f);
+        color: #0b0c10;
         letter-spacing: -0.02em;
     }
 
-    .vasp-title span {
-        color: var(--brand-gold, #b58932);
+    .tree-v2-subtitle {
+        font-size: 0.98rem;
+        line-height: 1.6;
+        color: #6b707b;
+        max-width: 390px;
     }
 
-    .vasp-subtitle {
-        font-size: 0.96rem;
-        line-height: 1.65;
-        color: var(--brand-muted, #5c5f66);
-        max-width: 560px;
+    .tree-gold-rule {
+        width: 72px;
+        height: 1.5px;
+        background-color: var(--brand-gold, #b58932);
+        margin-bottom: 1.75rem;
+    }
+
+    /* =========================================
+    Left Side Organic Tree Graph (Exact Match)
+    ========================================= */
+    .framework-tree-canvas {
+        position: relative;
+        width: 100%;
+        max-width: 530px;
+        height: 510px;
         margin: 0 auto;
     }
 
-    /* Card Outer Gold Frame */
-    .vasp-card {
-        position: relative;
-        background-color: #ffffff;
-        border: 1.5px solid #dec692;
-        border-radius: 18px;
-        padding: 0.55rem;
-        height: 100%;
-        display: flex;
-        flex-direction: column;
-        transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
-        box-shadow: 0 10px 28px rgba(0, 0, 0, 0.04);
-    }
-
-    .vasp-card:hover {
-        /* transform: translateY(-8px); */
-        border-color: var(--brand-gold, #b58932);
-        box-shadow: 0 22px 45px rgba(181, 137, 50, 0.16);
-    }
-
-    /* Image Container with Diagonal Wave Bottom */
-    .vasp-card-media {
-        position: relative;
-        height: 185px;
-        border-radius: 13px 13px 0 0;
-        overflow: hidden;
-    }
-
-    .vasp-card-media img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .vasp-card:hover .vasp-card-media img {
-        transform: scale(1.08);
-    }
-
-    /* Gold Swoop Divider */
-    .vasp-card-swoop {
+    /* Branch & Trunk Swaying (Slow Breeze / Gust) */
+    .tree-branches-svg {
         position: absolute;
-        bottom: -1px;
-        left: 0;
+        inset: 0;
         width: 100%;
-        height: 36px;
-        z-index: 2;
+        height: 100%;
+        z-index: 1;
         pointer-events: none;
+        transform-origin: 238px 468px;
+        animation: branchGust 7.5s ease-in-out infinite;
     }
 
-    /* Floating Left Icon Box */
-    .vasp-icon-badge {
+    @keyframes branchGust {
+        0%, 100% {
+            transform: rotate(0deg) skewX(0deg);
+        }
+        22% {
+            transform: rotate(-1.2deg) skewX(-0.5deg);
+        }
+        48% {
+            transform: rotate(1.6deg) skewX(0.8deg);
+        }
+        72% {
+            transform: rotate(-0.7deg) skewX(-0.3deg);
+        }
+        88% {
+            transform: rotate(1deg) skewX(0.4deg);
+        }
+    }
+
+    .tree-trunk-shape {
+        fill: #13222b;
+    }
+
+    .tree-sub-branch {
+        fill: none;
+        stroke: #13222b;
+        stroke-width: 5.5;
+        stroke-linecap: round;
+        transform-box: fill-box;
+        transform-origin: left center;
+    }
+
+    .sub-branch-01 {
+        animation: twigSwayA 6.2s ease-in-out infinite;
+    }
+
+    .sub-branch-02 {
+        animation: twigSwayB 6.8s ease-in-out infinite;
+    }
+
+    .sub-branch-04 {
+        transform-origin: right center;
+        animation: twigSwayA 6.5s ease-in-out infinite;
+    }
+
+    @keyframes twigSwayA {
+        0%, 100% { transform: rotate(0deg); }
+        35% { transform: rotate(-2.2deg); }
+        68% { transform: rotate(2.5deg); }
+    }
+
+    @keyframes twigSwayB {
+        0%, 100% { transform: rotate(0deg); }
+        30% { transform: rotate(2.3deg); }
+        65% { transform: rotate(-2deg); }
+    }
+
+    /* Decorative Floating Orbs */
+    .tree-orb {
         position: absolute;
-        top: 50%;
-        left: 16px;
-        transform: translateY(-50%);
-        z-index: 4;
-        width: 56px;
-        height: 56px;
-        background-color: #ffffff;
-        border: 1.5px solid #e7d8b9;
-        border-radius: 12px;
+        border-radius: 50%;
+        z-index: 2;
+        transform-origin: center bottom;
+        transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .tree-orb:hover {
+        transform: scale(1.22);
+    }
+
+    .orb-gray-left {
+        width: 28px;
+        height: 28px;
+        background-color: #b7b8ba;
+        top: 184px;
+        left: 56px;
+        animation: leafFlutterA 5.8s ease-in-out infinite;
+    }
+
+    .orb-blue-mid {
+        width: 32px;
+        height: 32px;
+        background-color: #0b6d9e;
+        top: 154px;
+        left: 262px;
+        animation: leafFlutterB 6.6s ease-in-out infinite;
+    }
+
+    .orb-gold-mid {
+        width: 30px;
+        height: 30px;
+        background-color: #e2b254;
+        top: 214px;
+        left: 314px;
+        animation: leafFlutterA 5.2s ease-in-out infinite;
+    }
+
+    .orb-gold-right {
+        width: 44px;
+        height: 44px;
+        background-color: #b58932;
+        bottom: 92px;
+        right: 98px;
+        animation: leafFlutterB 6.2s ease-in-out infinite;
+    }
+
+    /* Node Bubbles (Exact Relative Sizes & Positions) */
+    .tree-node-bubble {
+        position: absolute;
+        border-radius: 50%;
         display: flex;
         align-items: center;
         justify-content: center;
-        color: var(--brand-gold, #b58932);
-        font-size: 1.45rem;
-        box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
-        transition: all 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
-    }
-
-    .vasp-card:hover .vasp-icon-badge {
-        background-color: var(--brand-gold, #b58932);
         color: #ffffff;
-        border-color: var(--brand-gold, #b58932);
-        transform: translateY(-50%) scale(1.08) rotate(-6deg);
+        font-weight: 600;
+        z-index: 4;
+        cursor: pointer;
+        transform-origin: 50% 85%;
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+        transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.35s ease;
     }
 
-    /* Card Text Body */
-    .vasp-card-content {
-        position: relative;
-        padding: 1.15rem 1.15rem 2.75rem;
-        flex-grow: 1;
+    .tree-node-bubble:hover,
+    .tree-node-bubble.is-active {
+        transform: scale(1.08) !important;
+        box-shadow: 0 16px 32px rgba(181, 137, 50, 0.25);
+    }
+
+    .bubble-01 {
+        width: 118px;
+        height: 118px;
+        font-size: 2.45rem;
+        background-color: #0b6d9e;
+        top: 228px;
+        left: 24px;
+        animation: leafFlutterA 6.4s ease-in-out infinite;
+    }
+
+    .bubble-02 {
+        width: 122px;
+        height: 122px;
+        font-size: 2.55rem;
+        background-color: #eab958;
+        top: 98px;
+        left: 112px;
+        animation: leafFlutterB 7.1s ease-in-out infinite;
+    }
+
+    .bubble-03 {
+        width: 146px;
+        height: 146px;
+        font-size: 3rem;
+        background-color: #b2852e;
+        top: 34px;
+        right: 66px;
+        animation: leafFlutterA 5.9s ease-in-out infinite;
+    }
+
+    .bubble-04 {
+        width: 118px;
+        height: 118px;
+        font-size: 2.45rem;
+        background-color: #babbbd;
+        top: 254px;
+        right: 114px;
+        animation: leafFlutterB 6.8s ease-in-out infinite;
+    }
+
+    /* Slow Wind + Occasional Storm Gust Keyframes */
+    @keyframes leafFlutterA {
+        0%, 100% {
+            transform: translate(0px, 0px) rotate(0deg);
+        }
+        20% {
+            transform: translate(-3px, -2px) rotate(-2.5deg);
+        }
+        45% {
+            transform: translate(5px, -4px) rotate(3.8deg);
+        }
+        70% {
+            transform: translate(-2px, 2px) rotate(-1.8deg);
+        }
+        88% {
+            transform: translate(3px, -2px) rotate(2.2deg);
+        }
+    }
+
+    @keyframes leafFlutterB {
+        0%, 100% {
+            transform: translate(0px, 0px) rotate(0deg);
+        }
+        25% {
+            transform: translate(4px, 2px) rotate(2.8deg);
+        }
+        52% {
+            transform: translate(-5px, -3px) rotate(-4deg);
+        }
+        76% {
+            transform: translate(3px, 1px) rotate(1.6deg);
+        }
+        90% {
+            transform: translate(-2px, -2px) rotate(-2deg);
+        }
+    }
+
+    /* Node Icon & Label Callouts */
+    .tree-callout {
+        position: absolute;
+        z-index: 5;
         display: flex;
         flex-direction: column;
+        transition: transform 0.3s ease;
     }
 
-    .vasp-card-content h5 {
-        font-size: 1.08rem;
+    .tree-callout:hover {
+        transform: translateY(-3px);
+    }
+
+    .tree-callout-icon {
+        width: 42px;
+        height: 42px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2.25rem;
+        line-height: 1;
+        color: #9da1a8;
+        margin-bottom: 0.35rem;
+        transition: color 0.3s ease, transform 0.3s ease;
+    }
+
+    .tree-callout:hover .tree-callout-icon {
+        color: var(--brand-gold, #b58932);
+        transform: scale(1.08);
+    }
+
+    .tree-callout-label {
+        font-size: 0.92rem;
         font-weight: 700;
-        color: var(--brand-dark, #1d1d1f);
-        margin-bottom: 0.6rem;
+        line-height: 1.22;
+        color: #1c1f24;
+    }
+
+    .callout-01 {
+        top: 356px;
+        left: 2px;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .callout-01 .tree-callout-icon {
+        margin-left: 14px;
+    }
+
+    .callout-02 {
+        top: 0px;
+        left: 148px;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .callout-03 {
+        top: 162px;
+        right: 2px;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .callout-03 .tree-callout-icon {
+        margin-left: 4px;
+    }
+
+    .callout-04 {
+        top: 382px;
+        right: 118px;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .callout-04 .tree-callout-icon {
+        margin-left: 8px;
+    }
+
+    /* =========================================
+    Right Side 2x2 Framework Grid
+    ========================================= */
+    .framework-step-item {
+        padding: 0.5rem 0.5rem 0.5rem 0;
+        border-radius: 10px;
+        transition: transform 0.3s ease;
+    }
+
+    .framework-step-item:hover {
+        transform: translateY(-4px);
+    }
+
+    .step-gold-num {
+        font-size: 1.45rem;
+        font-weight: 700;
+        color: var(--brand-gold, #b58932);
+        line-height: 1.2;
+        margin-bottom: 0.35rem;
+        display: inline-block;
+        transition: transform 0.3s ease;
+    }
+
+    .framework-step-item:hover .step-gold-num {
+        transform: translateX(4px);
+    }
+
+    .framework-step-item h5 {
+        font-size: 1.12rem;
+        font-weight: 700;
+        color: #0b0c10;
+        margin-bottom: 0.5rem;
         transition: color 0.3s ease;
     }
 
-    .vasp-card:hover .vasp-card-content h5 {
+    .framework-step-item:hover h5 {
         color: var(--brand-gold, #b58932);
     }
 
-    .vasp-card-content p {
+    .framework-step-item p {
         font-size: 0.86rem;
         line-height: 1.62;
-        color: var(--brand-muted, #5c5f66);
+        color: #555962;
         margin-bottom: 0;
-        position: relative;
-        z-index: 2;
     }
 
-    /* Outlined Watermark Step Number */
-    .vasp-watermark-num {
-        position: absolute;
-        bottom: 6px;
-        right: 14px;
-        font-size: 2.65rem;
-        font-weight: 800;
-        line-height: 1;
-        color: transparent;
-        -webkit-text-stroke: 1.4px #dec692;
-        user-select: none;
-        pointer-events: none;
-        transition: all 0.4s ease;
-    }
-
-    .vasp-card:hover .vasp-watermark-num {
-        -webkit-text-stroke: 1.5px var(--brand-gold, #b58932);
-        transform: translateY(-4px) scale(1.05);
-    }
-
-    @media (max-width: 575.98px) {
-        .vasp-badge-line {
-            width: 30px;
+    /* Respect Reduced Motion Preference */
+    @media (prefers-reduced-motion: reduce) {
+        .tree-branches-svg,
+        .tree-sub-branch,
+        .tree-orb,
+        .tree-node-bubble {
+            animation: none !important;
         }
-        .vasp-card-media {
-            height: 165px;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 1199.98px) {
+        .framework-tree-canvas {
+            transform: scale(0.9);
+            transform-origin: center center;
+        }
+    }
+
+    @media (max-width: 767.98px) {
+        .framework-tree-canvas {
+            height: auto;
+            transform: none;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+
+        .tree-branches-svg,
+        .tree-orb {
+            display: none;
+        }
+
+        .tree-mobile-card {
+            background: #ffffff;
+            border: 1px solid #dfe2e7;
+            border-radius: 14px;
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 0.5rem;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+        }
+
+        .tree-node-bubble {
+            position: relative !important;
+            top: auto !important;
+            bottom: auto !important;
+            left: auto !important;
+            right: auto !important;
+            width: 68px !important;
+            height: 68px !important;
+            font-size: 1.35rem !important;
+        }
+
+        .tree-callout {
+            position: relative !important;
+            top: auto !important;
+            bottom: auto !important;
+            left: auto !important;
+            right: auto !important;
+            align-items: center !important;
+            text-align: center !important;
+        }
+
+        .tree-callout-icon {
+            margin-left: 0 !important;
         }
     }
 </style>
 
-<section class="crypto-vasp-section py-5">
+<section class="licensing-tree-section py-5">
     <div class="container py-lg-4">
-        <!-- Section Header -->
-        <div class="text-center mb-5" data-aos="fade-down" data-aos-duration="750">
-            <div class="vasp-badge-wrap mb-3">
-                <span class="vasp-badge-line"></span>
-                <span class="vasp-badge">Our Services</span>
-                <span class="vasp-badge-line right"></span>
-            </div>
+        <div class="row align-items-center g-5">
+            <!-- Left Column: Interactive Tree Graph with AOS -->
+            <div class="col-lg-6">
+                <div class="framework-tree-canvas">
 
-            <h2 class="vasp-title mb-3">
-                Cryptocurrency &amp; VASP <span>Licensing</span>
-            </h2>
+                    <!-- Organic Tree Trunk & Branches SVG (Matched to Reference) -->
+                    <svg class="tree-branches-svg" viewBox="0 0 530 510" fill="none" data-aos="fade-up" data-aos-duration="900">
+                        <!-- Tapering Organic Trunk Rising from Base to Node 03 -->
+                        <path class="tree-trunk-shape"
+                              d="M 218 470 C 222 425, 226 378, 232 325 C 238 270, 248 218, 276 172 C 296 140, 324 118, 358 106 L 361 114 C 328 126, 303 147, 285 178 C 261 220, 253 272, 249 326 C 245 378, 244 425, 248 470 Z" />
 
-            <p class="vasp-subtitle">
-                End-to-end licensing, compliance, and infrastructure solutions for crypto and virtual asset service providers (VASPs).
-            </p>
-        </div>
+                        <!-- Ground Root Curve -->
+                        <path class="tree-trunk-shape"
+                              d="M 164 472 C 188 469, 212 467, 234 467 C 258 467, 282 470, 306 474 C 282 474, 258 472, 234 472 C 212 472, 188 473, 164 472 Z" />
 
-        <!-- 3-Column Cards Grid -->
-        <div class="row g-4 justify-content-center">
-            <!-- Card 01 -->
-            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100" data-aos-duration="800">
-                <div class="vasp-card">
-                    <div class="vasp-card-media">
-                        <img src="<?= $img; ?>/MiCA-Crypto-Regulation.png" alt="MiCA & Crypto Regulation">
-                        <div class="vasp-icon-badge">
-                            <i class="bi bi-coin"></i>
+                        <!-- Branch to Node 01 (Bottom Left) -->
+                        <path class="tree-sub-branch sub-branch-01"
+                              d="M 236 356 C 202 342, 168 326, 136 312" />
+
+                        <!-- Branch to Node 02 (Top Left) -->
+                        <path class="tree-sub-branch sub-branch-02"
+                              d="M 244 292 C 220 264, 200 238, 184 214" />
+
+                        <!-- Branch to Node 04 (Bottom Right) -->
+                        <path class="tree-sub-branch sub-branch-04"
+                              d="M 248 362 C 280 344, 310 332, 342 324" />
+                    </svg>
+
+                    <!-- Floating Decorative Orbs -->
+                    <span class="tree-orb orb-gray-left" data-aos="zoom-in" data-aos-delay="200"></span>
+                    <span class="tree-orb orb-blue-mid" data-aos="zoom-in" data-aos-delay="250"></span>
+                    <span class="tree-orb orb-gold-mid" data-aos="zoom-in" data-aos-delay="300"></span>
+                    <span class="tree-orb orb-gold-right" data-aos="zoom-in" data-aos-delay="350"></span>
+
+                    <!-- Step 01 Group -->
+                    <div class="tree-mobile-card">
+                        <div class="tree-node-bubble bubble-01" data-step-target="step-01" data-aos="zoom-in" data-aos-delay="150">01</div>
+                        <div class="tree-callout callout-01" data-aos="fade-up" data-aos-delay="200">
+                            <span class="tree-callout-icon"><i class="bi bi-person-vcard"></i></span>
+                            <span class="tree-callout-label">Fintech<br>Strategy</span>
                         </div>
-                        <svg class="vasp-card-swoop" viewBox="0 0 400 40" preserveAspectRatio="none">
-                            <path d="M0,12 Q180,45 400,26 L400,40 L0,40 Z" fill="#b58932" opacity="0.85" />
-                            <path d="M0,18 Q190,48 400,32 L400,40 L0,40 Z" fill="#ffffff" />
-                        </svg>
                     </div>
 
-                    <div class="vasp-card-content">
-                        <h5>MiCA &amp; Crypto Regulation</h5>
-                        <p>
-                            Advisory and licensing support under EU MiCA and other leading crypto regulatory frameworks.
-                        </p>
-                        <span class="vasp-watermark-num">01</span>
+                    <!-- Step 02 Group -->
+                    <div class="tree-mobile-card">
+                        <div class="tree-node-bubble bubble-02" data-step-target="step-02" data-aos="zoom-in" data-aos-delay="250">02</div>
+                        <div class="tree-callout callout-02" data-aos="fade-down" data-aos-delay="300">
+                            <span class="tree-callout-icon"><i class="bi bi-people"></i></span>
+                            <span class="tree-callout-label">Corporate<br>Substation</span>
+                        </div>
                     </div>
+
+                    <!-- Step 03 Group -->
+                    <div class="tree-mobile-card">
+                        <div class="tree-node-bubble bubble-03" data-step-target="step-03" data-aos="zoom-in" data-aos-delay="350">03</div>
+                        <div class="tree-callout callout-03" data-aos="fade-left" data-aos-delay="400">
+                            <span class="tree-callout-icon"><i class="bi bi-folder2-open"></i></span>
+                            <span class="tree-callout-label">Filing &amp;<br>Policy Build</span>
+                        </div>
+                    </div>
+
+                    <!-- Step 04 Group -->
+                    <div class="tree-mobile-card">
+                        <div class="tree-node-bubble bubble-04" data-step-target="step-04" data-aos="zoom-in" data-aos-delay="450">04</div>
+                        <div class="tree-callout callout-04" data-aos="fade-up" data-aos-delay="500">
+                            <span class="tree-callout-icon"><i class="bi bi-bank"></i></span>
+                            <span class="tree-callout-label">Banking &amp;<br>Activation</span>
+                        </div>
+                    </div>
+
                 </div>
             </div>
 
-            <!-- Card 02 -->
-            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="250" data-aos-duration="800">
-                <div class="vasp-card">
-                    <div class="vasp-card-media">
-                        <img src="<?= $img; ?>/VASP-Licensing-Setup.png" alt="VASP Licensing & Setup">
-                        <div class="vasp-icon-badge">
-                            <i class="bi bi-file-earmark-check"></i>
-                        </div>
-                        <svg class="vasp-card-swoop" viewBox="0 0 400 40" preserveAspectRatio="none">
-                            <path d="M0,12 Q180,45 400,26 L400,40 L0,40 Z" fill="#b58932" opacity="0.85" />
-                            <path d="M0,18 Q190,48 400,32 L400,40 L0,40 Z" fill="#ffffff" />
-                        </svg>
-                    </div>
-
-                    <div class="vasp-card-content">
-                        <h5>VASP Licensing &amp; Setup</h5>
-                        <p>
-                            End-to-end VASP licensing, entity setup, compliance, and regulatory registration.
-                        </p>
-                        <span class="vasp-watermark-num">02</span>
-                    </div>
+            <!-- Right Column: Heading & 2x2 Steps -->
+            <div class="col-lg-6">
+                <div data-aos="fade-left" data-aos-duration="800">
+                    <h2 class="tree-v2-title mb-2">Our Licensing Framework</h2>
+                    <p class="tree-v2-subtitle mb-3">
+                        A structured step-by-step roadmap to achieving operational compliance.
+                    </p>
+                    <div class="tree-gold-rule"></div>
                 </div>
-            </div>
 
-            <!-- Card 03 -->
-            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400" data-aos-duration="800">
-                <div class="vasp-card">
-                    <div class="vasp-card-media">
-                        <img src="<?= $img; ?>/Compliance-Ongoing-Support.png" alt="Compliance & Ongoing Support">
-                        <div class="vasp-icon-badge">
-                            <i class="bi bi-shield-check"></i>
+                <div class="row g-4">
+                    <!-- 01 -->
+                    <div class="col-sm-6" id="step-01" data-aos="fade-up" data-aos-delay="150">
+                        <div class="framework-step-item">
+                            <span class="step-gold-num">01</span>
+                            <h5>Fintech Strategy</h5>
+                            <p>
+                                We review your software architecture, payment flows, business model, and target corridors to choose the proper license type.
+                            </p>
                         </div>
-                        <svg class="vasp-card-swoop" viewBox="0 0 400 40" preserveAspectRatio="none">
-                            <path d="M0,12 Q180,45 400,26 L400,40 L0,40 Z" fill="#b58932" opacity="0.85" />
-                            <path d="M0,18 Q190,48 400,32 L400,40 L0,40 Z" fill="#ffffff" />
-                        </svg>
                     </div>
 
-                    <div class="vasp-card-content">
-                        <h5>Compliance &amp; Ongoing Support</h5>
-                        <p>
-                            Ongoing AML/KYC, transaction monitoring, policy development, and regulatory compliance support.
-                        </p>
-                        <span class="vasp-watermark-num">03</span>
+                    <!-- 02 -->
+                    <div class="col-sm-6" id="step-02" data-aos="fade-up" data-aos-delay="250">
+                        <div class="framework-step-item">
+                            <span class="step-gold-num">02</span>
+                            <h5>Corporate Substation</h5>
+                            <p>
+                                Establishment of legal entities, local office space, resident compliance officers, and required share capital structures.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 03 -->
+                    <div class="col-sm-6" id="step-03" data-aos="fade-up" data-aos-delay="350">
+                        <div class="framework-step-item">
+                            <span class="step-gold-num">03</span>
+                            <h5>Filing &amp; Policy Build</h5>
+                            <p>
+                                Preparing AML/CTF frameworks, business plans, security procedures, and submitting formal applications to regulators.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 04 -->
+                    <div class="col-sm-6" id="step-04" data-aos="fade-up" data-aos-delay="450">
+                        <div class="framework-step-item">
+                            <span class="step-gold-num">04</span>
+                            <h5>Banking &amp; Activation</h5>
+                            <p>
+                                Opening central bank safeguarding accounts, acquiring network sponsorships, and integrating payment processing rails.
+                            </p>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </div>
 </section>
+
+<script>
+    (function () {
+        const bubbles = document.querySelectorAll('.tree-node-bubble[data-step-target]');
+        bubbles.forEach((bubble) => {
+            const targetId = bubble.getAttribute('data-step-target');
+            const targetEl = document.getElementById(targetId);
+
+            bubble.addEventListener('mouseenter', () => {
+                if (targetEl) {
+                    targetEl.style.transform = 'translateY(-4px)';
+                    targetEl.style.transition = 'transform 0.3s ease';
+                }
+            });
+
+            bubble.addEventListener('mouseleave', () => {
+                if (targetEl) {
+                    targetEl.style.transform = '';
+                }
+            });
+
+            bubble.addEventListener('click', () => {
+                if (targetEl) {
+                    targetEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            });
+        });
+    })();
+</script>
 
 <style>
     /* =========================================
     Fintech License Comparison Matrix Section
     ========================================= */
     .comparison-matrix-section {
-        background-color: #f7f7f7;
         position: relative;
         overflow: hidden;
     }
@@ -1928,552 +1909,123 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
     </div>
 </section>
 
+
 <style>
     /* =========================================
-    Launch Your Payment Solution Section
+    Ready to Launch CTA Banner Section
     ========================================= */
-    .launch-payment-section {
+    .ready-launch-cta {
+        background: #ebedf0;
         position: relative;
-        background-color: #ffffff;
         overflow: hidden;
     }
 
-    /* Top-Right & Bottom-Left Movable Decorative Objects */
-    .decor-top-right {
-        position: absolute;
-        top: 10px;
-        right: -10px;
-        width: 140px;
-        height: 140px;
-        pointer-events: none;
-        z-index: 1;
-        animation: floatNetwork 6s ease-in-out infinite;
-    }
-
-    .decor-bottom-left {
-        position: absolute;
-        bottom: -15px;
-        left: -15px;
-        width: 130px;
-        height: 130px;
-        pointer-events: none;
-        z-index: 1;
-        animation: floatArcs 5.5s ease-in-out infinite;
-    }
-
-    @keyframes floatNetwork {
-        0%, 100% {
-            transform: translate(0, 0) rotate(0deg);
-        }
-        50% {
-            transform: translate(-12px, 14px) rotate(4deg);
-        }
-    }
-
-    @keyframes floatArcs {
-        0%, 100% {
-            transform: translate(0, 0) scale(1);
-        }
-        50% {
-            transform: translate(12px, -12px) scale(1.06);
-        }
-    }
-
-    /* =========================================
-    Left Circular Hub & Spoke Graphic
-    ========================================= */
-    .hub-diagram-wrapper {
-        position: relative;
-        width: 100%;
-        max-width: 630px;
-        min-height: 450px;
-        margin: 0 auto;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        z-index: 2;
-    }
-
-    /* Connecting Orbit Ring */
-    .hub-orbit-ring {
-        position: absolute;
-        width: 310px;
-        height: 310px;
-        border: 1.5px dashed rgba(181, 137, 50, 0.45);
-        border-radius: 50%;
-        animation: spinSlow 36s linear infinite;
-        pointer-events: none;
-    }
-
-    @keyframes spinSlow {
-        from { transform: rotate(0deg); }
-        to { transform: rotate(360deg); }
-    }
-
-    /* Center Circle */
-    .hub-center-circle {
-        position: relative;
-        width: 175px;
-        height: 175px;
-        border-radius: 50%;
-        background-color: #ffffff;
-        border: 2px solid var(--brand-gold, #b58932);
-        box-shadow: 0 0 0 8px #ffffff, 0 14px 35px rgba(0, 0, 0, 0.08);
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        text-align: center;
-        padding: 1rem;
-        z-index: 4;
-        transition: transform 0.4s ease;
-    }
-
-    .hub-center-circle:hover {
-        transform: scale(1.05);
-    }
-
-    .hub-center-circle p {
-        font-size: 0.72rem;
-        font-weight: 800;
-        line-height: 1.45;
-        letter-spacing: 0.04em;
-        color: var(--brand-dark, #1d1d1f);
-        margin-bottom: 0.55rem;
-        text-transform: uppercase;
-    }
-
-    .hub-center-line {
-        width: 32px;
-        height: 2px;
-        background-color: var(--brand-gold, #b58932);
-        border-radius: 2px;
-    }
-
-    /* 4 Satellite Nodes */
-    .hub-node {
-        position: absolute;
-        display: flex;
-        align-items: center;
-        z-index: 5;
-        transition: transform 0.35s ease;
-    }
-
-    .hub-node:hover {
-        transform: translateY(-4px);
-    }
-
-    .hub-node.node-left {
-        flex-direction: row-reverse;
-        text-align: right;
-    }
-
-    .hub-node.node-right {
-        flex-direction: row;
-        text-align: left;
-    }
-
-    .node-top-left {
-        top: 22px;
-        left: 0;
-    }
-
-    .node-bottom-left {
-        bottom: 22px;
-        left: 0;
-    }
-
-    .node-top-right {
-        top: 22px;
-        right: 0;
-    }
-
-    .node-bottom-right {
-        bottom: 22px;
-        right: 0;
-    }
-
-    /* Circular Photo Ring */
-    .node-circle-wrap {
-        position: relative;
-        width: 120px;
-        height: 120px;
-        border-radius: 50%;
-        padding: 5px;
-        background-color: #ffffff;
-        border: 1px solid var(--brand-gold, #b58932);
-        box-shadow: 0 10px 26px rgba(0, 0, 0, 0.1);
-        flex-shrink: 0;
-    }
-
-    .node-circle-wrap img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        border-radius: 50%;
-        transition: transform 0.5s ease;
-    }
-
-    .hub-node:hover .node-circle-wrap img {
-        transform: scale(1.08);
-    }
-
-    /* Small Icon Badge on Circle */
-    .node-mini-icon {
-        position: absolute;
-        top: -4px;
-        width: 34px;
-        height: 34px;
-        border-radius: 50%;
-        background-color: #ffffff;
-        border: 1.5px solid var(--brand-gold, #b58932);
-        color: var(--brand-gold, #b58932);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 0.9rem;
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-        transition: all 0.35s ease;
-    }
-
-    .node-left .node-mini-icon {
-        left: -4px;
-    }
-
-    .node-right .node-mini-icon {
-        right: -4px;
-    }
-
-    .hub-node:hover .node-mini-icon {
-        background-color: var(--brand-gold, #b58932);
-        color: #ffffff;
-    }
-
-    /* Node Text & Pill */
-    .node-info {
-        max-width: 155px;
-    }
-
-    /* .node-left .node-info {
-        margin-right: -12px;
-    } */
-
-    /* .node-right .node-info {
-        margin-left: -12px;
-    } */
-
-    .node-pill-title {
-        background-color: #ffffff;
-        border: 1px solid #dec692;
-        border-radius: 25px;
-        padding: 0.7rem;
-        font-size: 0.8rem;
-        font-weight: 600;
-        line-height: 1.25;
-        color: var(--brand-dark, #1d1d1f);
-        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.04);
-        /* margin-bottom: 0.45rem; */
-        width: 150px;
-        text-align: center;
-    }
-
-    /* .node-left .node-pill-title {
-        padding-right: 1.35rem;
-    } */
-
-    .node-right .node-pill-title {
-        padding-left: 1.35rem;
-    }
-
-    .node-info p {
-        font-size: 0.72rem;
-        line-height: 1.4;
-        color: var(--brand-muted, #5c5f66);
-        margin-bottom: 0;
-        padding: 0 0.4rem;
-        display: none;
-    }
-
-    /* =========================================
-    Right Content Column
-    ========================================= */
-    .launch-badge {
-        display: inline-block;
-        background-color: var(--brand-gold, #b58932);
-        color: #ffffff;
-        font-size: 0.78rem;
-        font-weight: 600;
-        padding: 0.35rem 1.15rem;
-        border-radius: 50px;
-        letter-spacing: 0.03em;
-    }
-
-    .launch-title {
+    .cta-launch-title {
         font-size: clamp(1.9rem, 3.1vw, 2.55rem);
         font-weight: 800;
-        line-height: 1.18;
-        color: var(--brand-dark, #1d1d1f);
+        line-height: 1.22;
+        color: #111318;
         letter-spacing: -0.02em;
     }
 
-    .launch-title span {
-        color: var(--brand-gold, #b58932);
-        display: block;
-    }
-
-    .launch-description {
-        font-size: 0.96rem;
+    .cta-launch-desc {
+        font-size: 1rem;
         line-height: 1.65;
-        color: var(--brand-muted, #5c5f66);
+        color: #6b707b;
+        max-width: 470px;
     }
 
-    .launch-feature-list {
-        list-style: none;
-        padding: 0;
-        margin: 0 0 2rem;
-        display: flex;
-        flex-direction: column;
-        gap: 0.95rem;
-    }
-
-    .launch-feature-list li {
-        display: flex;
-        align-items: center;
-        gap: 0.9rem;
-        font-size: 0.94rem;
-        font-weight: 600;
-        color: var(--brand-dark, #1d1d1f);
-    }
-
-    .launch-list-icon {
-        width: 36px;
-        height: 36px;
-        border-radius: 50%;
-        background-color: var(--brand-gold, #b58932);
-        color: #ffffff;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        flex-shrink: 0;
-        font-size: 0.95rem;
-        box-shadow: 0 6px 15px rgba(181, 137, 50, 0.25);
-        transition: transform 0.3s ease;
-    }
-
-    .launch-feature-list li:hover .launch-list-icon {
-        transform: scale(1.1) rotate(-6deg);
-    }
-
-    .btn-consult-pill {
+    .btn-expert-pill {
         background-color: var(--brand-gold, #b58932);
         border: 1px solid var(--brand-gold, #b58932);
         color: #ffffff;
-        font-weight: 600;
-        font-size: 0.95rem;
-        padding: 0.8rem 2rem;
+        font-weight: 500;
+        font-size: 0.94rem;
+        padding: 0.65rem 2rem;
         border-radius: 50px;
         display: inline-flex;
         align-items: center;
-        gap: 0.65rem;
-        text-decoration: none;
-        transition: all 0.35s ease;
-        box-shadow: 0 10px 24px rgba(181, 137, 50, 0.25);
+        justify-content: center;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        transition: all 0.3s ease;
+        box-shadow: 0 8px 20px rgba(181, 137, 50, 0.22);
     }
 
-    .btn-consult-pill:hover {
+    .btn-expert-pill:hover,
+    .btn-expert-pill:focus {
         background-color: #9a7224;
         border-color: #9a7224;
         color: #ffffff;
-        transform: translateY(-3px);
-        box-shadow: 0 14px 30px rgba(181, 137, 50, 0.35);
+        transform: translateY(-2px);
+        box-shadow: 0 12px 26px rgba(181, 137, 50, 0.32);
     }
 
-    .btn-consult-pill i {
-        transition: transform 0.3s ease;
+    /* Right 3D Fintech & Crypto Illustration */
+    .ready-to-launch {
+        background: #ebedf0;
+    }
+    .cta-launch-visual {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: transparent;
     }
 
-    .btn-consult-pill:hover i {
-        transform: translateX(5px);
+    .cta-launch-visual img {
+        max-width: 100%;
+        height: auto;
+        mix-blend-mode: multiply;
+        /* animation: ctaFloat 5.8s ease-in-out infinite; */
+        background: transparent;
     }
 
-    /* Responsive Adjustments */
-    @media (max-width: 767.98px) {
-        .hub-diagram-wrapper {
-            min-height: auto;
-            flex-direction: column;
-            gap: 1.25rem;
+    @keyframes ctaFloat {
+        0%, 100% {
+            transform: translateY(0px);
         }
-
-        .hub-orbit-ring {
-            display: none;
+        50% {
+            transform: translateY(-9px);
         }
+    }
 
-        .hub-center-circle {
-            width: 155px;
-            height: 155px;
-            margin-bottom: 0.5rem;
-        }
-
-        .hub-node {
-            position: relative;
-            top: auto;
-            bottom: auto;
-            left: auto;
-            right: auto;
-            width: 100%;
-            flex-direction: row !important;
-            text-align: left !important;
-            background: #fcfaf7;
-            padding: 0.85rem;
-            border-radius: 16px;
-            border: 1px solid #efe4ce;
-        }
-
-        .node-circle-wrap {
-            width: 82px;
-            height: 82px;
-        }
-
-        .node-left .node-mini-icon {
-            left: auto;
-            right: -4px;
-        }
-
-        .node-info {
+    @media (max-width: 991.98px) {
+        .cta-launch-desc {
             max-width: 100%;
-            margin-left: 0.85rem !important;
-            margin-right: 0 !important;
         }
 
-        .node-pill-title {
-            padding: 0.35rem 0.9rem !important;
+        .cta-launch-visual img {
+            max-width: 460px;
         }
     }
 </style>
 
-<section class="launch-payment-section py-5">
-    <!-- Top-Right Movable Geometric Network Decoration -->
-    <svg class="decor-top-right" viewBox="0 0 150 150" fill="none">
-        <line x1="40" y1="30" x2="115" y2="55" stroke="#b58932" stroke-width="1" opacity="0.55"/>
-        <line x1="115" y1="55" x2="145" y2="15" stroke="#b58932" stroke-width="1" opacity="0.55"/>
-        <line x1="115" y1="55" x2="80" y2="115" stroke="#b58932" stroke-width="1" opacity="0.55"/>
-        <line x1="80" y1="115" x2="140" y2="135" stroke="#b58932" stroke-width="1" opacity="0.55"/>
-        <line x1="40" y1="30" x2="80" y2="115" stroke="#b58932" stroke-width="1" opacity="0.35"/>
-        <circle cx="40" cy="30" r="4" fill="#b58932"/>
-        <circle cx="115" cy="55" r="4.5" fill="#b58932"/>
-        <circle cx="80" cy="115" r="3.5" fill="#b58932"/>
-        <circle cx="140" cy="135" r="3" fill="#b58932"/>
-    </svg>
-
-    <!-- Bottom-Left Movable Concentric Arcs Decoration -->
-    <svg class="decor-bottom-left" viewBox="0 0 140 140" fill="none">
-        <circle cx="10" cy="130" r="45" stroke="#b58932" stroke-width="1.2" opacity="0.5"/>
-        <circle cx="10" cy="130" r="65" stroke="#b58932" stroke-width="1.2" opacity="0.4"/>
-        <circle cx="10" cy="130" r="85" stroke="#b58932" stroke-width="1.2" opacity="0.3"/>
-        <circle cx="10" cy="130" r="105" stroke="#b58932" stroke-width="1.2" opacity="0.2"/>
-    </svg>
-
-    <div class="container py-lg-4 position-relative" style="z-index: 2;">
-        <div class="row align-items-center g-5">
-            <!-- Left Side: Unique Circular Hub & Spoke Design with AOS -->
-            <div class="col-lg-7">
-                <div class="hub-diagram-wrapper">
-                    <!-- Rotating Dashed Orbit Ring -->
-                    <div class="hub-orbit-ring"></div>
-
-                    <!-- Center Hub Circle -->
-                    <div class="hub-center-circle" data-aos="zoom-in" data-aos-duration="800">
-                        <p>
-                            Your Payments.<br>
-                            Your Licence.<br>
-                            Our Expertise.
-                        </p>
-                        <div class="hub-center-line"></div>
-                    </div>
-
-                    <!-- Top Left Node: EMI -->
-                    <div class="hub-node node-left node-top-left" data-aos="fade-right" data-aos-delay="150" data-aos-duration="750">
-                        <div class="node-circle-wrap">
-                            <img src="<?= $img; ?>/Fintech-Strategy.png" alt="Electronic Money (EMI)">
-                            <span class="node-mini-icon"><i class="bi bi-credit-card-2-front"></i></span>
-                        </div>
-                        <div class="node-info">
-                            <div class="node-pill-title">Electronic<br>Money (EMI)</div>
-                            <p>Secure and efficient digital payment solutions.</p>
-                        </div>
-                    </div>
-
-                    <!-- Bottom Left Node: PSP -->
-                    <div class="hub-node node-left node-bottom-left" data-aos="fade-right" data-aos-delay="300" data-aos-duration="750">
-                        <div class="node-circle-wrap">
-                            <img src="<?= $img; ?>/Corporate-Substation.png" alt="Payment Service Provider (PSP)">
-                            <span class="node-mini-icon"><i class="bi bi-receipt"></i></span>
-                        </div>
-                        <div class="node-info">
-                            <div class="node-pill-title">Payment Service<br>Provider (PSP)</div>
-                            <p>Comprehensive payment solutions for your business.</p>
-                        </div>
-                    </div>
-
-                    <!-- Top Right Node: MTL -->
-                    <div class="hub-node node-right node-top-right" data-aos="fade-left" data-aos-delay="225" data-aos-duration="750">
-                        <div class="node-circle-wrap">
-                            <img src="<?= $img; ?>/MiCA-Crypto-Regulation.png" alt="Money Transfer (MTL)">
-                            <span class="node-mini-icon"><i class="bi bi-send"></i></span>
-                        </div>
-                        <div class="node-info">
-                            <div class="node-pill-title">Money<br>Transfer (MTL)</div>
-                            <p>Fast, safe and reliable cross-border transfers.</p>
-                        </div>
-                    </div>
-
-                    <!-- Bottom Right Node: Forex -->
-                    <div class="hub-node node-right node-bottom-right" data-aos="fade-left" data-aos-delay="375" data-aos-duration="750">
-                        <div class="node-circle-wrap">
-                            <img src="<?= $img; ?>/Payment-Solution-Financial-Licensing.png" alt="Forex Broker Licensing">
-                            <span class="node-mini-icon"><i class="bi bi-currency-exchange"></i></span>
-                        </div>
-                        <div class="node-info">
-                            <div class="node-pill-title">Forex Broker<br>Licensing</div>
-                            <p>Global access to financial markets with confidence.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Right Side: Content & CTA -->
-            <div class="col-lg-5" data-aos="fade-left" data-aos-duration="850">
-                <span class="launch-badge mb-3">Our Services</span>
-
-                <h2 class="launch-title mb-3">
-                    Launch Your Payment Solution
-                    <span>With Devotion Global</span>
+<section class="ready-launch-cta py-5">
+    <div class="container py-lg-4">
+        <div class="row align-items-center g-4 g-lg-5">
+            <!-- Left Text & CTA Column -->
+            <div class="col-lg-6" data-aos="fade-right" data-aos-duration="850">
+                <h2 class="cta-launch-title mb-3">
+                    Ready to Launch Your<br>
+                    Crypto or Forex Business?
                 </h2>
 
-                <p class="launch-description mb-4">
-                    Speak with our corporate licensing team to structure your PSP, EMI, Crypto Exchange, or Forex brokerage today.
+                <p class="cta-launch-desc mb-4">
+                    Contact Devotion Global's compliance and licensing experts to structure your exchange, brokerage, or wallet company today.
                 </p>
 
-                <ul class="launch-feature-list">
-                    <li data-aos="fade-up" data-aos-delay="150">
-                        <span class="launch-list-icon"><i class="bi bi-file-earmark-text"></i></span>
-                        <span>License strategy for PSP, EMI, Crypto and Forex</span>
-                    </li>
-                    <li data-aos="fade-up" data-aos-delay="250">
-                        <span class="launch-list-icon"><i class="bi bi-bank"></i></span>
-                        <span>Substance, banking and compliance under one team</span>
-                    </li>
-                    <li data-aos="fade-up" data-aos-delay="350">
-                        <span class="launch-list-icon"><i class="bi bi-headset"></i></span>
-                        <span>Dedicated support from filing to activation</span>
-                    </li>
-                </ul>
+                <a href="#contact" class="btn-expert-pill">
+                    Consult an Expert Today
+                </a>
+            </div>
 
-                <div data-aos="fade-up" data-aos-delay="450">
-                    <a href="#contact" class="btn-consult-pill">
-                        Consult an Expert Today
-                        <i class="bi bi-arrow-right"></i>
-                    </a>
+            <!-- Right 3D Illustration Column -->
+            <div class="col-lg-6 text-center ready-to-launch" data-aos="fade-left" data-aos-duration="850">
+                <div class="cta-launch-visual">
+                    <img src="<?= $img; ?>/ready-to-launch-your-crypto-business.png" 
+                         alt="Ready to Launch Your Crypto or Forex Business" 
+                         class="img-fluid">
                 </div>
             </div>
         </div>
