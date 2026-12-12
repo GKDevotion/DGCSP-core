@@ -18,379 +18,106 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
 
 ?>
 
-<style>
-    :root {
-        --rml-navy: #0f1c2e;
-        --rml-gold: #a3781b;
-        --rml-gold-light: rgba(163, 120, 27, 0.12);
-        --rml-gold-hover: #876111;
-        --rml-slate: #4a5568;
-    }
-
-    /* Section Base */
-    .rml-hero-v3 {
-        background-color: #ffffff;
-        min-height: 580px;
-        display: flex;
-        align-items: center;
-    }
-
-    .rml-bg-grid {
-        position: absolute;
-        inset: 0;
-        background-image: 
-            linear-gradient(to right, rgba(15, 28, 46, 0.03) 1px, transparent 1px),
-            linear-gradient(to bottom, rgba(15, 28, 46, 0.03) 1px, transparent 1px);
-        background-size: 42px 42px;
-        mask-image: radial-gradient(circle at 70% 50%, black 35%, transparent 80%);
-        -webkit-mask-image: radial-gradient(circle at 70% 50%, black 35%, transparent 80%);
-        z-index: 0;
-    }
-
-    .rml-ambient-glow {
-        position: absolute;
-        top: -15%;
-        right: -10%;
-        width: 550px;
-        height: 550px;
-        background: radial-gradient(circle, rgba(163, 120, 27, 0.14) 0%, rgba(255, 255, 255, 0) 70%);
-        border-radius: 50%;
-        z-index: 0;
-        pointer-events: none;
-    }
-
-    /* Typography & Colors */
-    .text-navy { color: var(--rml-navy) !important; }
-    .text-gold { color: var(--rml-gold) !important; }
-
-    .rml-title {
-        font-size: clamp(2.4rem, 4.2vw, 3.5rem);
-        line-height: 1.12;
-        letter-spacing: -0.025em;
-    }
-
-    .rml-subtitle {
-        font-size: 1.06rem;
-        line-height: 1.7;
-        color: var(--rml-slate);
-    }
-
-    /* Status Pill */
-    .rml-badge {
-        background-color: var(--rml-gold-light);
-        color: var(--rml-gold);
-        font-size: 0.78rem;
-        letter-spacing: 0.06em;
-        border: 1px solid rgba(163, 120, 27, 0.25);
-    }
-
-    .rml-live-dot {
-        width: 8px;
-        height: 8px;
-        background-color: var(--rml-gold);
-        border-radius: 50%;
-        position: relative;
-    }
-
-    .rml-live-dot::after {
-        content: "";
-        position: absolute;
-        inset: -4px;
-        border-radius: 50%;
-        border: 2px solid var(--rml-gold);
-        animation: rmlRadar 2s infinite ease-out;
-    }
-
-    @keyframes rmlRadar {
-        0% { transform: scale(0.8); opacity: 0.9; }
-        100% { transform: scale(2.1); opacity: 0; }
-    }
-
-    /* Buttons */
-    .rml-btn-primary {
-        background-color: var(--rml-gold);
-        color: #ffffff;
-        border: none;
-        border-radius: 8px;
-        transition: all 0.3s ease;
-        box-shadow: 0 8px 20px rgba(163, 120, 27, 0.22);
-    }
-
-    .rml-btn-primary:hover {
-        background-color: var(--rml-gold-hover);
-        color: #ffffff;
-        transform: translateY(-3px);
-        box-shadow: 0 12px 24px rgba(163, 120, 27, 0.32);
-    }
-
-    .rml-btn-primary svg { transition: transform 0.3s ease; }
-    .rml-btn-primary:hover svg { transform: translateX(5px); }
-
-    .rml-btn-outline {
-        background-color: #ffffff;
-        color: var(--rml-navy);
-        border: 1.5px solid rgba(15, 28, 46, 0.18);
-        border-radius: 8px;
-        transition: all 0.3s ease;
-    }
-
-    .rml-btn-outline:hover {
-        border-color: var(--rml-navy);
-        background-color: var(--rml-navy);
-        color: #ffffff;
-        transform: translateY(-3px);
-    }
-
-    /* ===================================================
-    RIGHT OVERLAPPING IMAGE COLLAGE (PROPERLY ALIGNED)
-    =================================================== */
-    .rml-collage-wrapper {
-        width: 100%;
-        max-width: 540px;
-        height: 460px;
-        position: relative;
-    }
-
-    /* Decorative Back Gold Outline Frame */
-    .rml-gold-frame {
-        position: absolute;
-        top: 0;
-        right: 0;
-        width: 76%;
-        height: 330px;
-        border: 2.5px solid var(--rml-gold);
-        border-radius: 18px;
-        z-index: 1;
-    }
-
-    /* Decorative Dots Grid Bottom-Right */
-    .rml-dots-accent {
-        position: absolute;
-        bottom: 24px;
-        right: 28px;
-        width: 130px;
-        height: 130px;
-        background-image: radial-gradient(var(--rml-gold) 1.8px, transparent 1.8px);
-        background-size: 14px 14px;
-        opacity: 0.45;
-        z-index: 1;
-    }
-
-    /* Block 1: Main Landscape Photo */
-    .rml-img-main {
-        position: absolute;
-        top: 20px;
-        right: 20px;
-        width: 78%;
-        height: 330px;
-        border-radius: 16px;
-        overflow: hidden;
-        z-index: 2;
-        background: #f1f5f9;
-    }
-
-    .rml-img-main img,
-    .rml-img-secondary img {
-        transition: transform 0.6s ease;
-    }
-
-    .rml-img-main:hover img,
-    .rml-img-secondary:hover img {
-        transform: scale(1.04);
-    }
-
-    /* Subtle Pill Tag inside Main Image */
-    .rml-img-overlay-tag {
-        position: absolute;
-        top: 16px;
-        right: 16px;
-        background: rgba(15, 28, 46, 0.85);
-        backdrop-filter: blur(6px);
-        color: #ffffff;
-        font-size: 0.75rem;
-        font-weight: 600;
-        padding: 6px 12px;
-        border-radius: 20px;
-        display: inline-flex;
-        align-items: center;
-        gap: 6px;
-    }
-
-    .rml-dot-sm {
-        width: 7px;
-        height: 7px;
-        border-radius: 50%;
-        background-color: #10b981;
-    }
-
-    /* Block 2: Overlapping Secondary Square Photo (Bottom-Left) */
-    .rml-img-secondary {
-        position: absolute;
-        bottom: 12px;
-        left: 0;
-        width: 48%;
-        height: 215px;
-        border-radius: 16px;
-        border: 6px solid #ffffff;
-        overflow: hidden;
-        z-index: 3;
-        background: #e2e8f0;
-    }
-
-    /* Block 3: Floating Trust Badge Card (Bottom-Right Overlap) */
-    .rml-floating-badge {
-        position: absolute;
-        bottom: 34px;
-        right: 8px;
-        background: #ffffff;
-        border-left: 4px solid var(--rml-gold);
-        border-radius: 12px;
-        padding: 14px 18px;
-        z-index: 4;
-        max-width: 270px;
-        transition: transform 0.3s ease;
-    }
-
-    .rml-floating-badge:hover {
-        transform: translateY(-4px);
-    }
-
-    .rml-shield-icon {
-        width: 44px;
-        height: 44px;
-        border-radius: 10px;
-        background-color: var(--rml-gold-light);
-        color: var(--rml-gold);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        flex-shrink: 0;
-    }
-
-    /* Responsive Adjustments for Tablet & Mobile */
-    @media (max-width: 575.98px) {
-        .rml-collage-wrapper {
-            height: 390px;
+<!-- Home Page Hero Banner (Matches Uploaded Sample Layout) -->
+<section class="rml-home-hero position-relative overflow-hidden">
+    <style>
+        /* Home Hero Section with Soft Off-White to Pure White Gradient (Matches Reference) */
+        .rml-home-hero {
+            background-color: #f4f4f5;
+            min-height: 480px;
+            display: flex;
+            align-items: center;
         }
-        .rml-gold-frame,
-        .rml-img-main {
-            width: 85%;
-            height: 260px;
-        }
-        .rml-img-secondary {
-            width: 54%;
-            height: 170px;
-            bottom: 24px;
-        }
-        .rml-floating-badge {
-            bottom: 0;
-            right: 0;
-            padding: 10px 14px;
-            max-width: 235px;
-        }
-    }
-</style>
 
-<!-- Ready-Made Licenses Hero Section (Overlapping Image Collage + AOS) -->
-<section class="rml-hero-v3 position-relative overflow-hidden py-5">
-    <div class="rml-bg-grid"></div>
-    <div class="rml-ambient-glow"></div>
+        /* Bold Two-Tone Heading */
+        .rml-home-title {
+            font-size: clamp(2.45rem, 4.2vw, 3.5rem);
+            line-height: 1.12;
+            letter-spacing: -0.02em;
+        }
 
-    <div class="container position-relative z-2 py-lg-5">
-        <div class="row align-items-center gy-5">
+        /* Subtitle Copy */
+        .rml-home-desc {
+            font-size: 1.02rem;
+            line-height: 1.65;
+            color: #525f7f;
+            max-width: 440px;
+        }
+
+        /* Rectangular Gold Button (Matches Reference) */
+        .py-2\.5 {
+            padding-top: 0.72rem;
+            padding-bottom: 0.72rem;
+        }
+
+        .rml-home-btn {
+            background-color: #b1862d;
+            color: #ffffff;
+            border: none;
+            border-radius: 3px;
+            font-size: 0.94rem;
+            letter-spacing: 0.01em;
+            box-shadow: 0 4px 12px rgba(163, 120, 27, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .rml-home-art-wrap{
+            background-color: #f4f4f5;
+        }
+
+        .rml-home-btn:hover,
+        .rml-home-btn:focus {
+            background-color: #936d1f;
+            color: #ffffff;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 18px rgba(163, 120, 27, 0.28);
+        }
+
+        .rml-home-art {
+            width: 100%;
+            height: auto;
+            mix-blend-mode: multiply;
+            /* transition: transform 0.5s ease; */
+            background-color: transparent;
+        }
+
+        /* Responsive Mobile & Tablet Alignment */
+        @media (max-width: 991.98px) {
+            .rml-home-hero {
+                /* background: linear-gradient(180deg, #f3f4f6 0%, #ffffff 60%); */
+                text-align: center;
+            }
+            .rml-home-desc {
+                margin-left: auto;
+                margin-right: auto;
+            }
+        }
+    </style>
+    <div class="container py-lg-5">
+        <div class="row align-items-center gy-4">
             
-            <!-- Left Content Column (Kept Clean & Balanced) -->
-            <div class="col-lg-6" data-aos="fade-up" data-aos-duration="800">
-                <div class="rml-badge d-inline-flex align-items-center gap-2 px-3 py-2 rounded-pill mb-4">
-                    <span class="rml-live-dot"></span>
-                    <span class="fw-semibold text-uppercase">Pre-Approved Global Entities</span>
-                </div>
-
-                <h1 class="rml-title fw-bold mb-3">
-                    <span class="text-navy">Ready-Made</span>
-                    <span class="text-gold d-block">Regulatory Licenses</span>
+            <!-- Left Content Column -->
+            <div class="col-lg-5" data-aos="fade-right" data-aos-duration="800">
+                <h1 class="rml-home-title fw-bold mb-3">
+                    <span class="d-block text-navy">Ready-Made</span>
+                    <span class="d-block text-gold">Licenses</span>
                 </h1>
 
-                <p class="rml-subtitle mb-4 pe-lg-4">
-                    Skip 12–18 months of regulatory approval delays. Acquire clean, compliant, pre-licensed financial, EMI, VASP, and gaming entities with active bank accounts ready for immediate ownership transfer.
+                <p class="rml-home-desc mb-4 pe-lg-2">
+                    Launch your regulated operations immediately with our pre-approved financial, crypto, and gaming licenses ready for seamless ownership transfer.
                 </p>
 
-                <!-- Key Metrics Strip -->
-                <div class="row g-3 mb-4 pb-2" data-aos="fade-up" data-aos-delay="150" data-aos-duration="800">
-                    <div class="col-4">
-                        <div class="rml-stat-box">
-                            <h4 class="fw-bold text-navy mb-0">14 Days</h4>
-                            <small class="text-muted">Avg. Transfer Time</small>
-                        </div>
-                    </div>
-                    <div class="col-4">
-                        <div class="rml-stat-box border-start ps-3">
-                            <h4 class="fw-bold text-navy mb-0">25+</h4>
-                            <small class="text-muted">Jurisdictions</small>
-                        </div>
-                    </div>
-                    <div class="col-4">
-                        <div class="rml-stat-box border-start ps-3">
-                            <h4 class="fw-bold text-gold mb-0">100%</h4>
-                            <small class="text-muted">Zero-Debt Audited</small>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Action Buttons -->
-                <div class="d-flex flex-wrap align-items-center gap-3" data-aos="fade-up" data-aos-delay="250" data-aos-duration="800">
-                    <a href="#available-licenses" class="btn rml-btn-primary d-inline-flex align-items-center gap-2 px-4 py-3 fw-semibold">
-                        <span>Browse Available Licenses</span>
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                            <line x1="5" y1="12" x2="19" y2="12"></line>
-                            <polyline points="12 5 19 12 12 19"></polyline>
-                        </svg>
-                    </a>
-                    <a href="#consultation" class="btn rml-btn-outline px-4 py-3 fw-semibold">
-                        Request Inventory List
-                    </a>
-                </div>
+                <a href="#request-consultation" class="btn rml-home-btn px-4 py-2.5 fw-semibold">
+                    Request Consultation
+                </a>
             </div>
 
-            <!-- Right Overlapping Image Collage Column -->
-            <div class="col-lg-6">
-                <div class="rml-collage-wrapper position-relative mx-auto">
-                    
-                    <!-- Decorative Gold Frame Accent (Back Layer) -->
-                    <div class="rml-gold-frame" data-aos="fade-down-left" data-aos-duration="900" data-aos-delay="100"></div>
-
-                    <!-- Decorative Dotted Pattern Accent -->
-                    <div class="rml-dots-accent" data-aos="fade-up" data-aos-duration="900" data-aos-delay="200"></div>
-
-                    <!-- Block 1: Primary Main Image (Top-Right Aligned) -->
-                    <div class="rml-img-main shadow-lg" data-aos="fade-left" data-aos-duration="850" data-aos-delay="150">
-                        <img src="<?= $img; ?>/financial-hub.png" alt="Global Financial Center" class="img-fluid w-100 h-100 object-fit-cover">
-                        <div class="rml-img-overlay-tag">
-                            <span class="rml-dot-sm"></span> UK • EU • Global Hubs
-                        </div>
-                    </div>
-
-                    <!-- Block 2: Secondary Overlapping Photo (Bottom-Left Aligned) -->
-                    <div class="rml-img-secondary shadow-lg" data-aos="fade-up-right" data-aos-duration="850" data-aos-delay="300">
-                        <img src="<?= $img; ?>/corporate-signing.png" alt="Turnkey Ownership Transfer" class="img-fluid w-100 h-100 object-fit-cover">
-                    </div>
-
-                    <!-- Block 3: Overlapping Floating Verification Badge (Bottom-Right Aligned) -->
-                    <div class="rml-floating-badge shadow-lg" data-aos="zoom-in" data-aos-duration="750" data-aos-delay="450">
-                        <div class="d-flex align-items-center gap-3">
-                            <div class="rml-shield-icon">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                                    <polyline points="9 12 11 14 15 10"></polyline>
-                                </svg>
-                            </div>
-                            <div>
-                                <span class="d-block fw-bold text-navy fs-6 lh-sm">Regulator Approved</span>
-                                <small class="text-muted">Clean Compliance & Bank Ready</small>
-                            </div>
-                        </div>
-                    </div>
-
+            <!-- Right 3D Illustration Column -->
+            <div class="col-lg-7 text-center text-lg-end" data-aos="fade-left" data-aos-duration="900" data-aos-delay="120">
+                <div class="rml-home-art-wrap mx-auto ms-lg-auto me-lg-0">
+                    <img src="<?= $img ?>/ready-made-license-header-hero-banner.png" 
+                         alt="Ready-Made License Pre-Approved Entity" 
+                         class="img-fluid rml-home-art">
                 </div>
             </div>
 
@@ -398,7 +125,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
     </div>
 </section>
 
-<!-- Ready-Made License Benefits Section -->
+<!-- Ready-Made License Benefits Section (Hybrid Layout) -->
 <section class="rml-benefits-section py-5">
     <style>
         /* Section Base */
@@ -406,17 +133,26 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
             background-color: #ffffff;
         }
 
-        /* Left Column Typography & Vertical Divider */
+        /* Left Column Typography & Bottom Image */
         .rml-sec-title {
-            font-size: clamp(2rem, 3.2vw, 2.65rem);
+            font-size: clamp(2.1rem, 3.3vw, 2.75rem);
             line-height: 1.15;
             letter-spacing: -0.02em;
         }
 
-        .rml-sec-text {
-            font-size: 0.96rem;
-            line-height: 1.68;
-            color: var(--rml-slate, #4a5568);
+        .rml-building-wrap {
+            max-width: 340px;
+        }
+
+        .rml-building-img {
+            width: 100%;
+            height: auto;
+            mix-blend-mode: multiply;
+            transition: transform 0.4s ease;
+        }
+
+        .rml-building-wrap:hover .rml-building-img {
+            transform: translateY(-4px);
         }
 
         @media (min-width: 992px) {
@@ -457,7 +193,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
             justify-content: center;
         }
 
-        /* Bottom-Right Gold Triangle Corner Accent (Matches Reference) */
+        /* Bottom-Right Gold Triangle Corner Accent */
         .rml-benefit-card::after {
             content: "";
             position: absolute;
@@ -469,7 +205,6 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
             transition: all 0.3s ease;
         }
 
-        /* Hover Micro-Interaction */
         .rml-benefit-card:hover {
             transform: translateY(-6px);
             border-color: rgba(163, 120, 27, 0.45);
@@ -501,29 +236,50 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
             line-height: 1.4;
             color: var(--rml-navy, #0f1c2e);
         }
+
+        /* Bottom Centered Description Strip */
+        .rml-bottom-desc-box {
+            border-top: 1px solid rgba(163, 120, 27, 0.22);
+            max-width: 960px;
+        }
+
+        .rml-sec-text {
+            font-size: 0.98rem;
+            line-height: 1.72;
+            color: var(--rml-slate, #4a5568);
+        }
     </style>
+
     <div class="container py-lg-4">
-        <div class="row gy-5 align-items-start">
+        
+        <!-- Top Split Row: Left Title + Image | Right 5x2 Benefits Grid -->
+        <div class="row gy-5 align-items-center">
             
-            <!-- Left Sticky Intro Column -->
-            <div class="col-lg-4 rml-benefits-intro pe-lg-4" data-aos="fade-right" data-aos-duration="800">
+            <div class="col-12 text-center mb-3" data-aos="fade-down" data-aos-duration="700">
                 <h2 class="rml-sec-title fw-bold mb-4">
-                    <span class="text-navy d-block">Immediate</span>
-                    <span class="text-gold d-block">Regulatory</span>
-                    <span class="text-gold d-block">Presence</span>
+                    <span class="text-navy">Immediate</span>
+                    <span class="text-gold">Regulatory</span>
+                    <span class="text-gold">Presence</span>
                 </h2>
 
-                <p class="rml-sec-text mb-3">
+                <p class="rml-sec-text mb-3 w-75 m-auto">
                     Launch your regulated operations immediately with our ready-made licenses. These pre-approved financial, crypto, and gaming entities are legally established and ready for ownership transfer, allowing you to operate without waiting months for new regulatory authorization.
                 </p>
-
-                <p class="rml-sec-text mb-0">
+            </div>
+            <!-- Left Column: Title Top + Building Image Bottom -->
+            <div class="col-lg-4 rml-benefits-intro d-flex flex-column justify-content-between pe-lg-4 text-center text-lg-start mt-0" data-aos="fade-right" data-aos-duration="800">
+                <p class="rml-sec-text fw-medium text-navy mb-0">
                     Whether you are expanding cross-border, connecting payment rails, or entering regulated markets, our turnkey licensed entities provide a fast, compliant, and cost-effective solution.
                 </p>
+                <div class="rml-building-wrap mx-auto ms-lg-0 mt-2">
+                    <img src="<?= $img; ?>/immediate-corporate-presence.png" 
+                         alt="Immediate Regulatory Presence Headquarters" 
+                         class="img-fluid rml-building-img">
+                </div>
             </div>
 
-            <!-- Right Benefits Grid Column -->
-            <div class="col-lg-8 ps-lg-5">
+            <!-- Right Column: Unchanged 5x2 Benefits Grid -->
+            <div class="col-lg-8 ps-lg-5 mt-0" data-aos="fade-left" data-aos-duration="900">
                 
                 <!-- Slanted Gold "Benefits" Header + Horizontal Line -->
                 <div class="rml-benefits-header d-flex align-items-center mb-4" data-aos="fade-left" data-aos-duration="750">
@@ -533,7 +289,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     <div class="rml-tab-line flex-grow-1"></div>
                 </div>
 
-                <!-- 5x2 Responsive Card Grid (5 cols on XL, 3 on MD, 2 on SM) -->
+                <!-- 5x2 Responsive Card Grid -->
                 <div class="row row-cols-2 row-cols-md-3 row-cols-xl-5 g-3">
                     
                     <!-- Card 1 -->
@@ -640,375 +396,332 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
             </div>
 
         </div>
+
+        <!-- Bottom Centered Two-Column Description Strip -->
+        <div class="rml-bottom-desc-box mx-auto mt-5 pt-4 text-center" data-aos="fade-up" data-aos-delay="200">
+            
+        </div>
+
     </div>
 </section>
 
 <!-- Optional Flag Icons CDN (if not already included in your <head>) -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css">
 
-<!-- Global Jurisdictions Section (Exact Sample Card Layout) -->
-<section class="rml-jur-sample-section py-5">
-
+<!-- Global Jurisdictions Available Section -->
+<section class="rml-jur-clean-section py-5">
     <style>
-        /* Section Base */
-        .rml-jur-sample-section {
-            background-color: #f8f9fa;
+        /* Soft Light Grey Section Background (Matches Reference) */
+        .rml-jur-clean-section {
+            background-color: #f1f2f6;
         }
 
-        /* Header Styling */
-        .rml-reach-pill {
-            background-color: var(--rml-gold, #a3781b);
-            color: #ffffff;
-            font-size: 0.78rem;
-            letter-spacing: 0.04em;
-        }
-
-        .rml-side-line {
-            width: 75px;
-            height: 1.5px;
-            background: linear-gradient(90deg, transparent, var(--rml-gold, #a3781b));
-        }
-
-        .rml-heading-wrapper .rml-side-line:last-child {
-            background: linear-gradient(90deg, var(--rml-gold, #a3781b), transparent);
-        }
-
-        .rml-jur-title {
-            font-size: clamp(1.85rem, 3.2vw, 2.55rem);
+        /* Section Header */
+        .rml-jur-clean-title {
+            font-size: clamp(1.9rem, 3.2vw, 2.5rem);
+            color: #0b0f19;
             letter-spacing: -0.02em;
         }
 
-        .rml-jur-subtitle {
-            font-size: 0.96rem;
+        .rml-jur-clean-subtitle {
+            font-size: 0.98rem;
             line-height: 1.6;
-            color: var(--rml-slate, #4a5568);
+            color: #6b7280;
+            max-width: 560px;
         }
 
-        /* =========================================================
-        JURISDICTION CARD (EXACT MATCH TO UPLOADED SAMPLE IMAGE)
-        ========================================================= */
-        .rml-sample-card {
-            position: relative;
+        /* White Rounded Card */
+        .rml-clean-card {
             background-color: #ffffff;
             border-radius: 18px;
-            border: 1px solid rgba(15, 28, 46, 0.07);
-            box-shadow: 0 8px 26px rgba(15, 28, 46, 0.06);
-            overflow: hidden;
-            transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+            border: 1px solid rgba(15, 28, 46, 0.05);
+            box-shadow: 0 4px 20px rgba(15, 28, 46, 0.035);
+            padding: 2rem 1.85rem;
+            transition: transform 0.32s ease, box-shadow 0.32s ease, border-color 0.32s ease;
+            margin: 1rem!important;
         }
 
-        .rml-sample-card:hover {
+        .rml-clean-card:hover {
             transform: translateY(-6px);
-            border-color: rgba(163, 120, 27, 0.4);
-            box-shadow: 0 18px 36px rgba(15, 28, 46, 0.11);
+            border-color: rgba(163, 120, 27, 0.35);
+            box-shadow: 0 16px 32px rgba(15, 28, 46, 0.08);
         }
 
-        /* Inner Content Layer (Sits Above Landmark Image) */
-        .rml-card-inner {
-            position: relative;
-            z-index: 2;
-            padding: 1.75rem 1.85rem;
-            height: 100%;
-            display: flex;
-            flex-direction: column;
+        /* Title & Short Gold Underline */
+        .rml-clean-card-title {
+            font-size: 1.38rem;
+            color: #0b0f19;
+            letter-spacing: -0.01em;
         }
 
-        /* Vertical Gold Bar + Thin Horizontal Underline under Country Title */
-        .rml-v-bar {
-            width: 4.5px;
-            height: 24px;
+        .rml-clean-gold-line {
+            width: 54px;
+            height: 2px;
             background-color: var(--rml-gold, #a3781b);
-            border-radius: 2px;
-            display: inline-block;
+            margin-top: 0.65rem;
         }
 
-        .rml-h-underline {
-            width: 75px;
-            height: 1.5px;
-            background-color: rgba(163, 120, 27, 0.55);
-        }
-
-        /* Circular Flag on Top-Right with Drop Shadow */
-        .rml-top-flag {
-            width: 52px !important;
-            height: 52px;
+        /* Circular Flag on Top-Right */
+        .rml-clean-flag {
+            width: 34px;
+            height: 34px;
             border-radius: 50%;
-            border: 3px solid #ffffff;
-            box-shadow: 0 4px 14px rgba(15, 28, 46, 0.16);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
             background-size: cover;
             flex-shrink: 0;
         }
 
-        /* Body Description (Constrained slightly so right edge breathes) */
-        .rml-sample-desc {
+        /* Description Text */
+        .rml-clean-desc {
             font-size: 0.88rem;
-            line-height: 1.62;
-            color: #334155;
-            max-width: 86%;
+            line-height: 1.65;
+            color: #6b7280;
         }
 
-        /* "Ideal For:" Solid Gold Pill */
-        .rml-ideal-badge {
-            background-color: #b5892e;
-            color: #ffffff;
-            font-size: 0.78rem;
+        /* "Ideal For:" Label & Two-Column Bullet List */
+        .rml-clean-ideal-heading {
+            font-size: 0.85rem;
             font-weight: 700;
-            padding: 4px 14px;
-            border-radius: 6px;
-            letter-spacing: 0.02em;
+            color: #0b0f19;
         }
 
-        /* Stacked Cream Checkmark Pills on Bottom-Left */
-        .rml-check-pill {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background-color: #fbf7ef;
-            border: 1px solid rgba(163, 120, 27, 0.16);
-            color: var(--rml-navy, #0f1c2e);
-            font-size: 0.82rem;
-            font-weight: 600;
-            padding: 6px 14px;
-            border-radius: 50px;
+        .rml-clean-list {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 0;
+        }
+
+        .rml-clean-list li {
             position: relative;
-            z-index: 3;
-            transition: background-color 0.25s ease, transform 0.25s ease;
+            padding-left: 0.95rem;
+            font-size: 0.81rem;
+            line-height: 1.45;
+            color: #1f2937;
+            font-weight: 500;
+            margin-bottom: 0.55rem;
         }
 
-        .rml-check-pill i {
-            color: var(--rml-gold, #a3781b);
-            font-size: 1rem;
-            font-weight: bold;
+        .rml-clean-list li:last-child {
+            margin-bottom: 0;
         }
 
-        .rml-sample-card:hover .rml-check-pill {
-            background-color: #f6eedc;
-        }
-
-        /* =========================================================
-        SOFT-FEATHERED BOTTOM-RIGHT LANDMARK IMAGE OVERLAY
-        ========================================================= */
-        .rml-landmark-bg {
+        .rml-clean-list li::before {
+            content: "•";
             position: absolute;
-            bottom: 0;
-            right: 0;
-            width: 56%;
-            height: 62%;
-            background-size: cover;
-            background-position: bottom right;
-            background-repeat: no-repeat;
-            z-index: 1;
-            pointer-events: none;
-            transition: transform 0.5s ease;
-            /* Smooth radial + linear feathering into pure white card background */
-            -webkit-mask-image: radial-gradient(ellipse 85% 85% at 85% 85%, #000 38%, rgba(0, 0, 0, 0.45) 65%, transparent 92%);
-            mask-image: radial-gradient(ellipse 85% 85% at 85% 85%, #000 38%, rgba(0, 0, 0, 0.45) 75%, transparent 92%);
+            left: 0;
+            top: -1px;
+            color: #0b0f19;
+            font-weight: 700;
         }
 
-        .rml-sample-card:hover .rml-landmark-bg {
-            transform: scale(1.04);
-        }
-
-        /* Responsive Adjustments */
-        @media (max-width: 575.98px) {
-            .rml-card-inner {
-                padding: 1.4rem 1.35rem;
-            }
-            .rml-sample-desc {
-                max-width: 100%;
-            }
-            .rml-top-flag {
-                width: 44px;
-                height: 44px;
-            }
-            .rml-landmark-bg {
-                width: 65%;
-                height: 48%;
-                opacity: 0.75;
-            }
+        .rml-clean-card .fi.fis {
+            width: 2em;
         }
     </style>
+
     <div class="container py-lg-4">
         
-        <!-- Centered Section Header -->
-        <div class="text-center mx-auto mb-5" style="max-width: 720px;" data-aos="fade-up" data-aos-duration="750">
-            <span class="rml-reach-pill d-inline-block px-3 py-1 rounded-pill fw-semibold mb-2">
-                Our Global Reach
-            </span>
-            <div class="rml-heading-wrapper d-flex align-items-center justify-content-center gap-3 mb-2">
-                <span class="rml-side-line d-none d-md-inline-block"></span>
-                <h2 class="rml-jur-title fw-bold mb-0">
-                    <span class="text-navy">Global Jurisdictions</span>
-                    <span class="text-gold">Available</span>
-                </h2>
-                <span class="rml-side-line d-none d-md-inline-block"></span>
-            </div>
-            <p class="rml-jur-subtitle mb-0">
-                Choose from a wide range of trusted regulatory jurisdictions to acquire your ready-made license, each offering pre-approved compliance tailored to your business.
+        <!-- Centered Header -->
+        <div class="text-center mx-auto mb-5" data-aos="fade-up" data-aos-duration="750">
+            <h2 class="rml-jur-clean-title fw-bold mb-3">
+                Global Jurisdictions <span class="text-gold">Available</span>
+            </h2>
+            <p class="rml-jur-clean-subtitle mx-auto mb-0">
+                Explore our wide selection of pre-approved regulatory licenses tailored across premier international trade and financial hubs.
             </p>
         </div>
 
-        <!-- 2-Column Card Grid (Matches Sample Layout) -->
+        <!-- 3-Column x 2-Row Card Grid -->
         <div class="row g-4">
             
-            <!-- Card 1: United Kingdom -->
-            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="50">
-                <div class="rml-sample-card h-100">
-                    <!-- Bottom-Right Soft-Feathered Landmark Image -->
-                    <div class="rml-landmark-bg" style="background-image: url('<?= $img; ?>/United-Kingdom.png');"></div>
-
-                    <div class="rml-card-inner">
-                        <!-- Top Row: Title + Circular Flag -->
-                        <div class="d-flex justify-content-between align-items-start mb-3">
-                            <div class="rml-title-group">
-                                <div class="d-flex align-items-center gap-2">
-                                    <span class="rml-v-bar"></span>
-                                    <h4 class="fw-bold text-navy mb-0">United Kingdom</h4>
-                                </div>
-                                <div class="rml-h-underline mt-2"></div>
-                            </div>
-                            <span class="rml-top-flag fi fi-gb fis" title="United Kingdom"></span>
+            <!-- Card 1: UK -->
+            <div class="col-md-6 col-lg-4 mb-5" data-aos="fade-up" data-aos-delay="50">
+                <div class="rml-clean-card h-100 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start mb-3">
+                        <div>
+                            <h3 class="rml-clean-card-title fw-bold mb-0">UK</h3>
+                            <div class="rml-clean-gold-line"></div>
                         </div>
+                        <span class="rml-clean-flag fi fi-gb fis" title="United Kingdom"></span>
+                    </div>
 
-                        <!-- Description -->
-                        <p class="rml-sample-desc mb-4">
-                            Acquire an FCA-authorized Small EMI or Payment Institution license without waiting 12+ months for approval. UK licensed entities offer tier-1 international credibility and active safeguarding bank accounts.
-                        </p>
+                    <p class="rml-clean-desc mb-4">
+                        Acquire an FCA-authorized Small EMI or Payment Institution license without waiting for regulatory approval. UK licensed entities offer tier-1 international credibility and active safeguarding bank accounts.
+                    </p>
 
-                        <!-- Bottom Left: Ideal For Badge + Stacked Pills -->
-                        <div class="rml-ideal-block mt-auto">
-                            <span class="rml-ideal-badge d-inline-block mb-2">Ideal For:</span>
-                            <div class="d-flex flex-column align-items-start gap-2">
-                                <span class="rml-check-pill"><i class="bi bi-check2"></i> EMI & Payment Institutions</span>
-                                <span class="rml-check-pill"><i class="bi bi-check2"></i> Cross-Border FX & FinTech</span>
+                    <div class="mt-auto pt-2">
+                        <div class="rml-clean-ideal-heading mb-3">Ideal For:</div>
+                        <div class="row g-2">
+                            <div class="col-6">
+                                <ul class="rml-clean-list">
+                                    <li>EMI &amp; E-Money</li>
+                                    <li>Payment Institutions</li>
+                                    <li>FX &amp; Remittance</li>
+                                    <li>Open Banking</li>
+                                </ul>
+                            </div>
+                            <div class="col-6">
+                                <ul class="rml-clean-list">
+                                    <li>FinTech Platforms</li>
+                                    <li>Cross-Border Trade</li>
+                                    <li>Wealth Advisory</li>
+                                    <li>Digital Wallets</li>
+                                </ul>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Card 2: India (IN) -->
-            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-                <div class="rml-sample-card h-100">
-                    <div class="rml-landmark-bg" style="background-image: url('https://images.unsplash.com/photo-1549890762-0a3f8933bc76?auto=format&fit=crop&w=700&q=80');"></div>
-
-                    <div class="rml-card-inner">
-                        <div class="d-flex justify-content-between align-items-start mb-3">
-                            <div class="rml-title-group">
-                                <div class="d-flex align-items-center gap-2">
-                                    <span class="rml-v-bar"></span>
-                                    <h4 class="fw-bold text-navy mb-0">India (IN)</h4>
-                                </div>
-                                <div class="rml-h-underline mt-2"></div>
-                            </div>
-                            <span class="rml-top-flag fi fi-in fis" title="India"></span>
+            <!-- Card 2: Singapore -->
+            <div class="col-md-6 col-lg-4 mb-5" data-aos="fade-up" data-aos-delay="120">
+                <div class="rml-clean-card h-100 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start mb-3">
+                        <div>
+                            <h3 class="rml-clean-card-title fw-bold mb-0">Singapore</h3>
+                            <div class="rml-clean-gold-line"></div>
                         </div>
+                        <span class="rml-clean-flag fi fi-sg fis" title="Singapore"></span>
+                    </div>
 
-                        <p class="rml-sample-desc mb-4">
-                            Enter Europe's leading fintech and crypto hub with a pre-approved EU VASP or EMI entity. Our ready-made Indian licenses enable immediate EEA passporting and direct SEPA banking integration.
-                        </p>
+                    <p class="rml-clean-desc mb-4">
+                        Enter one of Asia's leading financial hubs with a MAS-regulated payment or fund management entity. Ready-made Singapore licenses enable instant APAC expansion with institutional banking access.
+                    </p>
 
-                        <div class="rml-ideal-block mt-auto">
-                            <span class="rml-ideal-badge d-inline-block mb-2">Ideal For:</span>
-                            <div class="d-flex flex-column align-items-start gap-2">
-                                <span class="rml-check-pill"><i class="bi bi-check2"></i> Crypto Exchanges & VASP</span>
-                                <span class="rml-check-pill"><i class="bi bi-check2"></i> EU-Wide Payment Services</span>
+                    <div class="mt-auto pt-2">
+                        <div class="rml-clean-ideal-heading mb-3">Ideal For:</div>
+                        <div class="row g-2">
+                            <div class="col-6">
+                                <ul class="rml-clean-list">
+                                    <li>FinTech &amp; Payments</li>
+                                    <li>Fund Management</li>
+                                    <li>Digital Token (DPT)</li>
+                                    <li>Wealth Structuring</li>
+                                </ul>
+                            </div>
+                            <div class="col-6">
+                                <ul class="rml-clean-list">
+                                    <li>APAC Expansion</li>
+                                    <li>Asset Management</li>
+                                    <li>Family Offices</li>
+                                    <li>Remittance Rails</li>
+                                </ul>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Card 3: UAE (Dubai) -->
-            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="150">
-                <div class="rml-sample-card h-100">
-                    <div class="rml-landmark-bg" style="background-image: url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=700&q=80');"></div>
-
-                    <div class="rml-card-inner">
-                        <div class="d-flex justify-content-between align-items-start mb-3">
-                            <div class="rml-title-group">
-                                <div class="d-flex align-items-center gap-2">
-                                    <span class="rml-v-bar"></span>
-                                    <h4 class="fw-bold text-navy mb-0">UAE</h4>
-                                </div>
-                                <div class="rml-h-underline mt-2"></div>
-                            </div>
-                            <span class="rml-top-flag fi fi-ae fis" title="UAE"></span>
+            <!-- Card 3: Hong Kong -->
+            <div class="col-md-6 col-lg-4 mb-5" data-aos="fade-up" data-aos-delay="190">
+                <div class="rml-clean-card h-100 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start mb-3">
+                        <div>
+                            <h3 class="rml-clean-card-title fw-bold mb-0">Hong Kong</h3>
+                            <div class="rml-clean-gold-line"></div>
                         </div>
+                        <span class="rml-clean-flag fi fi-hk fis" title="Hong Kong"></span>
+                    </div>
 
-                        <p class="rml-sample-desc mb-4">
-                            Start regulated operations immediately in the UAE with a ready-made DIFC, ADGM, or VARA licensed entity. Benefit from 100% foreign ownership, tax efficiency, and rapid regulatory handover[cite: 8, 9].
-                        </p>
+                    <p class="rml-clean-desc mb-4">
+                        Expand into Asia with a Hong Kong ready-made Money Service Operator (MSO) or SFC-licensed entity. Ideal for currency exchange, cross-border settlement, and regulated financial operations.
+                    </p>
 
-                        <div class="rml-ideal-block mt-auto">
-                            <span class="rml-ideal-badge d-inline-block mb-2">Ideal For:</span>
-                            <div class="d-flex flex-column align-items-start gap-2">
-                                <span class="rml-check-pill"><i class="bi bi-check2"></i> Virtual Assets & Web3</span>
-                                <span class="rml-check-pill"><i class="bi bi-check2"></i> Wealth & Brokerage Firms</span>
+                    <div class="mt-auto pt-2">
+                        <div class="rml-clean-ideal-heading mb-3">Ideal For:</div>
+                        <div class="row g-2">
+                            <div class="col-6">
+                                <ul class="rml-clean-list">
+                                    <li>MSO Remittance</li>
+                                    <li>Currency Exchange</li>
+                                    <li>Cross-Border Trade</li>
+                                    <li>Securities Advisory</li>
+                                </ul>
+                            </div>
+                            <div class="col-6">
+                                <ul class="rml-clean-list">
+                                    <li>Asset Management</li>
+                                    <li>Payment Gateways</li>
+                                    <li>Treasury Hubs</li>
+                                    <li>Global Settlement</li>
+                                </ul>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Card 4: Singapore -->
-            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-                <div class="rml-sample-card h-100">
-                    <div class="rml-landmark-bg" style="background-image: url('https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=700&q=80');"></div>
-
-                    <div class="rml-card-inner">
-                        <div class="d-flex justify-content-between align-items-start mb-3">
-                            <div class="rml-title-group">
-                                <div class="d-flex align-items-center gap-2">
-                                    <span class="rml-v-bar"></span>
-                                    <h4 class="fw-bold text-navy mb-0">Singapore</h4>
-                                </div>
-                                <div class="rml-h-underline mt-2"></div>
-                            </div>
-                            <span class="rml-top-flag fi fi-sg fis" title="Singapore"></span>
+            <!-- Card 4: UAE -->
+            <div class="col-md-6 col-lg-4 mb-5" data-aos="fade-up" data-aos-delay="260">
+                <div class="rml-clean-card h-100 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start mb-3">
+                        <div>
+                            <h3 class="rml-clean-card-title fw-bold mb-0">UAE</h3>
+                            <div class="rml-clean-gold-line"></div>
                         </div>
+                        <span class="rml-clean-flag fi fi-ae fis" title="UAE"></span>
+                    </div>
 
-                        <p class="rml-sample-desc mb-4">
-                            Enter one of Asia's leading financial hubs with a MAS-regulated payment or fund management entity. Ready-made Singapore licenses enable instant APAC expansion with institutional banking[cite: 8, 9].
-                        </p>
+                    <p class="rml-clean-desc mb-4">
+                        Start regulated operations immediately in the UAE with a ready-made DIFC, ADGM, or VARA licensed entity. Benefit from 100% foreign ownership, tax efficiency, and rapid regulatory handover.
+                    </p>
 
-                        <div class="rml-ideal-block mt-auto">
-                            <span class="rml-ideal-badge d-inline-block mb-2">Ideal For:</span>
-                            <div class="d-flex flex-column align-items-start gap-2">
-                                <span class="rml-check-pill"><i class="bi bi-check2"></i> FinTech & Digital Payments</span>
-                                <span class="rml-check-pill"><i class="bi bi-check2"></i> Fund & Asset Management</span>
+                    <div class="mt-auto pt-2">
+                        <div class="rml-clean-ideal-heading mb-3">Ideal For:</div>
+                        <div class="row g-2">
+                            <div class="col-6">
+                                <ul class="rml-clean-list">
+                                    <li>VARA Crypto &amp; Web3</li>
+                                    <li>Brokerage &amp; FX</li>
+                                    <li>FinTech Innovation</li>
+                                    <li>Wealth Advisory</li>
+                                </ul>
+                            </div>
+                            <div class="col-6">
+                                <ul class="rml-clean-list">
+                                    <li>Financial Services</li>
+                                    <li>Fund Management</li>
+                                    <li>MENA Expansion</li>
+                                    <li>Payment Processing</li>
+                                </ul>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Card 5: Hong Kong -->
-            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="250">
-                <div class="rml-sample-card h-100">
-                    <div class="rml-landmark-bg" style="background-image: url('https://images.unsplash.com/photo-1536599018102-9f803c140fc1?auto=format&fit=crop&w=700&q=80');"></div>
-
-                    <div class="rml-card-inner">
-                        <div class="d-flex justify-content-between align-items-start mb-3">
-                            <div class="rml-title-group">
-                                <div class="d-flex align-items-center gap-2">
-                                    <span class="rml-v-bar"></span>
-                                    <h4 class="fw-bold text-navy mb-0">Hong Kong</h4>
-                                </div>
-                                <div class="rml-h-underline mt-2"></div>
-                            </div>
-                            <span class="rml-top-flag fi fi-hk fis" title="Hong Kong"></span>
+            <!-- Card 5: Lithuania (EU) -->
+            <div class="col-md-6 col-lg-4 mb-5" data-aos="fade-up" data-aos-delay="330">
+                <div class="rml-clean-card h-100 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start mb-3">
+                        <div>
+                            <h3 class="rml-clean-card-title fw-bold mb-0">Lithuania (EU)</h3>
+                            <div class="rml-clean-gold-line"></div>
                         </div>
+                        <span class="rml-clean-flag fi fi-in fis" title="Lithuania"></span>
+                    </div>
 
-                        <p class="rml-sample-desc mb-4">
-                            Expand into Asia with a Hong Kong ready-made Money Service Operator (MSO) or SFC license. Ideal for cross-border currency exchange, international remittance, and multi-currency settlement.
-                        </p>
+                    <p class="rml-clean-desc mb-4">
+                        Acquire a pre-incorporated Indian company and start business operations immediately. Our shelf companies are fully compliant and ideal for domestic and international investors looking for a quick business setup. 
+                    </p>
 
-                        <div class="rml-ideal-block mt-auto">
-                            <span class="rml-ideal-badge d-inline-block mb-2">Ideal For:</span>
-                            <div class="d-flex flex-column align-items-start gap-2">
-                                <span class="rml-check-pill"><i class="bi bi-check2"></i> Money Service & Remittance</span>
-                                <span class="rml-check-pill"><i class="bi bi-check2"></i> Cross-Border Settlement</span>
+                    <div class="mt-auto pt-2">
+                        <div class="rml-clean-ideal-heading mb-3">Ideal For:</div>
+                        <div class="row g-2">
+                            <div class="col-6">
+                                <ul class="rml-clean-list">
+                                    <li>IT Companies</li>
+                                    <li>Consulting Firms</li>
+                                    <li>Trading Businesses</li>
+                                    <li>Import & Export</li>
+                                </ul>
+                            </div>
+                            <div class="col-6">
+                                <ul class="rml-clean-list">
+                                    <li>E-commerce</li>
+                                    <li>Manufacturing</li>
+                                    <li>Professional Service</li>
+                                </ul>
                             </div>
                         </div>
                     </div>
@@ -1016,209 +729,46 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
             </div>
 
             <!-- Card 6: Mauritius -->
-            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
-                <div class="rml-sample-card h-100">
-                    <div class="rml-landmark-bg" style="background-image: url('https://images.unsplash.com/photo-1542359649-31e03cd4d909?auto=format&fit=crop&w=700&q=80');"></div>
-
-                    <div class="rml-card-inner">
-                        <div class="d-flex justify-content-between align-items-start mb-3">
-                            <div class="rml-title-group">
-                                <div class="d-flex align-items-center gap-2">
-                                    <span class="rml-v-bar"></span>
-                                    <h4 class="fw-bold text-navy mb-0">Mauritius</h4>
-                                </div>
-                                <div class="rml-h-underline mt-2"></div>
-                            </div>
-                            <span class="rml-top-flag fi fi-mu fis" title="Mauritius"></span>
+            <div class="col-md-6 col-lg-4 mb-5" data-aos="fade-up" data-aos-delay="400">
+                <div class="rml-clean-card h-100 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start mb-3">
+                        <div>
+                            <h3 class="rml-clean-card-title fw-bold mb-0">Mauritius</h3>
+                            <div class="rml-clean-gold-line"></div>
                         </div>
-
-                        <p class="rml-sample-desc mb-4">
-                            Mauritius is a preferred whitelisted jurisdiction for FSC Investment Dealer (Forex/CFD) licenses and global funds[cite: 8, 9]. Our ready-made entities provide tax-efficient, globally recognized regulatory structures.
-                        </p>
-
-                        <div class="rml-ideal-block mt-auto">
-                            <span class="rml-ideal-badge d-inline-block mb-2">Ideal For:</span>
-                            <div class="d-flex flex-column align-items-start gap-2">
-                                <span class="rml-check-pill"><i class="bi bi-check2"></i> Forex & CFD Brokerages</span>
-                                <span class="rml-check-pill"><i class="bi bi-check2"></i> Global Investment Funds</span>
-                            </div>
-                        </div>
+                        <span class="rml-clean-flag fi fi-mu fis" title="Mauritius"></span>
                     </div>
-                </div>
-            </div>
 
-        </div>
-    </div>
-</section>
-
-<!-- Ready-Made License CTA Section -->
-<section class="rml-cta-section position-relative overflow-hidden pt-5 pb-0">
-
-    <style>
-        /* Section Base */
-        .rml-cta-section {
-            background-color: #ffffff;
-            border-top: 1px solid rgba(15, 28, 46, 0.06);
-        }
-
-        /* Top-Right Subtle Dotted Globe Watermark (Matches Reference) */
-        .rml-cta-globe-bg {
-            position: absolute;
-            top: -40px;
-            right: -40px;
-            width: 340px;
-            height: 340px;
-            border-radius: 50%;
-            background-image: radial-gradient(rgba(163, 120, 27, 0.25) 1.5px, transparent 1.5px);
-            background-size: 11px 11px;
-            opacity: 0.55;
-            -webkit-mask-image: radial-gradient(circle at 65% 35%, black 20%, transparent 72%);
-            mask-image: radial-gradient(circle at 65% 35%, black 20%, transparent 72%);
-            pointer-events: none;
-            z-index: 1;
-        }
-
-        /* Left Cutout Image Alignment (Sits Flush on Bottom Edge) */
-        .rml-cta-img-wrap {
-            position: relative;
-            margin-left: -2rem;
-        }
-
-        .rml-cta-building {
-            max-height: 410px;
-            width: auto;
-            object-fit: contain;
-            display: block;
-            transition: transform 0.5s ease;
-        }
-
-        .rml-cta-section:hover .rml-cta-building {
-            transform: translateY(-4px);
-        }
-
-        /* Right Typography */
-        .rml-cta-title {
-            font-size: clamp(2rem, 3.4vw, 2.75rem);
-            line-height: 1.15;
-            letter-spacing: -0.02em;
-        }
-
-        .rml-cta-bar {
-            width: 58px;
-            height: 4px;
-            background-color: var(--rml-gold, #a3781b);
-            border-radius: 2px;
-        }
-
-        .rml-cta-desc {
-            font-size: 0.98rem;
-            line-height: 1.68;
-            color: var(--rml-slate, #4a5568);
-        }
-
-        /* Primary Solid Gold Button */
-        .rml-cta-btn-solid {
-            background-color: var(--rml-gold, #a3781b);
-            color: #ffffff;
-            border: 1.5px solid var(--rml-gold, #a3781b);
-            border-radius: 8px;
-            font-size: 0.95rem;
-            transition: all 0.3s ease;
-            box-shadow: 0 6px 18px rgba(163, 120, 27, 0.22);
-        }
-
-        .rml-cta-btn-solid:hover {
-            background-color: #876111;
-            border-color: #876111;
-            color: #ffffff;
-            transform: translateY(-2px);
-            box-shadow: 0 10px 22px rgba(163, 120, 27, 0.3);
-        }
-
-        .rml-cta-btn-solid i {
-            transition: transform 0.3s ease;
-        }
-
-        .rml-cta-btn-solid:hover i {
-            transform: translateX(4px);
-        }
-
-        /* Secondary Outlined Gold Button (Matches Reference) */
-        .rml-cta-btn-outline {
-            background-color: #ffffff;
-            color: var(--rml-gold, #a3781b);
-            border: 1.5px solid rgba(163, 120, 27, 0.55);
-            border-radius: 8px;
-            font-size: 0.95rem;
-            transition: all 0.3s ease;
-        }
-
-        .rml-cta-btn-outline:hover {
-            background-color: rgba(163, 120, 27, 0.08);
-            border-color: var(--rml-gold, #a3781b);
-            color: #876111;
-            transform: translateY(-2px);
-        }
-
-        /* Responsive Adjustments */
-        @media (max-width: 991.98px) {
-            .rml-cta-img-wrap {
-                margin-left: 0;
-                display: flex;
-                justify-content: center;
-            }
-            .rml-cta-building {
-                max-height: 320px;
-            }
-        }
-    </style>
-    <!-- Subtle Top-Right Dotted Globe Watermark -->
-    <div class="rml-cta-globe-bg d-none d-md-block" aria-hidden="true"></div>
-
-    <div class="container position-relative z-2">
-        <div class="row align-items-end gy-5">
-            
-            <!-- Left Architectural Cutout Image (Flush Bottom Alignment) -->
-            <div class="col-lg-6 order-2 order-lg-1 text-center text-lg-start" data-aos="fade-up" data-aos-duration="850">
-                <div class="rml-cta-img-wrap">
-                    <img src="<?= $img; ?>/Ready-to-Start-Your-Business-Today.png" 
-                         alt="Corporate Financial Headquarters" 
-                         class="img-fluid rml-cta-building">
-                </div>
-            </div>
-
-            <!-- Right CTA Content Column -->
-            <div class="col-lg-6 order-1 order-lg-2 pb-lg-5 mb-lg-4" data-aos="fade-left" data-aos-duration="850" data-aos-delay="100">
-                <div class="rml-cta-content ps-lg-3">
-                    
-                    <h2 class="rml-cta-title fw-bold mb-3">
-                        <span class="text-navy d-block">Ready to Acquire Your</span>
-                        <span class="text-gold d-block">License Today?</span>
-                    </h2>
-
-                    <!-- Short Gold Underline Accent -->
-                    <div class="rml-cta-bar mb-4"></div>
-
-                    <p class="rml-cta-desc mb-4">
-                        Skip lengthy regulatory approval procedures and launch your operations with a fully compliant ready-made license[cite: 11]. Our specialists will guide you through jurisdiction selection, ownership transfer, safeguarding bank accounts, and post-transfer compliance to ensure a seamless experience[cite: 11].
+                    <p class="rml-clean-desc mb-4">
+                        Mauritius is a preferred whitelisted jurisdiction for FSC Investment Dealer (Forex/CFD) licenses and global funds. Our ready-made entities provide tax-efficient, globally recognized regulatory structures.
                     </p>
 
-                    <!-- Dual Action Buttons (Solid Gold + Outlined) -->
-                    <div class="d-flex flex-wrap align-items-center gap-3 pt-1">
-                        <a href="#get-started" class="btn rml-cta-btn-solid d-inline-flex align-items-center gap-2 px-4 py-3 fw-semibold">
-                            <span>Get Started Now</span>
-                            <i class="bi bi-arrow-right"></i>
-                        </a>
-
-                        <a href="#contact-specialist" class="btn rml-cta-btn-outline d-inline-flex align-items-center gap-2 px-4 py-3 fw-semibold">
-                            <span>Speak to a Specialist</span>
-                        </a>
+                    <div class="mt-auto pt-2">
+                        <div class="rml-clean-ideal-heading mb-3">Ideal For:</div>
+                        <div class="row g-2">
+                            <div class="col-6">
+                                <ul class="rml-clean-list">
+                                    <li>Forex &amp; CFD Brokers</li>
+                                    <li>Investment Dealers</li>
+                                    <li>Global Funds (CIS)</li>
+                                    <li>Wealth Structuring</li>
+                                </ul>
+                            </div>
+                            <div class="col-6">
+                                <ul class="rml-clean-list">
+                                    <li>Payment Intermediary</li>
+                                    <li>Asset Management</li>
+                                    <li>Family Offices</li>
+                                    <li>Global Investments</li>
+                                </ul>
+                            </div>
+                        </div>
                     </div>
-
                 </div>
             </div>
 
         </div>
     </div>
 </section>
+
 <?php include ROOT_PATH . '/elements/footer.php'; ?>

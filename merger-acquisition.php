@@ -110,7 +110,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
     --ma-gold-dark: #967234;
     --ma-bg: #ebedf0;
     --ma-card-border: #e2e5ea;
-    --ma-active-blue: #1890ff;
+    --ma-active-blue: #003567;
     --ma-text-dark: #111111;
     --ma-text-muted: #4a4f55;
   }
@@ -164,8 +164,8 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
   .ma-card:hover,
   .ma-card:focus-within {
     transform: translateY(-6px);
-    border-color: var(--ma-active-blue);
-    box-shadow: 0 18px 40px rgba(24, 144, 255, 0.12);
+    border-color: var(--ma-gold);
+    box-shadow: 0 12px 28px rgba(17, 17, 17, 0.2);
   }
 
   /* Card Header (Title Left, SVG Icon Right) */
@@ -494,20 +494,9 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
     box-shadow: 0 12px 28px rgba(17, 17, 17, 0.06);
   }
 
-  .phase-item[data-phase="03"]:hover,
-  .phase-item[data-phase="03"]:focus-within,
-  .phase-item[data-phase="03"].is-active {
-    border-left-color: var(--ma-exec-navy);
-  }
-
   .phase-item:hover .phase-num,
   .phase-item.is-active .phase-num {
     transform: translateX(4px);
-  }
-
-  .phase-item[data-phase="03"]:hover .phase-num,
-  .phase-item[data-phase="03"].is-active .phase-num {
-    color: var(--ma-exec-navy);
   }
 
   /* Dim non-active phases smoothly when one is focused */
