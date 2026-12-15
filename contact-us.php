@@ -17,14 +17,13 @@ $img    = BASE_URL . BASE_FOLDER . $imgDir;
 
   .ac-hero-section {
     position: relative;
-    min-height: 600px;
+    min-height: 500px;
     background-color: var(--ac-bg);
     overflow: hidden;
     display: flex;
     /* Align to top-start so text stays in the clean upper negative space */
     align-items: flex-start;
     padding-top: 4rem;
-    padding-bottom: 0.1rem;
   }
 
   /* Skyline Background: Anchored bottom-right so left text remains clear */
@@ -568,11 +567,11 @@ $img    = BASE_URL . BASE_FOLDER . $imgDir;
     
     <!-- Top Section Header -->
     <div class="row align-items-end justify-content-between g-3 mb-4">
-      <div class="col-lg-6" data-aos="fade-right" data-aos-duration="750">
+      <div class="col-lg-6"><!-- data-aos="fade-right" data-aos-delay="320" data-aos-duration="550" -->
         <p class="go-eyebrow">Our Global Presence</p>
         <h2 class="go-heading mb-0">Global offices</h2>
       </div>
-      <div class="col-lg-6 text-lg-end" data-aos="fade-left" data-aos-duration="750">
+      <div class="col-lg-6 text-lg-end"><!-- data-aos="fade-left" data-aos-delay="320" data-aos-duration="550" -->
         <p class="go-header-desc ms-lg-auto mb-0">
           Choose a location to find office details and plan your visit.<br class="d-none d-md-inline">
           Our central team can help arrange a meeting.
@@ -777,22 +776,22 @@ $img    = BASE_URL . BASE_FOLDER . $imgDir;
           }
         ]
       },
-      {
-        id: 'uk',
-        name: 'UK',
-        continent: 'europe',
-        flag: `${imgBase}/uk.png?v=${fileVer}`,
-        offices: [
-          {
-            city: 'London (City)',
-            badge: 'European Hub',
-            address: '30 St Mary Axe, Level 14, City of London,<br>London EC3A 8BF, United Kingdom',
-            email: 'uk@devotiongroup.org',
-            phone: '+44 20 7000 0000',
-            mapUrl: 'https://maps.google.com/?q=30+St+Mary+Axe+London+EC3A+8BF'
-          }
-        ]
-      }
+      // {
+      //   id: 'uk',
+      //   name: 'UK',
+      //   continent: 'europe',
+      //   flag: `${imgBase}/uk.png?v=${fileVer}`,
+      //   offices: [
+      //     {
+      //       city: 'London (City)',
+      //       badge: 'European Hub',
+      //       address: '30 St Mary Axe, Level 14, City of London,<br>London EC3A 8BF, United Kingdom',
+      //       email: 'uk@devotiongroup.org',
+      //       phone: '+44 20 7000 0000',
+      //       mapUrl: 'https://maps.google.com/?q=30+St+Mary+Axe+London+EC3A+8BF'
+      //     }
+      //   ]
+      // }
     ];
 
     const continentBtns = document.querySelectorAll('.go-continent-btn');

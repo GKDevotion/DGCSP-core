@@ -347,23 +347,200 @@
             border-color: #7d5e27;
             box-shadow: 0 6px 18px rgba(171, 129, 57, 0.25);
         }
+
+
+        .country-selector-wrapper {
+            display: flex;
+            justify-content: center;
+            position: relative;
+            z-index: 100;
+        }
+
+        .custom-country-select {
+            position: relative;
+            width: 300px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .country-select-trigger {
+            width: 100%;
+            min-height: 48px;
+            padding: 12px 18px;
+            background: #ffffff;
+            border: 1px solid #b38f51;
+            border-radius: 30px;
+            color: #333333;
+            font-size: 14px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            cursor: pointer;
+            transition: all .3s ease;
+            box-shadow: 0 3px 12px rgba(179, 143, 81, .10);
+        }
+
+        .country-select-trigger:hover {
+            border-color: #b38f51;
+            box-shadow: 0 4px 16px rgba(179, 143, 81, .18);
+        }
+
+        .dropdown-arrow {
+            width: 9px;
+            height: 9px;
+            border-right: 1.5px solid #b38f51;
+            border-bottom: 1.5px solid #b38f51;
+            transform: rotate(45deg);
+            transition: transform .3s ease;
+            margin-top: -5px;
+        }
+
+        .custom-country-select.open .dropdown-arrow {
+            transform: rotate(225deg);
+            margin-top: 5px;
+        }
+
+        /* Dropdown Menu */
+        .country-options {
+            position: absolute;
+            top: calc(100% + 10px);
+            left: 0;
+            width: 100%;
+            background: #ffffff;
+            border: 1px solid rgba(179, 143, 81, .35);
+            border-radius: 14px;
+            padding: 7px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, .10);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-8px);
+            transition: all .25s ease;
+            z-index: 999;
+        }
+
+        .custom-country-select.open .country-options {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        /* Country Items */
+        .country-option {
+            padding: 11px 14px;
+            font-size: 14px;
+            font-weight: 400;
+            color: #333333;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: color .2s ease, background .2s ease;
+        }
+
+        /* Golden Hover */
+        .country-option:hover {
+            background: transparent;
+            color: #b38f51;
+        }
+
+        /* Selected Country */
+        .country-option.selected {
+            color: #b38f51;
+            font-weight: 600;
+            background: rgba(179, 143, 81, .08);
+        }
+
+        @media (max-width: 576px) {
+            .custom-country-select {
+                width: 90%;
+                max-width: 300px;
+            }
+        }
+
     </style>
 
     <?php
     if( !isset( $_GET['cp'] ) ) {
         ?>
         <!-- Country Select Dropdown -->
-        <div class="country-selector-wrapper">
-            <select class="country-select-dropdown" id="countryDropdown" onchange="navigateToJurisdiction(this.value)">
-                <option value="" disabled selected>-- Select Country / Jurisdiction --</option>
-                <option value="<?= BASE_URL.BASE_FOLDER ?>/mauritius-company-registration">Mauritius</option>
-                <option value="<?= BASE_URL.BASE_FOLDER ?>/uae-company-registration">UAE</option>
-                <option value="<?= BASE_URL.BASE_FOLDER ?>/hongkong-company-registration">Hong Kong</option>
-                <option value="<?= BASE_URL.BASE_FOLDER ?>/singapore-company-registration">Singapore</option>
-                <option value="<?= BASE_URL.BASE_FOLDER ?>/india-company-registration">India</option>
-                <option value="<?= BASE_URL.BASE_FOLDER ?>/uk-company-registration">United Kingdom (UK)</option>
-            </select>
-        </div>
+        
+            <div class="country-selector-wrapper">
+                <div class="custom-country-select" id="countrySelect">
+
+                    <button type="button" class="country-select-trigger">
+                        <span id="selectedCountry">
+                            -- Select Country / Jurisdiction --
+                        </span>
+                        <span class="dropdown-arrow"></span>
+                    </button>
+
+                    <div class="country-options">
+                        <div class="country-option"
+                            data-value="http://127.0.0.1/core/devotion-group-csp/global/mauritius-company-registration">
+                            Mauritius
+                        </div>
+
+                        <div class="country-option"
+                            data-value="http://127.0.0.1/core/devotion-group-csp/global/uae-company-registration">
+                            UAE
+                        </div>
+
+                        <div class="country-option"
+                            data-value="http://127.0.0.1/core/devotion-group-csp/global/hongkong-company-registration">
+                            Hong Kong
+                        </div>
+
+                        <div class="country-option"
+                            data-value="http://127.0.0.1/core/devotion-group-csp/global/singapore-company-registration">
+                            Singapore
+                        </div>
+
+                        <div class="country-option"
+                            data-value="http://127.0.0.1/core/devotion-group-csp/global/india-company-registration">
+                            India
+                        </div>
+
+                        <div class="country-option"
+                            data-value="http://127.0.0.1/core/devotion-group-csp/global/uk-company-registration">
+                            United Kingdom (UK)
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <script>
+                
+                const countrySelect = document.getElementById('countrySelect');
+                const trigger = countrySelect.querySelector('.country-select-trigger');
+                const options = countrySelect.querySelectorAll('.country-option');
+                const selectedCountry = document.getElementById('selectedCountry');
+
+                trigger.addEventListener('click', function () {
+                    countrySelect.classList.toggle('open');
+                });
+
+                options.forEach(option => {
+                    option.addEventListener('click', function () {
+
+                        const url = this.dataset.value;
+
+                        selectedCountry.textContent = this.textContent.trim();
+
+                        options.forEach(item => item.classList.remove('selected'));
+                        this.classList.add('selected');
+
+                        countrySelect.classList.remove('open');
+
+                        if (url) {
+                            window.location.href = url;
+                        }
+                    });
+                });
+
+                document.addEventListener('click', function (event) {
+                    if (!countrySelect.contains(event.target)) {
+                        countrySelect.classList.remove('open');
+                    }
+                });
+
+            </script>
         <?php
     } else {
         if( isset( $_GET['cp'] ) && ( 
