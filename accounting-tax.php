@@ -170,7 +170,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
 
     <!-- 1. HERO -->
     <header class="ip-hero">
-        <img src="<?= $img ?>/hero-bg.webp?v=<?= FILE_VERSISON ?>" alt="" class="ip-hero__bg" width="2300" height="795" fetchpriority="high">
+        <img src="<?= $img ?>/Accounting-Tax-Advisory.png?v=<?= FILE_VERSISON ?>" alt="" class="ip-hero__bg" width="2300" height="795" fetchpriority="high">
         <div class="container ip-hero__content">
             <div class="row">
                 <div class="col-lg-6 col-md-8">
@@ -186,13 +186,139 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
 
     <!-- 2. WHAT ARE GLOBAL ACCOUNTING & CORPORATE TAX SERVICES -->
     <section class="ip-about">
-        <div class="ip-float ip-float--a d-none d-md-block" style="top: 12%; left: 3%; width: 70px;"><img src="<?= $obj ?>/golden-square.png" alt=""></div>
-        <div class="ip-float ip-float--b d-none d-md-block" style="bottom: 8%; right: 4%; width: 90px;"><img src="<?= $obj ?>/brown-ring.png" alt=""></div>
         <div class="container position-relative" style="z-index: 2;">
             <div class="row align-items-center g-5">
                 <div class="col-lg-6" data-aos="fade-right">
-                    <img src="<?= $img ?>/accounting-sketch.webp" alt="Accounting, audit, report, calculation, balance, analyze and consult workflow" class="ip-about__img" width="2488" height="1660" loading="lazy">
+                    <style>
+                        /* Accounting illustration: reveal diagram items and their connectors in sequence */
+                        .accounting-animation {
+                            position: relative;
+                            width: 100%;
+                            max-width: 650px;
+                            aspect-ratio: 2048 / 1366;
+                            margin: 0 auto;
+                            isolation: isolate;
+                        }
+
+                        .accounting-step {
+                            position: absolute;
+                            inset: 0;
+                            display: block;
+                            width: 100%;
+                            height: 100%;
+                            object-fit: fill;
+                            opacity: 0;
+                            pointer-events: none;
+                            will-change: opacity;
+                        }
+
+                        /* Main diagram labels / icons */
+                        .step-report      { clip-path: inset(21% 65% 62% 1%); }
+                        .step-audit       { clip-path: inset(2% 39% 82% 28%); }
+                        .step-calculation { clip-path: inset(21% 0% 62% 56%); }
+                        .step-accounting  { clip-path: inset(44% 25% 40% 27%); }
+                        .step-balance     { clip-path: inset(62% 66% 17% 0%); }
+                        .step-analyze     { clip-path: inset(63% 0% 17% 63%); }
+                        .step-consult     { clip-path: inset(78% 34% 1% 30%); }
+
+                        /* Connector segments are separate layers, so they appear between their related items. */
+                        .line-report      { clip-path: inset(28% 57% 44% 34%); }
+                        .line-audit       { clip-path: inset(14% 48% 43% 48%); }
+                        .line-calculation { clip-path: inset(33% 13% 43% 84%); }
+                        .line-balance     { clip-path: inset(51% 72% 29% 17%); }
+                        .line-analyze     { clip-path: inset(51% 8% 29% 73%); }
+                        .line-consult     { clip-path: inset(60% 48% 13% 50%); }
+
+                        .accounting-animation.is-visible .accounting-step {
+                            animation: accountingReveal .65s ease-out forwards;
+                        }
+
+                        /* Nodes and connectors alternate to follow the hand-drawn workflow. */
+                        .accounting-animation.is-visible .step-report      { animation-delay: .15s; }
+                        .accounting-animation.is-visible .line-report      { animation-delay: .30s; }
+                        .accounting-animation.is-visible .step-audit       { animation-delay: .45s; }
+                        .accounting-animation.is-visible .line-audit       { animation-delay: .60s; }
+                        .accounting-animation.is-visible .step-calculation { animation-delay: .75s; }
+                        .accounting-animation.is-visible .line-calculation { animation-delay: .90s; }
+                        .accounting-animation.is-visible .step-accounting  { animation-delay: 1.05s; }
+                        .accounting-animation.is-visible .line-balance     { animation-delay: 1.20s; }
+                        .accounting-animation.is-visible .step-balance     { animation-delay: 1.35s; }
+                        .accounting-animation.is-visible .line-analyze     { animation-delay: 1.50s; }
+                        .accounting-animation.is-visible .step-analyze     { animation-delay: 1.65s; }
+                        .accounting-animation.is-visible .line-consult     { animation-delay: 1.80s; }
+                        .accounting-animation.is-visible .step-consult     { animation-delay: 1.95s; }
+
+                        @keyframes accountingReveal {
+                            from { opacity: 0; }
+                            to   { opacity: 1; }
+                        }
+
+                        @media (max-width: 767px) {
+                            .accounting-animation { max-width: 100%; }
+                        }
+
+                        @media (prefers-reduced-motion: reduce) {
+                            .accounting-step {
+                                animation: none !important;
+                                opacity: 1;
+                            }
+                        }
+                    </style>
+
+                    <div class="accounting-animation" data-accounting-animation>
+                        <!-- 1. Report -->
+                        <img src="<?= $img ?>/accounting-sketch.webp" class="accounting-step step-report" alt="" aria-hidden="true">
+                        <!-- 2. Report connector -->
+                        <img src="<?= $img ?>/accounting-sketch.webp" class="accounting-step line-report" alt="" aria-hidden="true">
+                        <!-- 3. Audit -->
+                        <img src="<?= $img ?>/accounting-sketch.webp" class="accounting-step step-audit" alt="" aria-hidden="true">
+                        <!-- 4. Audit connector -->
+                        <img src="<?= $img ?>/accounting-sketch.webp" class="accounting-step line-audit" alt="" aria-hidden="true">
+                        <!-- 5. Calculation -->
+                        <img src="<?= $img ?>/accounting-sketch.webp" class="accounting-step step-calculation" alt="" aria-hidden="true">
+                        <!-- 6. Calculation connector -->
+                        <img src="<?= $img ?>/accounting-sketch.webp" class="accounting-step line-calculation" alt="" aria-hidden="true">
+                        <!-- 7. Main accounting node -->
+                        <img src="<?= $img ?>/accounting-sketch.webp" class="accounting-step step-accounting" alt="" aria-hidden="true">
+                        <!-- 8-13. Branch connectors and their nodes -->
+                        <img src="<?= $img ?>/accounting-sketch.webp" class="accounting-step line-balance" alt="" aria-hidden="true">
+                        <img src="<?= $img ?>/accounting-sketch.webp" class="accounting-step step-balance" alt="" aria-hidden="true">
+                        <img src="<?= $img ?>/accounting-sketch.webp" class="accounting-step line-analyze" alt="" aria-hidden="true">
+                        <img src="<?= $img ?>/accounting-sketch.webp" class="accounting-step step-analyze" alt="" aria-hidden="true">
+                        <img src="<?= $img ?>/accounting-sketch.webp" class="accounting-step line-consult" alt="" aria-hidden="true">
+                        <img src="<?= $img ?>/accounting-sketch.webp" class="accounting-step step-consult" alt="" aria-hidden="true">
+                    </div>
+
+                    <script>
+                        (function () {
+                            const diagrams = document.querySelectorAll('[data-accounting-animation]');
+                            if (!diagrams.length) return;
+
+                            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                                diagrams.forEach((diagram) => diagram.classList.add('is-visible'));
+                                return;
+                            }
+
+                            if (!('IntersectionObserver' in window)) {
+                                diagrams.forEach((diagram) => diagram.classList.add('is-visible'));
+                                return;
+                            }
+
+                            const observer = new IntersectionObserver((entries) => {
+                                entries.forEach((entry) => {
+                                    if (entry.isIntersecting) {
+                                        entry.target.classList.add('is-visible');
+                                    } else {
+                                        entry.target.classList.remove('is-visible');
+                                    }
+                                });
+                            }, { threshold: 0.25 });
+
+                            diagrams.forEach((diagram) => observer.observe(diagram));
+                        })();
+                    </script>
                 </div>
+
                 <div class="col-lg-6" data-aos="fade-left" data-aos-delay="150">
                     <h2 class="ip-title">What are Global Accounting &amp; Corporate Tax Services?</h2>
                     <span class="ip-line"></span>
@@ -442,19 +568,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
         </div>
     </section>
 
-    <!-- 5. CALL TO ACTION -->
-    <section class="ip-cta" id="contact">
-        <img src="<?= $img ?>/cta-bg-compliance-partnership-checklist.jpg" alt="" class="ip-cta__bg" width="2300" height="795" loading="lazy">
-        <div class="container ip-cta__content">
-            <div class="row">
-                <div class="col-lg-7 offset-lg-5" data-aos="fade-left">
-                    <h2 class="ip-title">Optimize Your Global Entity<br>Governance Today</h2>
-                    <p>Partner with Devotion Global CSP for seamless compliance across all operational territories.</p>
-                    <a href="mailto:contact@devotioncsp.com" class="ip-btn ip-btn--pill">Speak with a CSP Advisor</a>
-                </div>
-            </div>
-        </div>
-    </section>
+    <?php include ROOT_PATH . '/elements/speak-with-csp-advisor.php'; ?>
 
 </main>
 

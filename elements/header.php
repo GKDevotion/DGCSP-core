@@ -20,6 +20,7 @@
     <link rel="stylesheet" href="<?= BASE_URL.BASE_FOLDER ?>/assets/css/style.css?v=<?= FILE_VERSISON ?>">
     <link rel="stylesheet" href="<?= BASE_URL.BASE_FOLDER ?>/assets/css/responsive.css?v=<?= FILE_VERSISON ?>">
     <link rel="stylesheet" href="<?= BASE_URL.BASE_FOLDER ?>/assets/css/keyframe.css?v=<?= FILE_VERSISON ?>">
+    <link rel="stylesheet" href="<?= BASE_URL.BASE_FOLDER ?>/assets/css/constellation-animation.css?v=<?= FILE_VERSISON ?>">
 
     <!-- Swiper CSS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />

@@ -1181,7 +1181,7 @@ $img    = BASE_URL . BASE_FOLDER . $imgDir;
           <div class="cd-card-header">
             <h3 class="cd-card-title">Compliance<br>&amp; KYC</h3>
             <div class="cd-icon-wrap">
-              <img src="<?= $img ?>/complience-kyc_2.svg?v=<?= FILE_VERSISON ?>" alt="Compliance & KYC" width="48" height="48" loading="lazy">
+              <img src="<?= $img ?>/complience-kyc.svg?v=<?= FILE_VERSISON ?>" alt="Compliance & KYC" width="48" height="48" loading="lazy">
             </div>
           </div>
           <div class="cd-card-divider"></div>
@@ -1284,336 +1284,159 @@ $img    = BASE_URL . BASE_FOLDER . $imgDir;
 </section>
 
 <!-- Live Chat & Support Ticket Centre Dual-Card Section -->
-<style>
-  :root {
-    --sc-gold: #b08843;
-    --sc-gold-hover: #967234;
-    --sc-navy: #033f73;
-    --sc-text-muted: #4a4f55;
-    --sc-card-border: #e3e6eb;
-  }
-
-  .sc-support-section {
-    background-color: #ffffff;
-    padding: 5.5rem 0;
-  }
-
-  /* Equal-Height Feature Cards */
-  .sc-card {
-    position: relative;
-    border-radius: 16px;
-    border: 1px solid var(--sc-card-border);
-    overflow: hidden;
-    min-height: 330px;
-    padding: 2.5rem 2.35rem;
-    display: flex;
-    align-items: center;
-    box-shadow: 0 10px 28px rgba(17, 17, 17, 0.04);
-    transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
-                box-shadow 0.38s cubic-bezier(0.22, 1, 0.36, 1),
-                border-color 0.35s ease;
-  }
-
-  .sc-card:hover,
-  .sc-card:focus-within {
-    transform: translateY(-6px);
-    border-color: rgba(176, 136, 67, 0.45);
-    box-shadow: 0 20px 44px rgba(17, 17, 17, 0.09);
-  }
-
-  .sc-card--chat {
-    background-color: #ebedf2;
-  }
-
-  .sc-card--ticket {
-    background-color: #eaeaea;
-  }
-
-  /* Right-Aligned Card Background Images */
-  .sc-card-bg {
-    position: absolute;
-    inset: 0;
-    background-size: cover;
-    background-position: right center;
-    background-repeat: no-repeat;
-    transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-    will-change: transform;
-  }
-
-  .sc-card:hover .sc-card-bg {
-    transform: scale(1.035);
-  }
-
-  /* Mobile Readability Veil where text overlaps image */
-  .sc-card-mobile-veil {
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-  }
-
-  .sc-card--chat .sc-card-mobile-veil {
-    background: linear-gradient(
-      90deg,
-      rgba(235, 237, 242, 0.98) 0%,
-      rgba(235, 237, 242, 0.92) 55%,
-      rgba(235, 237, 242, 0.55) 100%
-    );
-  }
-
-  .sc-card--ticket .sc-card-mobile-veil {
-    background: linear-gradient(
-      90deg,
-      rgba(234, 234, 234, 0.98) 0%,
-      rgba(234, 234, 234, 0.92) 55%,
-      rgba(234, 234, 234, 0.55) 100%
-    );
-  }
-
-  /* Left Content Column */
-  .sc-card-content {
-    position: relative;
-    z-index: 2;
-    max-width: 56%;
-  }
-
-  .sc-card--ticket .sc-card-content {
-    max-width: 62%;
-  }
-
-  .sc-eyebrow {
-    font-size: 0.85rem;
-    font-weight: 600;
-    color: var(--sc-gold);
-    margin-bottom: 0.45rem;
-    letter-spacing: 0.01em;
-  }
-
-  .sc-title {
-    font-size: clamp(1.45rem, 2.2vw, 1.85rem);
-    font-weight: 700;
-    color: var(--sc-navy);
-    line-height: 1.2;
-    letter-spacing: -0.015em;
-    margin-bottom: 0;
-  }
-
-  .sc-divider {
-    width: 74px;
-    height: 2px;
-    background-color: var(--sc-gold);
-    margin: 0.95rem 0 1.1rem;
-    transition: width 0.38s cubic-bezier(0.22, 1, 0.36, 1);
-  }
-
-  .sc-card:hover .sc-divider {
-    width: 105px;
-  }
-
-  .sc-desc {
-    font-size: 0.92rem;
-    line-height: 1.6;
-    color: var(--sc-text-muted);
-    margin-bottom: 1.5rem;
-  }
-
-  /* Pill Buttons */
-  .sc-btn-group {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.65rem;
-  }
-
-  .sc-btn-solid {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    background-color: var(--sc-gold);
-    color: #ffffff;
-    font-size: 0.84rem;
-    font-weight: 600;
-    padding: 0.62rem 1.45rem;
-    border-radius: 50px;
-    border: 1px solid var(--sc-gold);
-    text-decoration: none;
-    box-shadow: 0 6px 16px rgba(176, 136, 67, 0.24);
-    transition: background-color 0.28s ease, transform 0.28s ease, box-shadow 0.28s ease;
-  }
-
-  .sc-btn-solid:hover,
-  .sc-btn-solid:focus-visible {
-    background-color: var(--sc-gold-hover);
-    border-color: var(--sc-gold-hover);
-    color: #ffffff;
-    transform: translateY(-2px);
-    box-shadow: 0 10px 22px rgba(176, 136, 67, 0.34);
-  }
-
-  .sc-btn-outline {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    background-color: transparent;
-    color: var(--sc-gold);
-    font-size: 0.84rem;
-    font-weight: 600;
-    padding: 0.62rem 1.35rem;
-    border-radius: 50px;
-    border: 1px solid var(--sc-gold);
-    text-decoration: none;
-    transition: background-color 0.28s ease, color 0.28s ease, transform 0.28s ease;
-  }
-
-  .sc-btn-outline:hover,
-  .sc-btn-outline:focus-visible {
-    background-color: var(--sc-gold);
-    color: #ffffff;
-    transform: translateY(-2px);
-  }
-
-  .sc-btn-icon {
-    font-size: 1rem;
-    line-height: 1;
-    transition: transform 0.28s ease;
-  }
-
-  .sc-btn-solid:hover .sc-btn-icon {
-    transform: translateX(3px);
-  }
-
-  .sc-btn-outline:hover .sc-btn-icon {
-    transform: rotate(90deg);
-  }
-
-  /* Online Status Indicator */
-  .sc-status {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-    margin-top: 0.85rem;
-    font-size: 0.78rem;
-    font-weight: 600;
-    color: var(--sc-navy);
-  }
-
-  .sc-status-dot {
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background-color: #16a34a;
-    position: relative;
-    flex-shrink: 0;
-  }
-
-  .sc-status-dot::after {
-    content: "";
-    position: absolute;
-    inset: -3px;
-    border-radius: 50%;
-    background-color: rgba(22, 163, 74, 0.35);
-    animation: scStatusPulse 2s ease-out infinite;
-  }
-
-  @keyframes scStatusPulse {
-    0% { transform: scale(0.8); opacity: 0.9; }
-    100% { transform: scale(2); opacity: 0; }
-  }
-
-  @media (max-width: 1199.98px) {
-    .sc-card {
-      padding: 2rem 1.75rem;
-      min-height: 310px;
+<section class="py-5">
+  <style>
+    :root {
+      --corp-navy: #083668;
+      --corp-gold: #b08833;
+      --corp-gold-hover: #977327;
+      --corp-text-muted: #5c6470;
     }
-    .sc-card-content,
-    .sc-card--ticket .sc-card-content {
-      max-width: 66%;
+
+    .help-heading {
+      color: var(--corp-navy);
+      font-weight: 700;
+      letter-spacing: -0.015em;
     }
-  }
 
-  @media (max-width: 575.98px) {
-    .sc-card-content,
-    .sc-card--ticket .sc-card-content {
-      max-width: 100%;
+    .help-card {
+      /* background-color: var(--cd-bg); */
+      border: 1px solid var(--cd-card-border);
+      border-radius: 10px;
+      padding: 1.5rem 1.75rem;
+      height: 100%;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
     }
-  }
-</style>
 
-<section class="sc-support-section" id="support-channels">
-  <div class="container">
-    <div class="row g-4 align-items-stretch">
-      
-      <!-- Left Card: Live Chat -->
-      <div class="col-12 col-lg-6" data-aos="fade-right" data-aos-duration="850">
-        <div class="sc-card sc-card--chat h-100">
-          
-          <div 
-            class="sc-card-bg" 
-            style="background-image: url('<?= $img ?>/right-side-women.jpg?v=<?= FILE_VERSISON ?>');"
-            role="img"
-            aria-label="Customer support specialist wearing headset ready for live chat"
-          ></div>
-          
-          <div class="sc-card-mobile-veil d-sm-none"></div>
+    .help-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(176, 136, 67, 0.45);
+      /* box-shadow: 0 18px 40px rgba(17, 17, 17, 0.07); */
+    }
 
-          <div class="sc-card-content">
-            <p class="sc-eyebrow">A conversation starts here</p>
-            <h3 class="sc-title">Live chat</h3>
-            <div class="sc-divider"></div>
-            <p class="sc-desc">
-              Get guidance on our services or help finding the right department.
-            </p>
+    .help-icon {
+      font-size: 2.25rem;
+      line-height: 1;
+      color: var(--corp-navy);
+      flex-shrink: 0;
+    }
 
-            <div>
-              <a href="#live-chat" class="sc-btn-solid">Start a conversation</a>
-            </div>
+    .help-card-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--corp-navy);
+      margin-bottom: 0.2rem;
+    }
 
-            <div class="sc-status">
-              <span class="sc-status-dot" aria-hidden="true"></span>
-              <span>Chat with our support team</span>
-            </div>
+    .help-card-sub {
+      font-size: 0.875rem;
+      color: var(--corp-text-muted);
+      margin-bottom: 0.55rem;
+    }
+
+    .help-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--corp-navy);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .help-link:hover,
+    .help-link:focus {
+      color: var(--corp-gold-hover);
+    }
+
+    @media (max-width: 575.98px) {
+      .help-card {
+        padding: 1.25rem;
+      }
+
+      .help-icon {
+        font-size: 1.85rem;
+      }
+    }
+  </style>
+  <div class="container" style="max-width: 1140px;">
+    <h2
+      class="help-heading text-center mb-4 mb-md-5"
+      data-aos="fade-up"
+      data-aos-duration="500"
+    >
+      Need More Help?
+    </h2>
+
+    <div class="row g-3 g-lg-4">
+      <!-- Card 1: Text / SMS -->
+      <div
+        class="col-12 col-md-6"
+        data-aos="fade-up"
+        data-aos-duration="550"
+        data-aos-delay="0"
+      >
+        <div class="help-card d-flex align-items-center gap-3 gap-sm-4">
+          <i class="bi bi-chat-square-dots help-icon" aria-hidden="true"></i>
+          <div>
+            <div class="help-card-title">Text us at 309-650-8582</div>
+            <div class="help-card-sub">Message and data rates may apply</div>
+            <a href="sms:+13096508582" class="help-link">Text Us</a>
           </div>
-
         </div>
       </div>
 
-      <!-- Right Card: Support Ticket Centre -->
-      <div class="col-12 col-lg-6" data-aos="fade-left" data-aos-delay="120" data-aos-duration="850">
-        <div class="sc-card sc-card--ticket h-100">
-          
-          <div 
-            class="sc-card-bg" 
-            style="background-image: url('<?= $img ?>/laptop-typing.jpg?v=<?= FILE_VERSISON ?>');"
-            role="img"
-            aria-label="Overhead view of hands typing a support ticket on a laptop"
-          ></div>
-
-          <div class="sc-card-mobile-veil d-sm-none"></div>
-
-          <div class="sc-card-content">
-            <p class="sc-eyebrow">Every request, in one place</p>
-            <h3 class="sc-title">Support Ticket Centre</h3>
-            <div class="sc-divider"></div>
-            <p class="sc-desc">
-              Raise a request with the right department or check the progress of an existing ticket.
-            </p>
-
-            <div class="sc-btn-group">
-              <a href="#create-ticket" class="sc-btn-outline">
-                <span>Create a ticket</span>
-                <span class="sc-btn-icon" aria-hidden="true">+</span>
-              </a>
-              <a href="#track-ticket" class="sc-btn-solid">
-                <span>Track ticket</span>
-                <span class="sc-btn-icon" aria-hidden="true">&rarr;</span>
-              </a>
-            </div>
+      <!-- Card 2: Live Chat -->
+      <div
+        class="col-12 col-md-6"
+        data-aos="fade-up"
+        data-aos-duration="550"
+        data-aos-delay="80"
+      >
+        <div class="help-card d-flex align-items-center gap-3 gap-sm-4">
+          <i class="bi bi-chat-left help-icon" aria-hidden="true"></i>
+          <div>
+            <div class="help-card-title">Chat with a specialist</div>
+            <div class="help-card-sub">Available 7am–11pm CT, 7 days a week</div>
+            <a href="#live-chat" class="help-link">Chat now</a>
           </div>
-
         </div>
       </div>
 
+      <!-- Card 3: Phone Support -->
+      <div
+        class="col-12 col-md-6"
+        data-aos="fade-up"
+        data-aos-duration="550"
+        data-aos-delay="160"
+      >
+        <div class="help-card d-flex align-items-center gap-3 gap-sm-4">
+          <i class="bi bi-headset help-icon" aria-hidden="true"></i>
+          <div>
+            <div class="help-card-title">Call us at 1-866-983-8582</div>
+            <div class="help-card-sub">Available 7am–11pm CT, 7 days a week</div>
+            <a href="tel:+18669838582" class="help-link">Call us</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: Email Support -->
+      <div
+        class="col-12 col-md-6"
+        data-aos="fade-up"
+        data-aos-duration="550"
+        data-aos-delay="240"
+      >
+        <div class="help-card d-flex align-items-center gap-3 gap-sm-4">
+          <i class="bi bi-envelope help-icon" aria-hidden="true"></i>
+          <div>
+            <div class="help-card-title">Send us an email</div>
+            <div class="help-card-sub">We’d love to hear from you!</div>
+            <a href="mailto:support@example.com" class="help-link">Email us</a>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>

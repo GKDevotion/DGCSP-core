@@ -259,6 +259,7 @@
         <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
         <script src="<?= BASE_URL.BASE_FOLDER ?>/assets/js/custom.js?v=<?= FILE_VERSISON ?>"></script>
+        <script src="<?= BASE_URL.BASE_FOLDER ?>/assets/js/constellation-animation.js?v=<?= FILE_VERSISON ?>"></script>
         
         <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 

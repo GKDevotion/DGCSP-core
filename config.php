@@ -7,7 +7,7 @@
 
 define('ROOT_PATH', __DIR__);
 
-define('FILE_VERSISON', '0.0.8');
+define('FILE_VERSISON', '0.0.9');
 
 // Backward-compatible correctly spelled constant
 if (!defined('FILE_VERSION')) {
