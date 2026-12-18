@@ -14,1188 +14,2372 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
     : 'cta-bg.svg';
 ?>
 
-    <!-- JSON-LD Structured Data (SEO, AEO, GEO Optimization) -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Organization",
-          "@id": "https://www.devotionglobal.com/#organization",
-          "name": "Devotion Global Corporate Advisory",
-          "url": "https://www.devotionglobal.com",
-          "logo": "https://www.devotionglobal.com/assets/logo.png",
-          "description": "Global strategic consulting and business service provider offering executive corporate advisory, board governance, and enterprise transformation.",
-          "contactPoint": {
-            "@type": "ContactPoint",
-            "contactType": "Corporate Advisory Desk",
-            "telephone": "+1-800-555-0199",
-            "availableLanguage": ["English", "Mandarin", "Spanish", "French", "German"]
-          }
-        },
-        {
-          "@type": "FinancialProduct",
-          "@id": "https://www.devotionglobal.com/corporate-advisory#service",
-          "name": "Devotion Global Corporate Advisory Services",
-          "provider": {
-            "@id": "https://www.devotionglobal.com/#organization"
-          },
-          "description": "Strategic C-suite consulting, board advisory, corporate governance audit, capital optimization, and global market expansion strategy.",
-          "areaServed": "Global",
-          "category": "Corporate Strategy & Management Consulting"
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://www.devotionglobal.com/corporate-advisory#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "What corporate advisory services does Devotion Global offer?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Devotion Global delivers strategic transformation consulting, board governance advising, capital structure optimization, ESG implementation, risk management framework design, and market entry strategies."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How does Devotion Global work with corporate boards and executive leadership?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "We operate as an independent senior advisory partner, providing data-driven strategic insights, governance oversight, crisis management protocols, and executive decision support directly to Boards of Directors and C-suite leadership."
-              }
+<style>
+    .gem-page {
+        --gem-gold: #b38f51;
+        --gem-gold-dark: #98733b;
+        --gem-ink: #171717;
+        --gem-body: #666970;
+        --gem-muted: #858891;
+        --gem-line: #e3e4e8;
+        --gem-white: #ffffff;
+        --gem-soft: #f1f2f6;
+        --gem-radius: 12px;
+        --gem-shadow: 0 10px 30px rgba(24, 28, 38, .055);
+        color: var(--gem-ink);
+        font-family: 'Poppins', sans-serif;
+        font-size: 15px;
+        line-height: 1.7;
+        overflow: clip;
+    }
+    .gem-page *,
+    .gem-page *::before,
+    .gem-page *::after { box-sizing: border-box; }
+    .gem-page img,
+    .gem-page svg { max-width: 100%; }
+    .gem-page section { position: relative; scroll-margin-top: 100px; }
+    .gem-page .container { position: relative; z-index: 1; }
+    .gem-page p { font-size: 15px; line-height: 1.85; margin: 0 0 1rem; }
+    .gem-page h1,
+    /* .gem-page h2, */
+    .gem-page h3,
+    .gem-page h4 
+    { color: var(--gem-ink); font-family: 'Poppins', sans-serif; }
+    .gem-page .ip-title {
+        font-size: 2.6rem;
+        font-weight: 500;
+        color: var(--navy-dark);
+        line-height: 1.2;
+        letter-spacing: -0.5px;
+    }
+    .gem-page .ip-line {
+        display: block;
+        width: 48px;
+        height: 2px;
+        background: var(--gem-gold);
+        margin: 20px 0 20px auto;
+    }
+    .gem-page .ip-line--grow { width: 48px; }
+    .gem-page .ip-pill {
+        display: inline-flex;
+        align-items: center;
+        border: 1px solid rgba(179,143,81,.28);
+        border-radius: 30px;
+        background: rgba(179,143,81,.08);
+        color: var(--gem-gold-dark);
+        padding: 7px 13px;
+        font-size: 10px;
+        font-weight: 600;
+        line-height: 1.4;
+        letter-spacing: 1.15px;
+        text-transform: uppercase;
+    }
+    .gem-page .ip-sub {
+        max-width: 700px;
+        margin: 13px auto 0;
+        color: var(--gem-body);
+        font-size: 14px;
+        line-height: 1.85;
+    }
+    .gem-page .gem-div-anim {
+        height: 100%;
+        border-radius: inherit;
+        transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+    }
+    .gem-page .ip-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 9px;
+        min-height: 46px;
+        padding: 12px 22px;
+        border: 1px solid var(--gem-gold);
+        border-radius: 4px;
+        background: var(--gem-gold);
+        color: #fff !important;
+        font-family: 'Poppins', sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        line-height: 1.4;
+        text-decoration: none;
+        transition: background .25s ease, border-color .25s ease, transform .25s ease, box-shadow .25s ease;
+    }
+    .gem-page .ip-btn:hover,
+    .gem-page .ip-btn:focus-visible {
+        background: var(--gem-gold-dark);
+        border-color: var(--gem-gold-dark);
+        color: #fff !important;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 18px rgba(125, 91, 39, .18);
+    }
+    .gem-page a:focus-visible,
+    .gem-page button:focus-visible { outline: 2px solid var(--gem-gold); outline-offset: 3px; }
+
+    /* ---------------------------------------------------------
+    SECTION 01 — HERO
+    Reference: restrained Poppins typography on soft grey.
+    --------------------------------------------------------- */
+    .gem-page .ip-hero {
+        position: relative;
+        display: flex;
+        align-items: center;
+        height: clamp(430px, 75vw, 590px);
+        padding: clamp(58px, 5vw, 78px) 0;
+        overflow: hidden;
+        isolation: isolate;
+        background: #fff;
+    }
+    .gem-page .ip-hero::before,
+    .gem-page .ip-hero::after { content: none; }
+    .gem-page .gem-hero-background {
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        overflow: hidden;
+        pointer-events: none;
+    }
+    .gem-page .gem-hero-background img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center center;
+    }
+    .gem-page .ip-hero__content { width: 100%; padding-top: 0; padding-bottom: 0; position: relative; z-index: 2; }
+    .gem-page .ip-hero .row { align-items: center; }
+    .gem-page .ip-hero .col-lg-6 { width: 58.333333%; }
+    .gem-page .ip-hero .ip-eyebrow {
+        margin: 0;
+        color: #6e7078;
+        font-size: 13px;
+        font-weight: 500;
+        letter-spacing: 5px;
+        line-height: 1.6;
+        text-transform: uppercase;
+    }
+    .gem-page .ip-hero .ip-line { margin: 24px 0 25px !important; }
+    .gem-page .ip-hero h1 {
+        max-width: 690px;
+        margin: 0 0 18px;
+        color: #171717;
+        font-size: clamp(36px, 4vw, 49px);
+        font-weight: 500;
+        line-height: 1.16;
+        letter-spacing: -.9px;
+    }
+    .gem-page .ip-hero h1 .ip-gold { color: var(--gem-gold); font-weight: 600; }
+    .gem-page .ip-hero p {
+        max-width: 590px;
+        margin: 0 0 24px;
+        color: #777b84;
+        font-size: 15px;
+        font-weight: 400;
+        line-height: 1.8;
+    }
+
+    /* ---------------------------------------------------------
+    SECTION 02 — INTRODUCTION
+    --------------------------------------------------------- */
+    .gem-page .ip-about {
+        padding: 76px 0;
+        background: #fff;
+    }
+    .gem-page .ip-about .row { align-items: center; }
+    /* .gem-page .ip-about .ip-title { max-width: 570px; } */
+    .gem-page .ip-about p {
+        /* max-width: 590px; */
+        margin: 0;
+        color: #666970;
+        font-size: 15px;
+        line-height: 1.95;
+    }
+    .gem-page .gem-illustration {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        min-height: 330px;
+        padding: 8px;
+    }
+    .gem-page .gem-illustration--overview {
+        min-height: 0;
+        padding: 0;
+    }
+    .gem-page .gem-overview-motion {
+        position: relative;
+        display: block;
+        width: 100%;
+        max-width: 720px;
+        aspect-ratio: 1579 / 1011;
+        min-height: 0;
+        margin-inline: auto;
+        overflow: visible;
+        isolation: isolate;
+    }
+    .gem-page .gem-overview-image,
+    .gem-page .gem-overview-reveal,
+    .gem-page .gem-overview-reveal img {
+        position: absolute;
+        inset: 0;
+        display: block;
+        width: 100%;
+        height: 100%;
+        max-width: none;
+        object-fit: contain;
+        object-position: center;
+    }
+    .gem-page .gem-overview-image--base {
+        z-index: 0;
+        opacity: 0.1;
+        transition: opacity .30s ease;
+    }
+    /* If AOS is unavailable or disabled, keep the complete infographic visible. */
+    .gem-page .gem-div-anim:not(.aos-animate) .gem-overview-image--base { opacity: 1; }
+    .gem-page .gem-overview-reveal {
+        z-index: 1;
+        overflow: hidden;
+        pointer-events: none;
+        clip-path: circle(0 at var(--reveal-x) var(--reveal-y));
+        -webkit-clip-path: circle(0 at var(--reveal-x) var(--reveal-y));
+    }
+    .gem-page .gem-overview-reveal img { opacity: 1; }
+    .gem-page .gem-div-anim.aos-animate .gem-overview-reveal {
+        animation: gemOverviewNodeReveal 900ms cubic-bezier(.2,.75,.25,1) var(--reveal-delay) both;
+    }
+    .gem-page .gem-overview-reveal--company { --reveal-x: 29%; --reveal-y: 21%; --reveal-radius: 32%; --reveal-delay: 300ms; }
+    .gem-page .gem-overview-reveal--fund { --reveal-x: 60%; --reveal-y: 21%; --reveal-radius: 18%; --reveal-delay: 500ms; }
+    .gem-page .gem-overview-reveal--private { --reveal-x: 29%; --reveal-y: 65%; --reveal-radius: 28%; --reveal-delay: 700ms; }
+    .gem-page .gem-overview-reveal--hub { --reveal-x: 49%; --reveal-y: 48%; --reveal-radius: 25%; --reveal-delay: 900ms; }
+    .gem-page .gem-overview-reveal--advisory { --reveal-x: 81%; --reveal-y: 46%; --reveal-radius: 34%; --reveal-delay: 1100ms; }
+    .gem-page .gem-overview-reveal--compliance { --reveal-x: 66%; --reveal-y: 71%; --reveal-radius: 24%; --reveal-delay: 1300ms; }
+    .gem-page .gem-overview-reveal--left-icon { --reveal-x: 11%; --reveal-y: 53%; --reveal-radius: 13%; --reveal-delay: 1500ms; }
+    .gem-page .gem-overview-reveal--right-icon { --reveal-x: 90%; --reveal-y: 64%; --reveal-radius: 12%; --reveal-delay: 1700ms; }
+    .gem-page .gem-overview-reveal--gavel { --reveal-x: 50%; --reveal-y: 80%; --reveal-radius: 14%; --reveal-delay: 1900ms; }
+    @keyframes gemOverviewNodeReveal {
+        from { clip-path: circle(0 at var(--reveal-x) var(--reveal-y)); -webkit-clip-path: circle(0 at var(--reveal-x) var(--reveal-y)); }
+        to { clip-path: circle(var(--reveal-radius) at var(--reveal-x) var(--reveal-y)); -webkit-clip-path: circle(var(--reveal-radius) at var(--reveal-x) var(--reveal-y)); }
+    }
+    .gem-page .ip-about__img { display: block; width: 100%; height: auto; object-fit: contain; }
+
+    /* ---------------------------------------------------------
+    SECTION 03 — CORE SERVICES
+    --------------------------------------------------------- */
+    .gem-page .ip-suite {
+        padding: 78px 0 82px;
+        background: #f1f2f6;
+    }
+    .gem-page .ip-suite__head { max-width: 760px; margin: 0 auto 42px; text-align: center; }
+    .gem-page .ip-suite__head .ip-title { margin-top: 15px; }
+    .gem-page .ip-suite .row.g-4 {
+        display: grid;
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        gap: 20px;
+        margin: 0;
+    }
+    .gem-page .ip-suite .row.g-4 > [class*="col-"] {
+        width: auto;
+        max-width: none;
+        min-width: 0;
+        padding: 0;
+        grid-column: span 4;
+    }
+    .gem-page .ip-suite .row.g-4 > [class*="col-"]:nth-child(1) { grid-column: span 6; }
+    .gem-page .ip-suite .row.g-4 > [class*="col-"]:nth-child(2),
+    .gem-page .ip-suite .row.g-4 > [class*="col-"]:nth-child(3) { grid-column: span 3; }
+    .gem-page .ip-card {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        min-height: 265px;
+        padding: 25px 23px;
+        overflow: hidden;
+        border: 1px solid #e4e5e9;
+        border-radius: 9px;
+        background: #fff;
+        box-shadow: 0 3px 12px rgba(24,28,38,.025);
+        transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+    }
+    .gem-page .ip-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 3px;
+        background: var(--gem-gold);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform .3s ease;
+    }
+    .gem-page .ip-card:hover { transform: translateY(-5px); border-color: rgba(179,143,81,.55); box-shadow: 0 14px 30px rgba(24,28,38,.075); }
+    .gem-page .ip-card:hover::before { transform: scaleX(1); }
+    .gem-page .ip-card__head { display: flex; align-items: flex-start; justify-content: space-between; gap: 15px; }
+    .gem-page .ip-card__title { margin: 0; color: #202126; font-size: 17px; font-weight: 600; line-height: 1.45; letter-spacing: -.25px; }
+    .gem-page .ip-card__icon { flex: 0 0 46px; width: 46px; height: 46px; object-fit: contain; }
+    /* .gem-page .ip-card__divider { display: block; width: 38px; height: 2px; margin: 20px 0 15px; background: var(--gem-gold); } */
+    .gem-page .ip-card__desc { margin: 0 0 15px; color: #747780; font-size: 13px; line-height: 1.8; }
+    .gem-page .ip-card__list { color: #5f626a; font-size: 12px; line-height: 1.8; }
+    /* list-style: none; margin: auto 0 0; padding: 13px 0 0; border-top: 1px solid #ececf0; */
+    .gem-page .ip-card__list li { position: relative; padding-left: 17px; margin: 4px 0; }
+    .gem-page .ip-card__list li::before { content: "✓"; position: absolute; left: 0; color: var(--gem-gold); font-weight: 600; }
+
+    /* ---------------------------------------------------------
+    SECTION 04 — CAPABILITIES
+    --------------------------------------------------------- */
+    .gem-page .gem-solutions-section { padding: 78px 0; background: #fff; }
+    .gem-page .section-header { margin: 0 auto 40px; text-align: center; }
+    .gem-page .section-header .ip-title { margin-top: 14px; }
+    .gem-page .solutions-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; }
+    .gem-page .solution-card {
+        height: 100%;
+        padding: 27px 25px;
+        border: 1px solid #e5e5e9;
+        border-radius: 9px;
+        background: #fff;
+        box-shadow: 0 4px 16px rgba(24,28,38,.035);
+        transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+    }
+    .gem-page .solution-card:hover { transform: translateY(-5px); border-color: rgba(179,143,81,.55); box-shadow: 0 14px 30px rgba(24,28,38,.075); }
+    .gem-page .icon-wrapper { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; margin-bottom: 20px; border: 1px solid rgba(179,143,81,.3); border-radius: 8px; background: #f8f5ef; color: var(--gem-gold-dark); }
+    .gem-page .solution-card h3 { margin: 0 0 11px; font-size: 17px; font-weight: 600; line-height: 1.45; }
+    .gem-page .solution-card p { margin: 0 0 18px; color: #747780; font-size: 13px; line-height: 1.8; }
+    .gem-page .feature-list { list-style: none; margin: 0; padding: 14px 0 0; border-top: 1px solid #ececf0; }
+    .gem-page .feature-list li { position: relative; margin: 5px 0; padding-left: 17px; color: #5f626a; font-size: 12px; line-height: 1.75; }
+    .gem-page .feature-list li::before { content: "✓"; position: absolute; left: 0; color: var(--gem-gold); font-weight: 600; }
+
+    /* ---------------------------------------------------------
+    SECTION 05 — FOUR-STEP PROCESS
+    --------------------------------------------------------- */
+    .gem-page .gem-process-section { padding: 78px 0; background: #f1f2f6; }
+    .gem-page .process-steps { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 16px; }
+    .gem-page .step-item {
+        position: relative;
+        height: 100%;
+        min-height: 220px;
+        padding: 25px 22px;
+        border: 1px solid #e1e2e7;
+        border-radius: 9px;
+        background: #fff;
+        transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+    }
+    .gem-page .step-item:hover { transform: translateY(-4px); border-color: rgba(179,143,81,.55); box-shadow: 0 12px 26px rgba(24,28,38,.06); }
+    .gem-page .step-number { margin-bottom: 17px; color: var(--gem-gold); font-size: 32px; font-weight: 500; line-height: 1; letter-spacing: -1px; }
+    .gem-page .step-item h3 { margin: 0 0 10px; font-size: 16px; font-weight: 600; line-height: 1.45; }
+    .gem-page .step-item p { margin: 0; color: #747780; font-size: 13px; line-height: 1.8; }
+
+    /* ---------------------------------------------------------
+    SECTION 06 — GLOBAL REACH
+    --------------------------------------------------------- */
+    .gem-page .gem-reach-section { padding: 78px 0; background: #fff; }
+    .gem-page .reach-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; }
+    .gem-page .reach-card {
+        height: 100%;
+        padding: 28px 25px;
+        border: 1px solid #e5e5e9;
+        border-radius: 9px;
+        background: #fff;
+        transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+    }
+    .gem-page .reach-card:hover { transform: translateY(-5px); border-color: rgba(179,143,81,.55); box-shadow: 0 14px 30px rgba(24,28,38,.07); }
+    .gem-page .reach-region { display: inline-flex; margin-bottom: 13px; padding: 6px 11px; border: 1px solid rgba(179,143,81,.25); border-radius: 30px; background: #f8f5ef; color: var(--gem-gold-dark); font-size: 10px; font-weight: 600; letter-spacing: 1px; }
+    .gem-page .reach-card h3 { margin: 0 0 12px; font-size: 18px; font-weight: 600; line-height: 1.45; }
+    .gem-page .reach-card p { margin: 0 0 18px; color: #747780; font-size: 13px; line-height: 1.8; }
+    .gem-page .reach-list { list-style: none; margin: 0; padding: 14px 0 0; border-top: 1px solid #ececf0; }
+    .gem-page .reach-list li { position: relative; margin: 6px 0; padding-left: 17px; color: #5f626a; font-size: 12px; line-height: 1.75; }
+    .gem-page .reach-list li::before { content: "•"; position: absolute; left: 3px; color: var(--gem-gold); font-size: 17px; line-height: 1.2; }
+
+    /* ---------------------------------------------------------
+    SECTION 07 — FAQ
+    --------------------------------------------------------- */
+    .gem-page .ip-faq { display: block !important; padding: 78px 0; background: #f1f2f6; }
+    .gem-page .ip-faq__art { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto 22px; }
+    .gem-page .ip-faq__tag { display: flex; align-items: center; gap: 10px; margin: 0 0 17px; }
+    .gem-page .ip-faq h2 { margin: 0 0 12px; font-size: clamp(28px, 3vw, 36px); font-weight: 600; line-height: 1.25; letter-spacing: -.7px; }
+    .gem-page .ip-faq__lead { max-width: 430px; margin: 0; color: #747780; font-size: 14px; line-height: 1.85; }
+    .gem-page .ip-acc { display: grid; gap: 11px; }
+    .gem-page .ip-acc-item { overflow: hidden; border: 1px solid #e1e2e7; border-radius: 8px; background: #fff; transition: border-color .25s ease, box-shadow .25s ease; }
+    .gem-page .ip-acc-item.is-open { border-color: rgba(179,143,81,.55); box-shadow: 0 7px 18px rgba(24,28,38,.045); }
+    .gem-page .ip-acc-btn { display: flex; align-items: center; justify-content: space-between; gap: 18px; width: 100%; padding: 17px 19px; border: 0; background: transparent; color: #25262b; text-align: left; font-family: 'Poppins', sans-serif; font-size: 13px; font-weight: 600; line-height: 1.6; cursor: pointer; }
+    .gem-page .ip-acc-icon { position: relative; flex: 0 0 23px; width: 23px; height: 23px; border: 1px solid #e3d8c3; border-radius: 50%; }
+    .gem-page .ip-acc-icon::before,
+    .gem-page .ip-acc-icon::after { content: ""; position: absolute; top: 10px; left: 6px; width: 9px; height: 1.5px; background: var(--gem-gold-dark); transition: transform .2s ease; }
+    .gem-page .ip-acc-icon::after { transform: rotate(90deg); }
+    .gem-page .ip-acc-item.is-open .ip-acc-icon::after { transform: rotate(0); }
+    .gem-page .ip-acc-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .3s ease; }
+    .gem-page .ip-acc-item.is-open .ip-acc-panel { grid-template-rows: 1fr; }
+    .gem-page .ip-acc-panel > div { overflow: hidden; }
+    .gem-page .ip-acc-panel p { margin: 0; padding: 0 19px 18px; color: #747780; font-size: 12px; line-height: 1.85; }
+
+    /* ---------------------------------------------------------
+    SECTION 08 — FINAL CONTACT CTA
+    --------------------------------------------------------- */
+    .gem-page #contact.ip-about { padding: 76px 0; background: #fff; }
+    .gem-page #contact .ip-title { max-width: 570px; }
+    .gem-page #contact p { max-width: 560px; }
+    .gem-page #contact .mt-4.w-100.text-center { text-align: left !important; }
+    .gem-page #contact .ip-btn { margin-top: 7px !important; }
+
+    /* ---------------------------------------------------------
+    RESPONSIVE — LARGE TABLET / SMALL LAPTOP
+    --------------------------------------------------------- */
+    @media (max-width: 1199.98px) {
+        .gem-page .ip-hero { min-height: 470px; }
+        .gem-page .gem-hero-background img { object-position: center center; }
+        .gem-page .ip-suite .row.g-4 > [class*="col-"]:nth-child(1) { grid-column: span 6; }
+        .gem-page .ip-suite .row.g-4 > [class*="col-"]:nth-child(2),
+        .gem-page .ip-suite .row.g-4 > [class*="col-"]:nth-child(3) { grid-column: span 6; }
+    }
+    @media (max-width: 991.98px) {
+        .gem-page .ip-hero { min-height: 440px; padding: 58px 0; }
+        .gem-page .ip-hero .col-lg-6 { width: 66.666667%; }
+        .gem-page .gem-hero-background img { object-position: 58% center; }
+        .gem-page .solutions-grid,
+        .gem-page .reach-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+        .gem-page .process-steps { grid-template-columns: repeat(2, minmax(0,1fr)); }
+        .gem-page .ip-suite .row.g-4 > [class*="col-"] { grid-column: span 6 !important; }
+        .gem-page .ip-about,
+        .gem-page .ip-suite,
+        .gem-page .gem-solutions-section,
+        .gem-page .gem-process-section,
+        .gem-page .gem-reach-section,
+        .gem-page .ip-faq { padding-top: 62px; padding-bottom: 62px; }
+    }
+    @media (max-width: 767.98px) {
+        .gem-page { font-size: 14px; }
+        .gem-page .ip-hero { min-height: 0; padding: 62px 0 58px; }
+        .gem-page .ip-hero .col-lg-6 { width: 100%; }
+        .gem-page .ip-hero .ip-eyebrow { font-size: 10px; letter-spacing: 3.5px; }
+        .gem-page .ip-hero .ip-line { margin: 18px 0 20px !important; }
+        .gem-page .ip-hero h1 { max-width: 560px; font-size: clamp(32px, 8vw, 42px); line-height: 1.18; letter-spacing: -.65px; }
+        .gem-page .ip-hero p { max-width: 540px; font-size: 14px; line-height: 1.8; }
+        .gem-page .gem-hero-background {
+            inset: auto 0 0 auto;
+            width: 100%;
+            height: 48%;
+            opacity: .42;
+            -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 35%);
+            mask-image: linear-gradient(to bottom, transparent 0%, #000 35%);
+        }
+        .gem-page .gem-hero-background img {
+            object-fit: cover;
+            object-position: 72% center;
+        }
+        .gem-page .ip-about,
+        .gem-page .ip-suite,
+        .gem-page .gem-solutions-section,
+        .gem-page .gem-process-section,
+        .gem-page .gem-reach-section,
+        .gem-page .ip-faq,
+        .gem-page #contact.ip-about { padding: 54px 0; }
+        .gem-page .ip-title { 
+            font-size: 2.6rem;
+            font-weight: 500;
+            color: var(--navy-dark);
+            line-height: 1.2;
+            letter-spacing: -0.5px;
+        }
+        /* .gem-page .ip-line { margin: 20px 0 20px auto; } */
+        .gem-page .ip-about .row { row-gap: 28px; }
+        .gem-page .gem-illustration { min-height: 0; padding: 0; }
+        .gem-page .gem-overview-motion { width: 100%; max-width: 620px; }
+        .gem-page .ip-suite__head { margin-bottom: 28px; }
+        .gem-page .ip-suite .row.g-4 { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 13px; }
+        .gem-page .ip-suite .row.g-4 > [class*="col-"] { grid-column: auto !important; }
+        .gem-page .ip-card { min-height: 0; padding: 18px 16px; }
+        .gem-page .ip-card__title { font-size: 14px; }
+        .gem-page .ip-card__icon { flex-basis: 36px; width: 36px; height: 36px; }
+        .gem-page .ip-card__desc { font-size: 12px; }
+        .gem-page .ip-card__list { font-size: 11px; }
+        .gem-page .solutions-grid,
+        .gem-page .reach-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 13px; }
+        .gem-page .solution-card,
+        .gem-page .reach-card { padding: 20px 17px; }
+        .gem-page .solution-card h3,
+        .gem-page .reach-card h3 { font-size: 15px; }
+        .gem-page .solution-card p,
+        .gem-page .reach-card p { font-size: 12px; }
+        .gem-page .process-steps { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 13px; }
+        .gem-page .step-item { min-height: 0; padding: 20px 17px; }
+        .gem-page .step-number { font-size: 27px; }
+        .gem-page .step-item h3 { font-size: 14px; }
+        .gem-page .step-item p { font-size: 12px; }
+        .gem-page .ip-faq .row { row-gap: 28px; }
+        .gem-page .ip-faq h2 { font-size: 29px; }
+        .gem-page .ip-acc-btn { padding: 14px; font-size: 12px; }
+        .gem-page .ip-acc-panel p { padding: 0 14px 15px; font-size: 11px; }
+    }
+    @media (max-width: 479.98px) {
+        .gem-page .ip-hero { padding: 50px 0 48px; }
+        .gem-page .gem-hero-background { height: 42%; opacity: .32; }
+        .gem-page .gem-hero-background img { object-position: 75% center; }
+        .gem-page .ip-hero h1 { font-size: 32px; }
+        .gem-page .ip-hero p { font-size: 13px; }
+        .gem-page .ip-suite .row.g-4,
+        .gem-page .solutions-grid,
+        .gem-page .reach-grid,
+        .gem-page .process-steps { grid-template-columns: 1fr; }
+        .gem-page .ip-card { padding: 20px; }
+        .gem-page .ip-card__title { font-size: 16px; }
+        .gem-page .solution-card,
+        .gem-page .reach-card { padding: 22px 20px; }
+        .gem-page .step-item { padding: 22px 20px; }
+        .gem-page .ip-faq h2 { font-size: 26px; }
+    }
+    @media (max-width: 575.98px) {
+        .gem-page .gem-illustration--overview { width: 100%; margin-inline: auto; }
+        .gem-page .gem-overview-motion { max-width: 100%; }
+    }
+    /* Respect accessibility settings and avoid forced motion. */
+    @media (prefers-reduced-motion: reduce) {
+        .gem-page *,
+        .gem-page *::before,
+        .gem-page *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+        .gem-page .gem-overview-image--base { opacity: 1; }
+        .gem-page .gem-overview-reveal { display: none; }
+    }
+
+    /* ---------------------------------------------------------
+    FINAL HERO REFINEMENT — MATCH THE APPROVED REFERENCE
+    All rules are scoped to this page's hero only.
+    --------------------------------------------------------- */
+    .gem-page .ip-hero {
+        min-height: clamp(360px, 34.5vw, 560px);
+        padding: clamp(42px, 4.8vw, 76px) 0;
+        background: #f1f2f6;
+    }
+    .gem-page .ip-hero .gem-hero-background {
+        inset: 0;
+        background: #f1f2f6;
+    }
+    .gem-page .ip-hero .gem-hero-background img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center center;
+        mix-blend-mode: multiply;
+    }
+    .gem-page .ip-hero__content.container {
+        width: 100%;
+        max-width: none;
+        padding-left: clamp(28px, 10.8vw, 170px);
+        padding-right: clamp(24px, 5vw, 80px);
+    }
+    .gem-page .ip-hero .row {
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+    .gem-page .ip-hero .col-lg-6 {
+        width: 58.333333%;
+        padding-left: 0;
+    }
+    .gem-page .ip-hero .gem-div-anim {
+        max-width: 620px;
+    }
+    .gem-page .ip-hero h1 {
+        max-width: 620px;
+        margin: 0 0 16px;
+        font-size: clamp(36px, 3.95vw, 49px);
+        line-height: 1.16;
+        letter-spacing: -0.8px;
+        font-weight: 500;
+    }
+    .gem-page .ip-hero h1 .ip-gold {
+        font-weight: 600;
+    }
+    .gem-page .ip-hero p {
+        max-width: 540px;
+        margin: 0 0 25px;
+        font-size: clamp(14px, 1.18vw, 15px);
+        line-height: 1.72;
+    }
+    .gem-page .ip-hero .ip-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 11px 17px;
+        white-space: normal;
+    }
+
+    /* Laptop and tablet: retain the text/globe balance without clipping. */
+    @media (max-width: 1199.98px) {
+        .gem-page .ip-hero {
+            min-height: clamp(390px, 42vw, 500px);
+        }
+        .gem-page .ip-hero__content.container {
+            padding-left: clamp(36px, 7vw, 90px);
+            padding-right: 32px;
+        }
+        .gem-page .ip-hero .col-lg-6 {
+            width: 62%;
+        }
+        .gem-page .ip-hero .gem-hero-background img {
+            object-position: 56% center;
+        }
+    }
+    @media (max-width: 767.98px) {
+        .gem-page .ip-hero {
+            min-height: 0;
+            padding: 68px 0 76px;
+            align-items: center;
+        }
+        .gem-page .ip-hero .gem-hero-background img {
+            object-position: 69% center;
+            opacity: .52;
+        }
+        .gem-page .ip-hero .gem-hero-background::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                90deg,
+                rgba(241,242,246,.98) 0%,
+                rgba(241,242,246,.93) 48%,
+                rgba(241,242,246,.62) 100%
+            );
+        }
+        .gem-page .ip-hero__content.container {
+            padding-left: 26px;
+            padding-right: 26px;
+        }
+        .gem-page .ip-hero .col-lg-6 {
+            width: 100%;
+            max-width: 590px;
+        }
+        .gem-page .ip-hero h1 {
+            max-width: 520px;
+            margin-bottom: 16px;
+            font-size: clamp(34px, 8.2vw, 43px);
+            line-height: 1.14;
+            letter-spacing: -.65px;
+        }
+        .gem-page .ip-hero p {
+            max-width: 490px;
+            margin-bottom: 22px;
+            font-size: 14px;
+            line-height: 1.75;
+        }
+    }
+    @media (max-width: 420px) {
+        .gem-page .ip-hero {
+            padding-top: 58px;
+            padding-bottom: 64px;
+        }
+        .gem-page .ip-hero__content.container {
+            padding-left: 21px;
+            padding-right: 21px;
+        }
+        .gem-page .ip-hero h1 {
+            font-size: 32px;
+            line-height: 1.17;
+        }
+        .gem-page .ip-hero p {
+            font-size: 13.5px;
+        }
+    }
+
+</style>
+
+<main class="gem-page">
+
+    <!-- 1. HERO (Section AOS: fade-down) -->
+    <header class="ip-hero" data-aos="fade-down" data-aos-duration="700">
+        <div class="gem-hero-background" aria-hidden="true">
+            <img
+                src="<?= $img ?>/Your-Global-Presence-Our-Expertise.png"
+                alt=""
+                fetchpriority="high"
+                decoding="async"
+            >
+        </div>
+        <div class="container ip-hero__content">
+            <div class="row">
+                <div class="col-lg-6 col-md-8">
+                    <div class="gem-div-anim" data-aos="fade-right" data-aos-delay="0">
+                        <h1>Your Global Presence,<br><span class="ip-gold">Our Expertise.</span></h1>
+                        <p>Centralize governance, accelerate cross-border expansion, and maintain strict jurisdictional compliance across your international corporate structures.</p>
+                        <a href="#contact" class="ip-btn">Consult an Entity Expert</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- GOLD STATEMENT BELT SECTION -->
+    <section class="statement-belt" aria-label="Core Value Statement">
+        <style>
+            .statement-belt {
+                background-color: var(--gold-banner-bg, #b58d3d);
+                color: #ffffff;
+                padding: 25px;
+                text-align: center;
+                width: 100%;
+                position: relative;
+                overflow: hidden;
             }
-          ]
-        }
-      ]
-    }
-    </script>
 
-<!-- Shared inner-page theme (same look & animation set as index) -->
-<link rel="stylesheet" href="<?= BASE_URL.BASE_FOLDER ?>/assets/css/inner-pages.css?v=<?= FILE_VERSISON ?>">
-
-<main>
-
-<!-- 1. HERO -->
-<header class="ip-hero">
-    <img src="<?= $img ?>/corporate-advisory-hero-bg-1.jpg" alt="" class="ip-hero__bg" width="2300" height="795" fetchpriority="high">
-    <div class="container ip-hero__content">
-        <div class="row">
-            <div class="col-lg-6 col-md-8">
-                <p class="ip-eyebrow" style="text-transform: uppercase;" data-aos="fade-right">Strategic Executive Consulting</p>
-                <span class="ip-line ip-line--grow" style="margin: 1rem 0 1.5rem;"></span>
-                <h1 data-aos="fade-right" data-aos-delay="150">Corporate<br><span class="ip-gold">Advisory Services</span></h1>
-                <p data-aos="fade-right" data-aos-delay="300">Empowering boards, executive leadership, and multinational enterprises with strategic transformation, corporate governance frameworks, capital optimization, and global expansion guidance.</p>
-                <a href="#contact" class="ip-btn" data-aos="fade-up" data-aos-delay="450">Schedule Executive Consultation</a>
-            </div>
-        </div>
-    </div>
-</header>
-
-<!-- 2. CORE SERVICES -->
-<!-- Our Corporate Advisory Capabilities Section -->
-<style>
-  :root {
-    --ca-gold: #b08843;
-    --ca-gold-dark: #967234;
-    --ca-bg: #ebedf0;
-    --ca-card-border: #e2e5ea;
-    --ca-text-dark: #111111;
-    --ca-text-muted: #4a4f55;
-  }
-
-  .ca-services-section {
-    background-color: var(--ca-bg);
-    padding: 5.5rem 0;
-  }
-
-  /* Pill Badge ("Our Services") */
-  .ca-pill {
-    display: inline-block;
-    background-color: var(--ca-gold);
-    color: #ffffff;
-    font-size: 0.85rem;
-    font-weight: 600;
-    letter-spacing: 0.02em;
-    padding: 0.55rem 2.35rem;
-    border-radius: 50px;
-    box-shadow: 0 6px 18px rgba(176, 136, 67, 0.25);
-  }
-
-  .ca-heading {
-    font-size: clamp(1.85rem, 3.1vw, 2.55rem);
-    color: var(--ca-text-dark);
-    letter-spacing: -0.02em;
-    line-height: 1.2;
-  }
-
-  .ca-subheading {
-    font-size: clamp(0.95rem, 1.15vw, 1.05rem);
-    color: #6b7280;
-    line-height: 1.6;
-    max-width: 560px;
-  }
-
-  /* Service Cards */
-  .ca-card {
-    background-color: #ffffff;
-    border: 1px solid var(--ca-card-border);
-    border-radius: 16px;
-    padding: 2.15rem 2rem;
-    position: relative;
-    overflow: hidden;
-    transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
-                box-shadow 0.38s cubic-bezier(0.22, 1, 0.36, 1),
-                border-color 0.35s ease;
-  }
-
-  .ca-card::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 0%;
-    height: 3px;
-    background-color: var(--ca-gold);
-    transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
-  }
-
-  .ca-card:hover,
-  .ca-card:focus-within {
-    transform: translateY(-6px);
-    border-color: rgba(176, 136, 67, 0.45);
-    box-shadow: 0 18px 40px rgba(17, 17, 17, 0.07);
-  }
-
-  .ca-card:hover::after,
-  .ca-card:focus-within::after {
-    width: 100%;
-  }
-
-  /* Card Header (Title Left, SVG Icon Right) */
-  .ca-card-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 1rem;
-  }
-
-  .ca-card-title {
-    font-size: 1.22rem;
-    font-weight: 700;
-    line-height: 1.32;
-    color: var(--ca-text-dark);
-    margin-bottom: 0;
-    transition: color 0.3s ease;
-  }
-
-  .ca-card:hover .ca-card-title {
-    color: var(--ca-gold-dark);
-  }
-
-  .ca-icon-wrap {
-    flex-shrink: 0;
-    width: 52px;
-    height: 52px;
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
-  }
-
-  .ca-icon-wrap img {
-    width: 48px;
-    height: 48px;
-    object-fit: contain;
-  }
-
-  .ca-card:hover .ca-icon-wrap {
-    transform: scale(1.08) rotate(-2deg);
-  }
-
-  /* Gold Horizontal Accent Line */
-  .ca-card-divider {
-    width: 72px;
-    height: 2px;
-    background-color: var(--ca-gold);
-    margin: 1.1rem 0 1.25rem;
-    transition: width 0.38s cubic-bezier(0.22, 1, 0.36, 1);
-  }
-
-  .ca-card:hover .ca-card-divider {
-    width: 105px;
-  }
-
-  /* Card Body Text */
-  .ca-card-desc {
-    font-size: 0.94rem;
-    line-height: 1.65;
-    color: var(--ca-text-muted);
-    margin-bottom: 0;
-  }
-</style>
-
-<section class="ca-services-section" id="corporate-advisory-services">
-  <div class="container">
-    
-    <!-- Centered Section Header -->
-    <div class="text-center mb-5">
-      <div data-aos="fade-down" data-aos-duration="700">
-        <span class="ca-pill mb-3">Our Services</span>
-      </div>
-      
-      <h2 class="ca-heading fw-bold mb-3" data-aos="fade-up" data-aos-delay="100" data-aos-duration="800">
-        Our Corporate Advisory Capabilities
-      </h2>
-      
-      <p class="ca-subheading mx-auto mb-0" data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
-        Tailored corporate finance and regulatory tax advisory modules designed for multinational holdings and cross-border expansion.
-      </p>
-    </div>
-
-    <!-- 3x2 Responsive Grid -->
-    <div class="row g-4">
-      
-      <!-- Card 1: Governance Advisory -->
-      <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0" data-aos-duration="800">
-        <div class="ca-card h-100" tabindex="0">
-          <div class="ca-card-header">
-            <h3 class="ca-card-title">Governance<br>Advisory</h3>
-            <div class="ca-icon-wrap">
-              <img src="<?= $img ?>/governance-advisory.svg?v=<?= FILE_VERSISON ?>" alt="Governance Advisory" width="48" height="48" loading="lazy">
-            </div>
-          </div>
-          <div class="ca-card-divider"></div>
-          <p class="ca-card-desc">
-            Maximizing business valuation through confidential teaser preparation, confidential information memorandum (CIM) creation, and auction process management.
-          </p>
-        </div>
-      </div>
-
-      <!-- Card 2: Strategic Enterprise Transformation -->
-      <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="120" data-aos-duration="800">
-        <div class="ca-card h-100" tabindex="0">
-          <div class="ca-card-header">
-            <h3 class="ca-card-title">Strategic Enterprise<br>Transformation</h3>
-            <div class="ca-icon-wrap">
-              <img src="<?= $img ?>/strategic-enterprise.svg?v=<?= FILE_VERSISON ?>" alt="Strategic Enterprise Transformation" width="48" height="48" loading="lazy">
-            </div>
-          </div>
-          <div class="ca-card-divider"></div>
-          <p class="ca-card-desc">
-            Business model realignment, operational restructuring, digital transformation roadmaps, and value creation programs for complex organizations.
-          </p>
-        </div>
-      </div>
-
-      <!-- Card 3: Capital Structure & Optimization -->
-      <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="240" data-aos-duration="800">
-        <div class="ca-card h-100" tabindex="0">
-          <div class="ca-card-header">
-            <h3 class="ca-card-title">Capital Structure<br>&amp; Optimization</h3>
-            <div class="ca-icon-wrap">
-              <img src="<?= $img ?>/capital-structure.svg?v=<?= FILE_VERSISON ?>" alt="Capital Structure & Optimization" width="48" height="48" loading="lazy">
-            </div>
-          </div>
-          <div class="ca-card-divider"></div>
-          <p class="ca-card-desc">
-            Advising on optimal debt-to-equity ratios, treasury strategies, liquidity management, credit rating alignment, and corporate refinancing.
-          </p>
-        </div>
-      </div>
-
-      <!-- Card 4: Sustainability Strategy -->
-      <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100" data-aos-duration="800">
-        <div class="ca-card h-100" tabindex="0">
-          <div class="ca-card-header">
-            <h3 class="ca-card-title">Sustainability<br>Strategy</h3>
-            <div class="ca-icon-wrap">
-              <img src="<?= $img ?>/sustainability.svg?v=<?= FILE_VERSISON ?>" alt="Sustainability Strategy" width="48" height="48" loading="lazy">
-            </div>
-          </div>
-          <div class="ca-card-divider"></div>
-          <p class="ca-card-desc">
-            Designing environmental, social, and governance frameworks, sustainability reporting compliance, and decarbonization transition planning.
-          </p>
-        </div>
-      </div>
-
-      <!-- Card 5: Global Market Entry & Expansion -->
-      <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="220" data-aos-duration="800">
-        <div class="ca-card h-100" tabindex="0">
-          <div class="ca-card-header">
-            <h3 class="ca-card-title">Global Market<br>Entry &amp; Expansion</h3>
-            <div class="ca-icon-wrap">
-              <img src="<?= $img ?>/global-market.svg?v=<?= FILE_VERSISON ?>" alt="Global Market Entry & Expansion" width="48" height="48" loading="lazy">
-            </div>
-          </div>
-          <div class="ca-card-divider"></div>
-          <p class="ca-card-desc">
-            Cross-border market entry strategy, regulatory clearance support, international entity structuring, and foreign market risk assessment.
-          </p>
-        </div>
-      </div>
-
-      <!-- Card 6: Crisis Management & Restructuring -->
-      <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="340" data-aos-duration="800">
-        <div class="ca-card h-100" tabindex="0">
-          <div class="ca-card-header">
-            <h3 class="ca-card-title">Crisis Management<br>&amp; Restructuring</h3>
-            <div class="ca-icon-wrap">
-              <img src="<?= $img ?>/crisis-management.svg?v=<?= FILE_VERSISON ?>" alt="Crisis Management & Restructuring" width="48" height="48" loading="lazy">
-            </div>
-          </div>
-          <div class="ca-card-divider"></div>
-          <p class="ca-card-desc">
-            Turnaround management, operational crisis response, stakeholder alignment, and financial restructuring in distressed or high-volatility environments.
-          </p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- 3. PROCESS / PHASES -->
-<!-- Our Strategic Advisory Approach Section -->
-<style>
-  :root {
-    --sa-gold: #b08843;
-    --sa-gold-deep: #856125;
-    --sa-dark: #111111;
-    --sa-muted: #4a4f55;
-  }
-
-  .sa-approach-section {
-    background-color: #ffffff;
-    padding: 5.5rem 0;
-    border-bottom: 2px solid var(--sa-gold);
-  }
-
-  .sa-heading {
-    font-size: clamp(1.85rem, 3vw, 2.55rem);
-    line-height: 1.22;
-    letter-spacing: -0.02em;
-    color: var(--sa-dark);
-  }
-
-  .sa-divider {
-    width: 72px;
-    height: 2px;
-    background-color: var(--sa-gold);
-  }
-
-  /* Left Graphic Stage & Ambient Float */
-  .sa-arc-stage {
-    max-width: 470px;
-    animation: saArcFloat 6.5s ease-in-out infinite;
-  }
-
-  .sa-arc-img {
-    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
-  }
-
-  @keyframes saArcFloat {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-6px); }
-  }
-
-  /* Interactive Band Hotspots Mapped to Each Horizontal Tier of strategic-approach.png */
-  .sa-band-hotspot {
-    position: absolute;
-    background: transparent;
-    border: none;
-    cursor: pointer;
-    padding: 0;
-    outline: none;
-    transition: background-color 0.35s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
-  }
-
-  /* Phase 1: Top Dome Tier */
-  .sa-hotspot-01 {
-    top: 1.2%;
-    left: 14.5%;
-    width: 79.5%;
-    height: 24.8%;
-    border-radius: 260px 260px 8px 8px / 170px 170px 8px 8px;
-  }
-
-  /* Phase 2: Upper-Mid Wide Tier */
-  .sa-hotspot-02 {
-    top: 26%;
-    left: 0%;
-    width: 91.5%;
-    height: 24.6%;
-    border-radius: 90px 90px 6px 6px / 150px 150px 6px 6px;
-  }
-
-  /* Phase 3: Lower-Mid Wide Tier */
-  .sa-hotspot-03 {
-    top: 50.6%;
-    left: 8.5%;
-    width: 91.5%;
-    height: 24.7%;
-    border-radius: 6px 6px 90px 90px / 6px 6px 150px 150px;
-  }
-
-  /* Phase 4: Bottom Bowl Tier */
-  .sa-hotspot-04 {
-    top: 75.3%;
-    left: 6%;
-    width: 79.5%;
-    height: 24.7%;
-    border-radius: 8px 8px 260px 260px / 8px 8px 170px 170px;
-  }
-
-  .sa-band-hotspot:hover,
-  .sa-band-hotspot:focus-visible,
-  .sa-band-hotspot.is-active {
-    background: rgba(255, 255, 255, 0.22);
-    box-shadow: 0 10px 28px rgba(176, 136, 67, 0.25);
-    transform: scale(1.02);
-  }
-
-  /* Right-Side 2x2 Phase Grid */
-  .sa-phase-item {
-    cursor: pointer;
-    padding: 1.15rem 1.25rem;
-    margin-left: -1.25rem;
-    border-radius: 12px;
-    border-left: 3px solid transparent;
-    position: relative;
-    transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
-  }
-
-  .sa-phase-num {
-    display: inline-block;
-    font-size: 1.35rem;
-    font-weight: 700;
-    line-height: 1.1;
-    color: var(--sa-gold);
-    margin-bottom: 0.45rem;
-    transition: transform 0.35s ease, color 0.35s ease;
-  }
-
-  .sa-phase-title {
-    font-size: 1.12rem;
-    font-weight: 700;
-    color: var(--sa-dark);
-    margin-bottom: 0.45rem;
-    transition: color 0.3s ease;
-  }
-
-  .sa-phase-desc {
-    font-size: 0.94rem;
-    line-height: 1.6;
-    color: var(--sa-muted);
-    margin-bottom: 0;
-  }
-
-  /* Active / Hover State */
-  .sa-phase-item:hover,
-  .sa-phase-item:focus-within,
-  .sa-phase-item.is-active {
-    background-color: #faf8f5;
-    border-left-color: var(--sa-gold);
-    transform: translateY(-4px);
-    box-shadow: 0 12px 28px rgba(17, 17, 17, 0.06);
-  }
-
-  .sa-phase-item:hover .sa-phase-num,
-  .sa-phase-item.is-active .sa-phase-num {
-    transform: translateX(4px);
-    color: var(--sa-gold-deep);
-  }
-
-  /* Dim unfocused phases smoothly during interaction */
-  .sa-phase-grid.has-active .sa-phase-item:not(.is-active) {
-    opacity: 0.52;
-  }
-
-  @media (max-width: 767.98px) {
-    .sa-phase-item {
-      margin-left: 0;
-    }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .sa-arc-stage {
-      animation: none;
-    }
-  }
-</style>
-
-<section class="sa-approach-section position-relative overflow-hidden" id="strategic-advisory-approach">
-  <div class="container">
-    <div class="row align-items-center g-5">
-      
-      <!-- Left Column: Tiered Arc Graphic -->
-      <div class="col-lg-5 order-2 order-lg-1" data-aos="zoom-in" data-aos-duration="950">
-        <div class="sa-arc-stage position-relative mx-auto">
-          
-          <img 
-            src="<?= $img ?>/strategic-approach.png?v=<?= FILE_VERSISON ?>" 
-            alt="Our Strategic Advisory Approach: Diagnostic & Audit, Strategic Design, Execution Guidance, Review & Optimization" 
-            class="img-fluid w-100 d-block sa-arc-img"
-            loading="lazy"
-          >
-
-          <!-- Interactive Band Hotspots -->
-          <button 
-            type="button" 
-            class="sa-band-hotspot sa-hotspot-01" 
-            data-sa-target="01" 
-            aria-label="Highlight Phase 1: Diagnostic & Audit"
-          ></button>
-
-          <button 
-            type="button" 
-            class="sa-band-hotspot sa-hotspot-02" 
-            data-sa-target="02" 
-            aria-label="Highlight Phase 2: Strategic Design"
-          ></button>
-
-          <button 
-            type="button" 
-            class="sa-band-hotspot sa-hotspot-03" 
-            data-sa-target="03" 
-            aria-label="Highlight Phase 3: Execution Guidance"
-          ></button>
-
-          <button 
-            type="button" 
-            class="sa-band-hotspot sa-hotspot-04" 
-            data-sa-target="04" 
-            aria-label="Highlight Phase 4: Review & Optimization"
-          ></button>
-
-        </div>
-      </div>
-
-      <!-- Right Column: Heading & 2x2 Phase Grid -->
-      <div class="col-lg-7 order-1 order-lg-2 ps-lg-5">
-        
-        <div data-aos="fade-left" data-aos-duration="800">
-          <h2 class="sa-heading fw-bold mb-3">
-            Our Strategic<br>
-            Advisory Approach
-          </h2>
-          <div class="sa-divider mb-4 mb-lg-5" data-aos="zoom-in-right" data-aos-delay="200" data-aos-duration="800"></div>
-        </div>
-
-        <div class="row g-4 sa-phase-grid">
-          
-          <!-- Phase 01 -->
-          <div class="col-12 col-sm-6" data-aos="fade-up" data-aos-delay="100" data-aos-duration="800">
-            <div class="sa-phase-item h-100" data-sa-phase="01" tabindex="0">
-              <span class="sa-phase-num">01</span>
-              <h3 class="sa-phase-title">Diagnostic &amp; Audit</h3>
-              <p class="sa-phase-desc">
-                Operational audit, governance review, financial baseline benchmarking, and risk mapping.
-              </p>
-            </div>
-          </div>
-
-          <!-- Phase 02 -->
-          <div class="col-12 col-sm-6" data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
-            <div class="sa-phase-item h-100" data-sa-phase="02" tabindex="0">
-              <span class="sa-phase-num">02</span>
-              <h3 class="sa-phase-title">Strategic Design</h3>
-              <p class="sa-phase-desc">
-                C-suite strategy alignment, policy drafting, governance framework creation, and KPI setting.
-              </p>
-            </div>
-          </div>
-
-          <!-- Phase 03 -->
-          <div class="col-12 col-sm-6" data-aos="fade-up" data-aos-delay="300" data-aos-duration="800">
-            <div class="sa-phase-item h-100" data-sa-phase="03" tabindex="0">
-              <span class="sa-phase-num">03</span>
-              <h3 class="sa-phase-title">Execution Guidance</h3>
-              <p class="sa-phase-desc">
-                Change management oversight, PMO establishment, capital deployment, and stakeholder communication.
-              </p>
-            </div>
-          </div>
-
-          <!-- Phase 04 -->
-          <div class="col-12 col-sm-6" data-aos="fade-up" data-aos-delay="400" data-aos-duration="800">
-            <div class="sa-phase-item h-100" data-sa-phase="04" tabindex="0">
-              <span class="sa-phase-num">04</span>
-              <h3 class="sa-phase-title">Review &amp; Optimization</h3>
-              <p class="sa-phase-desc">
-                Continuous governance monitoring, annual board assessments, and strategic pivot execution.
-              </p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<script>
-  document.addEventListener('DOMContentLoaded', function () {
-    const saSection = document.getElementById('strategic-advisory-approach');
-    if (!saSection) return;
-
-    const bandHotspots = saSection.querySelectorAll('.sa-band-hotspot');
-    const saPhaseItems = saSection.querySelectorAll('.sa-phase-item');
-    const saPhaseGrid = saSection.querySelector('.sa-phase-grid');
-    const saPhases = ['01', '02', '03', '04'];
-
-    let saIndex = 0;
-    let saTimer = null;
-    let saUserInteracting = false;
-
-    function setActiveSaPhase(phaseId) {
-      bandHotspots.forEach(b => b.classList.remove('is-active'));
-      saPhaseItems.forEach(p => p.classList.remove('is-active'));
-
-      if (!phaseId) {
-        if (saPhaseGrid) saPhaseGrid.classList.remove('has-active');
-        return;
-      }
-
-      if (saPhaseGrid) saPhaseGrid.classList.add('has-active');
-      const targetBand = saSection.querySelector(`.sa-band-hotspot[data-sa-target="${phaseId}"]`);
-      const targetItem = saSection.querySelector(`.sa-phase-item[data-sa-phase="${phaseId}"]`);
-
-      if (targetBand) targetBand.classList.add('is-active');
-      if (targetItem) targetItem.classList.add('is-active');
-    }
-
-    function startSaCycle() {
-      if (saTimer || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      saTimer = setInterval(() => {
-        if (!saUserInteracting) {
-          setActiveSaPhase(saPhases[saIndex]);
-          saIndex = (saIndex + 1) % saPhases.length;
-        }
-      }, 2600);
-    }
-
-    function stopSaCycle() {
-      clearInterval(saTimer);
-      saTimer = null;
-    }
-
-    const bindSaEvents = (elements, attr) => {
-      elements.forEach(el => {
-        const id = el.getAttribute(attr);
-        el.addEventListener('mouseenter', () => {
-          saUserInteracting = true;
-          setActiveSaPhase(id);
-        });
-        el.addEventListener('mouseleave', () => {
-          saUserInteracting = false;
-          setActiveSaPhase(null);
-        });
-        el.addEventListener('focus', () => {
-          saUserInteracting = true;
-          setActiveSaPhase(id);
-        });
-        el.addEventListener('blur', () => {
-          saUserInteracting = false;
-          setActiveSaPhase(null);
-        });
-        el.addEventListener('click', () => {
-          saUserInteracting = true;
-          setActiveSaPhase(id);
-        });
-      });
-    };
-
-    bindSaEvents(bandHotspots, 'data-sa-target');
-    bindSaEvents(saPhaseItems, 'data-sa-phase');
-
-    const saObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          startSaCycle();
-        } else {
-          stopSaCycle();
-          setActiveSaPhase(null);
-        }
-      });
-    }, { threshold: 0.3 });
-
-    saObserver.observe(saSection);
-  });
-</script>
-
-<!-- 4. KEY NUMBERS -->
-<!-- Corporate Advisory Stats, Governance Bridge & Executive Consultation CTA Section -->
-<style>
-  :root {
-    --ca-gold-bg: #b08843;
-    --ca-gold-hover: #967234;
-    --ca-text-dark: #111111;
-    --ca-text-muted: #55595e;
-  }
-
-  .ca-cta-wrapper {
-    background-color: var(--ca-gold-bg);
-  }
-
-  /* =========================================
-     1. GOLD STATS BAND
-     ========================================= */
-  .ca-stats-band {
-    background-color: var(--ca-gold-bg);
-    padding-top: 4.25rem;
-    padding-bottom: 10.5rem;
-    margin-bottom: 0;
-  }
-
-  .ca-stat-col {
-    position: relative;
-  }
-
-  @media (min-width: 992px) {
-    .ca-stat-col:not(:last-child)::after {
-      content: "";
-      position: absolute;
-      right: 0;
-      top: 10%;
-      height: 80%;
-      width: 1px;
-      background-color: rgba(255, 255, 255, 0.35);
-      transition: background-color 0.3s ease, height 0.3s ease;
-    }
-
-    .ca-stat-col:hover::after {
-      background-color: rgba(255, 255, 255, 0.75);
-      height: 90%;
-      top: 5%;
-    }
-  }
-
-  .ca-stat-box {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-  }
-
-  .ca-stat-box:hover {
-    transform: translateY(-4px);
-  }
-
-  .ca-stat-number {
-    font-size: clamp(2rem, 3.2vw, 2.75rem);
-    line-height: 1.15;
-    letter-spacing: -0.02em;
-  }
-
-  .ca-stat-label {
-    font-size: 0.98rem;
-    line-height: 1.45;
-    opacity: 0.94;
-  }
-
-  /* =========================================
-     1.5 ZERO-HEIGHT FLOATING GOVERNANCE CARD
-     ========================================= */
-  .ca-governance-bridge {
-    position: relative;
-    height: 0;
-    overflow: visible;
-    z-index: 10;
-    pointer-events: none;
-  }
-
-  .ca-governance-bridge > .container {
-    transform: translateY(-64%);
-  }
-
-  .ca-governance-card {
-    pointer-events: auto;
-    max-width: 980px;
-    margin-left: auto;
-    margin-right: auto;
-    padding: 2rem 0rem 2rem 0rem;
-    background: rgba(255, 255, 255, 0.64);
-    border: 1px solid rgba(255, 255, 255, 0.78);
-    border-radius: 16px;
-    box-shadow: 0 18px 42px rgba(17, 17, 17, 0.08);
-    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
-                box-shadow 0.4s cubic-bezier(0.22, 1, 0.36, 1),
-                background-color 0.4s ease;
-  }
-
-  .ca-governance-card:hover {
-    transform: translateY(-4px);
-    background: rgba(255, 255, 255, 0.78);
-    box-shadow: 0 24px 52px rgba(17, 17, 17, 0.12);
-  }
-
-  .ca-governance-title {
-    font-size: clamp(1.32rem, 2.2vw, 1.75rem);
-    color: var(--ca-text-dark);
-    letter-spacing: -0.015em;
-    margin-bottom: 1.45rem;
-  }
-
-  .ca-governance-list {
-    gap: 0.5rem 0.95rem;
-  }
-
-  .ca-governance-item {
-    font-size: clamp(0.84rem, 1vw, 0.93rem);
-    font-weight: 500;
-    color: #2b2f33;
-    padding: 0.2rem 0.35rem;
-    transition: color 0.25s ease, transform 0.25s ease;
-    cursor: default;
-    margin-top: 55px;
-  }
-
-  .ca-governance-item:hover {
-    color: #000000;
-    transform: translateY(-2px);
-  }
-
-  .ca-governance-divider {
-    width: 1px;
-    height: 15px;
-    background-color: rgba(43, 47, 51, 0.35);
-    margin-top: 55px;
-  }
-
-  /* =========================================
-     2. FULL-BLEED BANNER & LEFT-ALIGNED CTA
-     ========================================= */
-  .ca-cta-banner {
-    min-height: 460px;
-    margin-top: 0;
-    padding-top: 5rem;
-    background-color: #f6f7f9;
-    overflow: hidden;
-  }
-
-  .ca-cta-bg-layer {
-    position: absolute;
-    inset: 0;
-    background-size: cover;
-    background-position: right center;
-    background-repeat: no-repeat;
-    animation: caDeskDrift 16s ease-in-out infinite alternate;
-    will-change: transform;
-  }
-
-  @keyframes caDeskDrift {
-    0% { transform: scale(1) translateX(0); }
-    100% { transform: scale(1.035) translateX(0.5%); }
-  }
-
-  /* Readability veil on smaller screens where text overlaps right-side graphic */
-  .ca-cta-mobile-overlay {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-      270deg,
-      rgba(246, 247, 249, 0.78) 0%,
-      rgba(246, 247, 249, 0.95) 55%,
-      rgba(246, 247, 249, 0.99) 100%
-    );
-    z-index: 1;
-  }
-
-  .ca-cta-title {
-    font-size: clamp(1.75rem, 2.8vw, 2.45rem);
-    line-height: 1.25;
-    letter-spacing: -0.02em;
-    color: var(--ca-text-dark);
-  }
-
-  .ca-cta-subtitle {
-    font-size: clamp(0.98rem, 1.2vw, 1.08rem);
-    line-height: 1.65;
-    color: var(--ca-text-muted);
-  }
-
-  /* Gold Pill CTA Button */
-  .ca-cta-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.55rem;
-    background-color: var(--ca-gold-bg);
-    color: #ffffff;
-    font-size: 0.9rem;
-    font-weight: 600;
-    text-decoration: none;
-    padding: 0.78rem 1.85rem;
-    border-radius: 50px;
-    box-shadow: 0 8px 22px rgba(176, 136, 67, 0.28);
-    transition: background-color 0.3s ease, transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
-  }
-
-  .ca-cta-btn:hover,
-  .ca-cta-btn:focus-visible {
-    background-color: var(--ca-gold-hover);
-    color: #ffffff;
-    transform: translateY(-3px);
-    box-shadow: 0 12px 28px rgba(176, 136, 67, 0.38);
-  }
-
-  @media (min-width: 1200px) {
-    .ca-cta-banner {
-      min-height: 490px;
-    }
-  }
-
-  @media (max-width: 767.98px) {
-    .ca-stats-band {
-      padding-bottom: 11.5rem;
-    }
-    .ca-governance-bridge > .container {
-      transform: translateY(-62%);
-    }
-    .ca-governance-card {
-      padding: 1.65rem 1.25rem 1.35rem;
-    }
-    .ca-governance-item {
-      background: rgba(255, 255, 255, 0.65);
-      padding: 0.35rem 0.75rem;
-      border-radius: 20px;
-    }
-    .ca-cta-banner {
-      padding-top: 5.5rem;
-    }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .ca-cta-bg-layer {
-      animation: none;
-    }
-  }
-</style>
-
-<section class="ca-cta-wrapper overflow-hidden" id="corporate-advisory-cta">
-
-  <!-- Part 1: Gold Stats Strip -->
-  <div class="ca-stats-band">
-    <div class="container">
-      <div class="row g-4 g-lg-0 justify-content-center align-items-stretch">
-        
-        <!-- Stat 1 -->
-        <div class="col-6 col-lg-3 ca-stat-col" data-aos="fade-up" data-aos-delay="0">
-          <div class="ca-stat-box h-100 px-3 px-xl-4">
-            <div class="ca-stat-number fw-bold text-white mb-1">
-              <span class="ca-counter-value" data-prefix="$" data-target="50" data-suffix="B+">$50B+</span>
-            </div>
-            <p class="ca-stat-label text-white mb-0">Enterprise Value<br>Advised</p>
-          </div>
-        </div>
-
-        <!-- Stat 2 -->
-        <div class="col-6 col-lg-3 ca-stat-col" data-aos="fade-up" data-aos-delay="120">
-          <div class="ca-stat-box h-100 px-3 px-xl-4">
-            <div class="ca-stat-number fw-bold text-white mb-1">
-              <span class="ca-counter-value" data-target="180" data-suffix="+">180+</span>
-            </div>
-            <p class="ca-stat-label text-white mb-0">Corporate<br>Transformations</p>
-          </div>
-        </div>
-
-        <!-- Stat 3 -->
-        <div class="col-6 col-lg-3 ca-stat-col" data-aos="fade-up" data-aos-delay="240">
-          <div class="ca-stat-box h-100 px-3 px-xl-4">
-            <div class="ca-stat-number fw-bold text-white mb-1">
-              <span class="ca-counter-value" data-target="40" data-suffix="+">40+</span>
-            </div>
-            <p class="ca-stat-label text-white mb-0">Global Jurisdictions</p>
-          </div>
-        </div>
-
-        <!-- Stat 4 -->
-        <div class="col-6 col-lg-3 ca-stat-col" data-aos="fade-up" data-aos-delay="360">
-          <div class="ca-stat-box h-100 px-3 px-xl-4">
-            <div class="ca-stat-number fw-bold text-white mb-1">
-              <span class="ca-counter-value" data-target="100" data-suffix="%">100%</span>
-            </div>
-            <p class="ca-stat-label text-white mb-0">Independent<br>Governance Focus</p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </div>
-
-  <!-- Part 1.5: Overlapping Frosted Governance Bridge Card -->
-  <div class="ca-governance-bridge">
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-12 col-lg-10 col-xl-9">
-          
-          <div 
-            class="ca-governance-card text-center" 
-            data-aos="zoom-in-up" 
-            data-aos-duration="850"
-          >
-            <h3 class="ca-governance-title fw-bold">
-              Global Governance &amp; Compliance Alignment
-            </h3>
-
-            <ul class="ca-governance-list list-unstyled d-flex flex-wrap justify-content-center align-items-center mb-0">
-              <li class="ca-governance-item" data-aos="fade-up" data-aos-delay="150">
-                ISO 31000 Risk Management
-              </li>
-              <li class="ca-governance-divider d-none d-md-inline-block" aria-hidden="true"></li>
-              
-              <li class="ca-governance-item" data-aos="fade-up" data-aos-delay="250">
-                GRI &amp; ISSB Standards
-              </li>
-              <li class="ca-governance-divider d-none d-md-inline-block" aria-hidden="true"></li>
-              
-              <li class="ca-governance-item" data-aos="fade-up" data-aos-delay="350">
-                OECD Corporate Governance
-              </li>
-              <li class="ca-governance-divider d-none d-md-inline-block" aria-hidden="true"></li>
-              
-              <li class="ca-governance-item" data-aos="fade-up" data-aos-delay="450">
-                SOX &amp; Regulatory Audit
-              </li>
-            </ul>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Part 2: Full-Bleed Desk Graphic & Left-Aligned Content -->
-  <div class="ca-cta-banner position-relative d-flex align-items-center">
-    
-    <div 
-      class="ca-cta-bg-layer" 
-      style="background-image: url('<?= $img ?>/corporate-advisory-desk.png?v=<?= FILE_VERSISON ?>');"
-      role="img"
-      aria-label="Corporate Advisory Desk, Confidential Executive Consultation, Corporate Strategy, and Strategic Goals"
-    ></div>
-
-    <div class="ca-cta-mobile-overlay d-lg-none"></div>
-
-    <div class="container position-relative z-2 py-5">
-      <div class="row justify-content-start">
-        <div class="col-12 col-md-8 col-lg-6 col-xl-5 text-start">
-          
-          <div data-aos="fade-right" data-aos-duration="900">
-            <h2 class="ca-cta-title fw-bold mb-3">
-              Transform Your Corporate<br>
-              Strategy Today
-            </h2>
-          </div>
-
-          <div data-aos="fade-up" data-aos-delay="150" data-aos-duration="900">
-            <p class="ca-cta-subtitle mb-4">
-              Schedule a confidential executive consultation<br class="d-none d-sm-inline">
-              with Devotion Global&rsquo;s Corporate Advisory<br class="d-none d-sm-inline">
-              Desk to align your strategic goals.
+            
+            @keyframes beltShimmer {
+                0% { left: -100%; }
+                50%, 100% { left: 200%; }
+            }
+
+            .statement-belt-inner {
+                max-width: 980px;
+                margin: 0 auto;
+                position: relative;
+                z-index: 1;
+            }
+
+            .statement-belt p {
+                font-size: 1.15rem;
+                font-weight: 400;
+                line-height: 1.5;
+                letter-spacing: 0.4px;
+                color: #ffffff;
+                margin: 0;
+            }
+
+            @media (max-width: 768px) {
+                .statement-belt {
+                    padding: 36px 20px;
+                }
+                .statement-belt p {
+                    font-size: 1rem;
+                    line-height: 1.65;
+                }
+            }
+        </style>
+        <div class="statement-belt-inner">
+            <p>
+                Sound corporate decisions rely on clear structures, informed governance, and well-coordinated professional support. Devotion Global CSP helps businesses navigate corporate administration across jurisdictions, keeping key records, responsibilities, and requirements organized.
             </p>
-          </div>
-
-          <div data-aos="fade-up" data-aos-delay="300" data-aos-duration="900">
-            <a href="#contact" class="ca-cta-btn">
-              Schedule Executive Consultation
-            </a>
-          </div>
-
         </div>
-      </div>
-    </div>
+    </section>
 
-  </div>
-
-</section>
-
-<script>
-  document.addEventListener('DOMContentLoaded', function () {
-    const caCounters = document.querySelectorAll('.ca-counter-value');
-    const duration = 1400;
-
-    const animateCaCounter = (el) => {
-      const target = parseFloat(el.getAttribute('data-target'));
-      const prefix = el.getAttribute('data-prefix') || '';
-      const suffix = el.getAttribute('data-suffix') || '';
-      const startTime = performance.now();
-
-      const update = (now) => {
-        const elapsed = now - startTime;
-        const progress = Math.min(elapsed / duration, 1);
-        const easeOut = 1 - Math.pow(1 - progress, 3);
-        const current = Math.round(easeOut * target);
-
-        el.textContent = `${prefix}${current}${suffix}`;
-
-        if (progress < 1) {
-          requestAnimationFrame(update);
-        } else {
-          el.textContent = `${prefix}${target}${suffix}`;
-        }
-      };
-
-      requestAnimationFrame(update);
-    };
-
-    const caObserver = new IntersectionObserver((entries, obs) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          animateCaCounter(entry.target);
-          obs.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.4 });
-
-    caCounters.forEach(counter => caObserver.observe(counter));
-  });
-</script>
-
-<!-- 6. FAQ -->
-<section class="ip-faq">
-    <div class="container">
-        <div class="row align-items-center g-5">
-            <div class="col-lg-5" data-aos="fade-right">
-                <img src="<?= $faqArt ?>" alt="FAQ" class="ip-faq__art" width="811" height="582" loading="lazy">
-                <div class="ip-faq__tag">
-                    <img src="<?= BASE_URL . BASE_FOLDER ?>/assets/images/global-entity-management/skill-development_1.svg" alt="" width="44" height="44" loading="lazy">
-                    <span class="ip-pill">AI &amp; Search Insights</span>
+    <!-- 2. WHAT IS GLOBAL ENTITY MANAGEMENT (Section AOS: zoom-in) -->
+    <section class="ip-about position-relative" data-aos="fade-up" data-aos-duration="700">
+        <canvas class="constellation-right-top"></canvas>
+        <div class="container position-relative" style="z-index: 2;">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7">
+                    <div class="gem-div-anim" data-aos="zoom-in" data-aos-delay="80">
+                        <div class="gem-illustration gem-illustration--overview gem-overview-motion" role="img" aria-label="Global entity management infographic connecting company formation, fund services, private wealth, corporate advisory and regulatory compliance across a world map">
+                            <!-- Faint base keeps the world map visible while each infographic node reveals. -->
+                            <img
+                                src="<?= $img ?>/entity-overview.webp"
+                                alt=""
+                                class="gem-overview-image gem-overview-image--base"
+                                width="1579"
+                                height="1011"
+                                loading="lazy"
+                                decoding="async"
+                                aria-hidden="true"
+                            >
+                            <span class="gem-overview-reveal gem-overview-reveal--company" aria-hidden="true">
+                                <img src="<?= $img ?>/entity-overview.webp" alt="" width="1579" height="1011" loading="lazy" decoding="async">
+                            </span>
+                            <span class="gem-overview-reveal gem-overview-reveal--fund" aria-hidden="true">
+                                <img src="<?= $img ?>/entity-overview.webp" alt="" width="1579" height="1011" loading="lazy" decoding="async">
+                            </span>
+                            <span class="gem-overview-reveal gem-overview-reveal--private" aria-hidden="true">
+                                <img src="<?= $img ?>/entity-overview.webp" alt="" width="1579" height="1011" loading="lazy" decoding="async">
+                            </span>
+                            <span class="gem-overview-reveal gem-overview-reveal--hub" aria-hidden="true">
+                                <img src="<?= $img ?>/entity-overview.webp" alt="" width="1579" height="1011" loading="lazy" decoding="async">
+                            </span>
+                            <span class="gem-overview-reveal gem-overview-reveal--advisory" aria-hidden="true">
+                                <img src="<?= $img ?>/entity-overview.webp" alt="" width="1579" height="1011" loading="lazy" decoding="async">
+                            </span>
+                            <span class="gem-overview-reveal gem-overview-reveal--compliance" aria-hidden="true">
+                                <img src="<?= $img ?>/entity-overview.webp" alt="" width="1579" height="1011" loading="lazy" decoding="async">
+                            </span>
+                            <span class="gem-overview-reveal gem-overview-reveal--left-icon" aria-hidden="true">
+                                <img src="<?= $img ?>/entity-overview.webp" alt="" width="1579" height="1011" loading="lazy" decoding="async">
+                            </span>
+                            <span class="gem-overview-reveal gem-overview-reveal--right-icon" aria-hidden="true">
+                                <img src="<?= $img ?>/entity-overview.webp" alt="" width="1579" height="1011" loading="lazy" decoding="async">
+                            </span>
+                            <span class="gem-overview-reveal gem-overview-reveal--gavel" aria-hidden="true">
+                                <img src="<?= $img ?>/entity-overview.webp" alt="" width="1579" height="1011" loading="lazy" decoding="async">
+                            </span>
+                        </div>
+                    </div>
                 </div>
-                <h2>Frequently Asked Questions</h2>
-                <p class="ip-faq__lead">Clear answers for decision-makers and automated search engines.</p>
-            </div>
-            <div class="col-lg-7">
-                <div class="ip-acc">
-                <div class="ip-acc-item is-open" data-aos="fade-left" data-aos-delay="0">
-                    <button class="ip-acc-btn" type="button" aria-expanded="true" aria-controls="ipFaq0" id="ipFaqBtn0">
-                        <span>What sets Devotion Global's corporate advisory apart from traditional consulting?</span><span class="ip-acc-icon" aria-hidden="true"></span>
-                    </button>
-                    <div class="ip-acc-panel" id="ipFaq0" role="region" aria-labelledby="ipFaqBtn0"><div><p>We combine high-level strategic counsel with ongoing operational execution support. Rather than providing static reports, our senior partners work alongside executives and boards to drive measurable value creation and governance compliance.</p></div></div>
-                </div>
-                <div class="ip-acc-item" data-aos="fade-left" data-aos-delay="80">
-                    <button class="ip-acc-btn" type="button" aria-expanded="false" aria-controls="ipFaq1" id="ipFaqBtn1">
-                        <span>How do you support mid-market corporations vs. Fortune 500 enterprises?</span><span class="ip-acc-icon" aria-hidden="true"></span>
-                    </button>
-                    <div class="ip-acc-panel" id="ipFaq1" role="region" aria-labelledby="ipFaqBtn1"><div><p>We tailor our engagement models dynamically. For mid-market companies, we often serve as fractional board advisors and transformation leads; for large enterprises, we focus on specialized restructuring, ESG strategy, or cross-border expansion desks.</p></div></div>
-                </div>
-                <div class="ip-acc-item" data-aos="fade-left" data-aos-delay="160">
-                    <button class="ip-acc-btn" type="button" aria-expanded="false" aria-controls="ipFaq2" id="ipFaqBtn2">
-                        <span>Can Devotion Global assist with corporate crisis response?</span><span class="ip-acc-icon" aria-hidden="true"></span>
-                    </button>
-                    <div class="ip-acc-panel" id="ipFaq2" role="region" aria-labelledby="ipFaqBtn2"><div><p>Yes. Our turn-key crisis management team provides rapid-deployment advisory covering liquidity stabilization, regulatory escalation, stakeholder communication, and board-level risk mitigation.</p></div></div>
-                </div>
+                <div class="col-lg-5 text-end">
+                    <div class="gem-div-anim" data-aos="fade-left" data-aos-delay="160">
+                        <h2 class="ip-title">What Are Corporate Advisory Services?</h2>
+                        <span class="ip-line"></span>
+                        <p>
+                          Corporate advisory services help businesses manage the structures, governance processes, and administrative requirements that support effective operations and growth. Devotion Global CSP provides corporate administration and coordination, working alongside your appointed legal, tax, and financial advisers to help keep your entities organized and informed.
+                        </p>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
+    <!-- 3. CORE SERVICES -->
+    <section class="ip-suite position-relative" id="services" data-aos="fade-up" data-aos-duration="700">
+      <style>
+          #services.ip-suite {
+              --gem-gold: #b38f51;
+              --gem-ink: #202124;
+              --gem-muted: #686b72;
+              --gem-line: #e4e5e9;
+              position: relative;
+              isolation: isolate;
+              overflow: hidden;
+              padding: clamp(64px, 7vw, 104px) 0;
+              background: #f1f2f6;
+          }
+
+          #services.ip-suite .ip-constellation {
+              position: absolute;
+              inset: 0;
+              z-index: -1;
+              width: 100%;
+              height: 100%;
+              pointer-events: none;
+              opacity: .16;
+          }
+
+          #services.ip-suite .ip-suite__head {
+              max-width: 760px;
+              margin: 0 auto clamp(34px, 4vw, 54px);
+          }
+
+          #services.ip-suite .ip-pill {
+              display: inline-flex;
+              align-items: center;
+              justify-content: center;
+              margin-bottom: 15px;
+              padding: 7px 14px;
+              border: 1px solid rgba(179, 143, 81, .35);
+              border-radius: 30px;
+              background: rgba(255, 255, 255, .72);
+              color: var(--gem-gold);
+              font-size: 11px;
+              font-weight: 600;
+              letter-spacing: 1.5px;
+              line-height: 1.4;
+              text-transform: uppercase;
+          }
+
+          #services.ip-suite .ip-suite__head .ip-title {
+              margin: 0 0 14px;
+              color: var(--gem-ink);
+              font-family: inherit;
+              font-size: clamp(28px, 3vw, 40px);
+              font-weight: 600;
+              letter-spacing: -.7px;
+              line-height: 1.2;
+          }
+
+          #services.ip-suite .ip-suite__head .ip-sub {
+              max-width: 680px;
+              margin: 0 auto;
+              color: var(--gem-muted);
+              font-size: 15px;
+              font-weight: 400;
+              line-height: 1.8;
+          }
+
+          /* Deliberate editorial grid: boxed cards, one tall centre card. */
+          #services.ip-suite .ip-services-grid {
+              display: grid;
+              grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr) minmax(0, 1fr);
+              grid-template-areas:
+                  "company registered secretary"
+                  "annual expansion governance"
+                  "records expansion licensing";
+              grid-template-rows: repeat(3, minmax(205px, auto));
+              gap: 20px;
+              align-items: stretch;
+          }
+
+          #services.ip-suite .ip-service-item { min-width: 0; min-height: 0; }
+          #services.ip-suite .ip-service-item--company { grid-area: company; }
+          #services.ip-suite .ip-service-item--expansion { grid-area: expansion; }
+          #services.ip-suite .ip-service-item--registered { grid-area: registered; }
+          #services.ip-suite .ip-service-item--secretary { grid-area: secretary; }
+          #services.ip-suite .ip-service-item--annual { grid-area: annual; }
+          #services.ip-suite .ip-service-item--governance { grid-area: governance; }
+          #services.ip-suite .ip-service-item--records { grid-area: records; }
+          #services.ip-suite .ip-service-item--licensing { grid-area: licensing; }
+
+          #services.ip-suite .ip-card {
+              position: relative;
+              display: flex;
+              width: 100%;
+              height: 100%;
+              min-height: 205px;
+              flex-direction: column;
+              padding: clamp(21px, 2.1vw, 29px);
+              overflow: hidden;
+              border: 1px solid rgba(32, 33, 36, .09);
+              border-radius: 5px;
+              background: #fff;
+              box-shadow: 0 8px 24px rgba(28, 31, 38, .045);
+              transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+          }
+
+          #services.ip-suite .ip-card::before {
+              position: absolute;
+              top: 0;
+              left: 0;
+              width: 0;
+              height: 3px;
+              background: var(--gem-gold);
+              content: "";
+              transition: width .3s ease;
+          }
+
+          #services.ip-suite .ip-card:hover {
+              transform: translateY(-6px);
+              border-color: rgba(179, 143, 81, .42);
+              box-shadow: 0 17px 38px rgba(28, 31, 38, .10);
+          }
+          #services.ip-suite .ip-card:hover::before { width: 100%; }
+
+          #services.ip-suite .ip-card__head {
+              display: flex;
+              min-height: 57px;
+              align-items: flex-start;
+              justify-content: space-between;
+              gap: 12px;
+          }
+
+          #services.ip-suite .ip-card__title {
+              margin: 0;
+              color: var(--gem-ink);
+              font-family: inherit;
+              font-size: clamp(16px, 1.25vw, 19px);
+              font-weight: 600;
+              letter-spacing: -.2px;
+              line-height: 1.4;
+          }
+
+          #services.ip-suite .ip-card__icon {
+              display: block;
+              width: 45px;
+              height: 45px;
+              flex: 0 0 45px;
+              object-fit: contain;
+              object-position: center;
+              opacity: .9;
+              transition: transform .3s ease;
+          }
+          #services.ip-suite .ip-card:hover .ip-card__icon { transform: translateY(-3px) scale(1.06); }
+
+          #services.ip-suite .ip-card__desc {
+              margin: 0 0 15px;
+              color: var(--gem-muted);
+              font-size: 15px;
+              font-weight: 400;
+              line-height: 1.7;
+          }
+
+          #services.ip-suite .ip-card__list {
+              display: grid;
+              gap: 7px;
+              margin: auto 0 0;
+              padding: 0;
+              list-style: none;
+          }
+
+          #services.ip-suite .ip-card__list li {
+              position: relative;
+              padding-left: 15px;
+              color: #555961;
+              font-size: 13px;
+              font-weight: 400;
+              line-height: 1.5;
+          }
+          #services.ip-suite .ip-card__list li::before {
+              position: absolute;
+              top: .58em;
+              left: 0;
+              width: 5px;
+              height: 5px;
+              border-radius: 50%;
+              background: var(--gem-gold);
+              content: "";
+          }
+
+          /* Tall centre feature card — still a box, not a circular/AI-style tile. */
+          #services.ip-suite .ip-service-item--expansion .ip-card {
+              justify-content: center;
+              min-height: 100%;
+              padding: clamp(28px, 3vw, 42px);
+              border-color: rgba(179, 143, 81, .34);
+              background: #fff;
+              text-align: center;
+          }
+          #services.ip-suite .ip-service-item--expansion .ip-card__head {
+              min-height: 0;
+              flex-direction: column-reverse;
+              align-items: center;
+              gap: 18px;
+          }
+          #services.ip-suite .ip-service-item--expansion .ip-card__icon {
+              width: 76px;
+              height: 76px;
+              flex-basis: 76px;
+          }
+          #services.ip-suite .ip-service-item--expansion .ip-card__title {
+              max-width: 270px;
+              font-size: clamp(21px, 1.8vw, 27px);
+              line-height: 1.3;
+          }
+          #services.ip-suite .ip-service-item--expansion .ip-card__divider { margin: 20px auto 16px; }
+          #services.ip-suite .ip-service-item--expansion .ip-card__desc {
+              /* max-width: 340px; */
+              margin: 0 auto 20px;
+              font-size: 15px;
+              line-height: 1.8;
+              text-align: start;
+          }
+          #services.ip-suite .ip-service-item--expansion .ip-card__list {
+              width: 100%;
+              /* max-width: 290px; */
+              margin: 0 auto;
+              text-align: left;
+          }
+
+          /* Last service is intentionally a horizontal belt-style panel. */
+          #services.ip-suite .ip-service-belt {
+              display: grid;
+              grid-template-columns: minmax(210px, .9fr) minmax(250px, 1.2fr) minmax(260px, 1.2fr);
+              align-items: center;
+              gap: 26px;
+              margin-top: 22px;
+              padding: 25px clamp(22px, 3vw, 38px);
+              border: 1px solid rgba(179, 143, 81, .3);
+              border-radius: 5px;
+              background: #fff;
+              box-shadow: 0 8px 24px rgba(28, 31, 38, .045);
+              transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+          }
+          #services.ip-suite .ip-service-belt:hover {
+              transform: translateY(-6px);
+              border-color: rgba(179, 143, 81, .6);
+              box-shadow: 0 14px 30px rgba(28, 31, 38, .08);
+          }
+          #services.ip-suite .ip-service-belt__identity {
+              display: flex;
+              align-items: center;
+              gap: 16px;
+          }
+          #services.ip-suite .ip-service-belt__identity .ip-card__icon {
+              width: 52px;
+              height: 52px;
+              flex-basis: 52px;
+          }
+          #services.ip-suite .ip-service-belt__identity .ip-card__title {
+              margin: 0;
+              color: var(--gem-ink);
+              font-size: 18px;
+              font-weight: 600;
+              line-height: 1.4;
+          }
+          #services.ip-suite .ip-service-belt .ip-card__desc {
+              margin: 0;
+              padding-left: 24px;
+              border-left: 1px solid var(--gem-line);
+              font-size: 13px;
+              line-height: 1.75;
+          }
+          #services.ip-suite .ip-service-belt .ip-card__list {
+              display: grid;
+              /* grid-template-columns: repeat(2, minmax(0, 1fr)); */
+              gap: 8px 18px;
+              margin: 0;
+          }
+
+          @media (max-width: 1199.98px) {
+              #services.ip-suite .ip-services-grid { gap: 16px; grid-template-rows: repeat(3, minmax(220px, auto)); }
+              #services.ip-suite .ip-card { padding: 21px; }
+              #services.ip-suite .ip-card__icon { width: 39px; height: 39px; flex-basis: 39px; }
+              #services.ip-suite .ip-service-belt { gap: 20px; }
+          }
+
+          @media (max-width: 991.98px) {
+              #services.ip-suite .ip-services-grid {
+                  grid-template-columns: repeat(2, minmax(0, 1fr));
+                  grid-template-areas:
+                      "company registered"
+                      "secretary annual"
+                      "expansion expansion"
+                      "governance records"
+                      "licensing licensing";
+                  grid-template-rows: auto;
+              }
+              #services.ip-suite .ip-card { min-height: 220px; }
+              #services.ip-suite .ip-service-item--expansion .ip-card {
+                  min-height: 280px;
+                  text-align: left;
+              }
+              #services.ip-suite .ip-service-item--expansion .ip-card__head {
+                  flex-direction: row;
+                  align-items: center;
+              }
+              #services.ip-suite .ip-service-item--expansion .ip-card__divider { margin-left: 0; }
+              #services.ip-suite .ip-service-item--expansion .ip-card__desc,
+              #services.ip-suite .ip-service-item--expansion .ip-card__list { margin-left: 0; }
+              #services.ip-suite .ip-service-belt {
+                  grid-template-columns: 1fr 1.2fr;
+              }
+              #services.ip-suite .ip-service-belt .ip-card__list {
+                  grid-column: 1 / -1;
+                  grid-template-columns: repeat(3, minmax(0, 1fr));
+              }
+          }
+
+          @media (max-width: 575.98px) {
+              #services.ip-suite { padding: 58px 0; }
+              #services.ip-suite .ip-suite__head { margin-bottom: 28px; }
+              #services.ip-suite .ip-suite__head .ip-title { font-size: 27px; letter-spacing: -.4px; }
+              #services.ip-suite .ip-suite__head .ip-sub { font-size: 13px; line-height: 1.75; }
+              #services.ip-suite .ip-services-grid {
+                  grid-template-columns: minmax(0, 1fr);
+                  grid-template-areas:
+                      "company"
+                      "registered"
+                      "secretary"
+                      "annual"
+                      "expansion"
+                      "governance"
+                      "records"
+                      "licensing";
+                  gap: 13px;
+              }
+              #services.ip-suite .ip-card { min-height: 0; padding: 22px; }
+              #services.ip-suite .ip-card__head { min-height: 0; }
+              #services.ip-suite .ip-service-item--expansion .ip-card { min-height: 0; padding: 25px 22px; }
+              #services.ip-suite .ip-service-item--expansion .ip-card__head { flex-direction: row; }
+              #services.ip-suite .ip-service-item--expansion .ip-card__icon { width: 55px; height: 55px; flex-basis: 55px; }
+              #services.ip-suite .ip-service-item--expansion .ip-card__title { font-size: 20px; }
+              #services.ip-suite .ip-service-belt {
+                  grid-template-columns: minmax(0, 1fr);
+                  gap: 15px;
+                  margin-top: 14px;
+                  padding: 22px;
+              }
+              #services.ip-suite .ip-service-belt .ip-card__desc {
+                  padding: 13px 0 0;
+                  border-top: 1px solid var(--gem-line);
+                  border-left: 0;
+              }
+              #services.ip-suite .ip-service-belt .ip-card__list {
+                  grid-column: auto;
+                  grid-template-columns: minmax(0, 1fr);
+              }
+          }
+
+          @media (prefers-reduced-motion: reduce) {
+              #services.ip-suite .ip-card,
+              #services.ip-suite .ip-card::before,
+              #services.ip-suite .ip-card__icon,
+              #services.ip-suite .ip-service-belt { transition: none !important; }
+          }
+      </style>
+        <canvas class="constellation-left-top"></canvas>
+
+        <div class="container position-relative" style="z-index:2;">
+            <div class="ip-suite__head text-center" data-aos="fade-down" data-aos-delay="80">
+                <h2 class="ip-title">Core Corporate Advisory Services</h2>
+                <p class="ip-sub">An integrated suite of legal entity management solutions designed for international businesses and holding operations.</p>
+            </div>
+
+            <div class="ip-services-grid">
+                <div class="ip-service-item ip-service-item--company" data-aos="fade-up" data-aos-delay="0">
+                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
+                        <div class="ip-card__head">
+                            <h3 class="ip-card__title" itemprop="name">Corporate Structuring Coordination</h3>
+                            <img src="<?= $img ?>/company-corporation.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                        </div>
+                        <span class="ip-card__divider"></span>
+                        <p class="ip-card__desc" itemprop="description">
+                          Coordinate entity and ownership information with your appointed professional advisers.
+                        </p>
+                        <ul class="ip-card__list">
+                            <li>Entity structure mapping</li>
+                            <li>Ownership information coordination</li>
+                            <li>Jurisdictional setup liaison</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="ip-service-item ip-service-item--expansion" data-aos="fade-up" data-aos-delay="100">
+                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
+                        <div class="ip-card__head">
+                            <h3 class="ip-card__title" itemprop="name">Corporate Governance Support</h3>
+                            <img src="<?= $img ?>/global-business.svg" alt="" class="ip-card__icon" width="76" height="76" loading="lazy" decoding="async">
+                        </div>
+                        <span class="ip-card__divider"></span>
+                        <p class="ip-card__desc" itemprop="description">
+                          Support consistent governance processes and clear corporate records.
+                        </p>
+                        <ul class="ip-card__list">
+                            <li>Board and shareholder meeting coordination</li>
+                            <li>Resolution and minute book administration</li>
+                            <li>Governance calendar support</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="ip-service-item ip-service-item--registered" data-aos="fade-up" data-aos-delay="150">
+                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
+                        <div class="ip-card__head">
+                            <h3 class="ip-card__title" itemprop="name">Company Secretarial Services</h3>
+                            <img src="<?= $img ?>/registered.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                        </div>
+                        <span class="ip-card__divider"></span>
+                        <p class="ip-card__desc" itemprop="description">
+                          Coordinate routine company secretarial administration across relevant entities.
+                        </p>
+                        <ul class="ip-card__list">
+                            <li>Director and officer change coordination</li>
+                            <li>Statutory register maintenance</li>
+                            <li>Corporate record updates</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="ip-service-item ip-service-item--secretary" data-aos="fade-up" data-aos-delay="80">
+                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
+                        <div class="ip-card__head">
+                            <h3 class="ip-card__title" itemprop="name">Regulatory & Filing Coordination</h3>
+                            <img src="<?= $img ?>/corporate-sacratrail.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                        </div>
+                        <span class="ip-card__divider"></span>
+                        <p class="ip-card__desc" itemprop="description">
+                          Help keep filing obligations and key corporate dates visible and organized.
+                        </p>
+                        <ul class="ip-card__list">
+                            <li>Filing calendar tracking</li>
+                            <li>Local submission coordination</li>
+                            <li>Document and status follow-up</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="ip-service-item ip-service-item--annual" data-aos="fade-up" data-aos-delay="120">
+                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
+                        <div class="ip-card__head">
+                            <h3 class="ip-card__title" itemprop="name">Business Expansion Advisory Support</h3>
+                            <img src="<?= $img ?>/annual-compliance.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                        </div>
+                        <span class="ip-card__divider"></span>
+                        <p class="ip-card__desc" itemprop="description">
+                          Coordinate corporate administration as your business enters new markets or changes its operating structure.
+                        </p>
+                        <ul class="ip-card__list">
+                            <li>Market entry entity coordination</li>
+                            <li>Local provider liaison</li>
+                            <li>Corporate setup administration</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="ip-service-item ip-service-item--governance" data-aos="fade-up" data-aos-delay="100">
+                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
+                        <div class="ip-card__head">
+                            <h3 class="ip-card__title" itemprop="name">Corporate Transaction Support</h3>
+                            <img src="<?= $img ?>/entity-governance.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                        </div>
+                        <span class="ip-card__divider"></span>
+                        <p class="ip-card__desc" itemprop="description">
+                          Coordinate entity-level administration for corporate changes and transactions.
+                        </p>
+                        <ul class="ip-card__list">
+                            <li>Corporate action coordination</li>
+                            <li>Due diligence document collation</li>
+                            <li>Post-transaction record updates</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="ip-service-item ip-service-item--records" data-aos="fade-up" data-aos-delay="150">
+                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
+                        <div class="ip-card__head">
+                            <h3 class="ip-card__title" itemprop="name">Corporate Restructuring Coordination</h3>
+                            <img src="<?= $img ?>/record-management.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                        </div>
+                        <span class="ip-card__divider"></span>
+                        <p class="ip-card__desc" itemprop="description">
+                          Coordinate the corporate administration involved in reorganizing a company’s structure.
+                        </p>
+                        <ul class="ip-card__list">
+                            <li>Entity and ownership structure updates</li>
+                            <li>Corporate approvals and record coordination</li>
+                            <li>Liaison with appointed advisers and local providers</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="ip-service-item ip-service-item--licensing" data-aos="fade-up" data-aos-delay="100">
+                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
+                        <div class="ip-card__head">
+                            <h3 class="ip-card__title" itemprop="name">Board & Shareholder Advisory Support</h3>
+                            <img src="<?= $img ?>/contract_1.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                        </div>
+                        <span class="ip-card__divider"></span>
+                        <p class="ip-card__desc" itemprop="description">
+                          Help organize the information and administration that support effective board and shareholder decisions.
+                        </p>
+                        <ul class="ip-card__list">
+                            <li>Meeting and decision-making coordination</li>
+                            <li>Resolution and minutes administration</li>
+                            <li>Governance calendar support</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Final service intentionally displayed as a wide horizontal belt. -->
+            <article class="ip-service-belt" itemscope itemtype="https://schema.org/Service" data-aos="fade-up" data-aos-delay="100">
+                <div class="ip-service-belt__identity">
+                    <img src="<?= $img ?>/compliance-monitoring.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                    <h3 class="ip-card__title" itemprop="name">Corporate Health Checks</h3>
+                </div>
+                <p class="ip-card__desc" itemprop="description">
+                  Review corporate records and administrative processes to help identify gaps and priorities for follow-up.
+                </p>
+                <ul class="ip-card__list">
+                    <li>Entity record and register review</li>
+                    <li>Filing status and key date checks</li>
+                    <li>Action tracking with relevant advisers</li>
+                </ul>
+            </article>
+        </div>
+    </section>
+
+    <!-- =========================================
+      WHY CHOOSE GLOBAL CSP SECTION (Isolated CSS)
+      ========================================= -->
+    <section class="sec-why-csp position-relative" aria-labelledby="why-csp-heading">
+      <style>
+          .sec-why-csp {
+              display: block;
+              width: 100%;
+              position: relative;
+              clear: both;
+              isolation: isolate;
+              margin: 0;
+              padding: 90px 0;
+              background-color: #ffffff;
+              font-family: var(--font-family, 'Poppins', sans-serif);
+              color: var(--text-dark, #333333);
+          }
+
+          .sec-why-csp .csp-container {
+              max-width: 1180px;
+              margin: 0 auto;
+              padding: 0 24px;
+              width: 100%;
+          }
+
+          .sec-why-csp .csp-heading {
+              text-align: center;
+              font-size: 2.35rem;
+              font-weight: 500;
+              color: var(--text-dark, #333333);
+              margin-bottom: 64px;
+              letter-spacing: -0.3px;
+          }
+
+          .sec-why-csp .csp-grid {
+              display: grid;
+              grid-template-columns: repeat(3, 1fr);
+              column-gap: 48px;
+              row-gap: 56px;
+          }
+
+          .sec-why-csp .csp-item {
+              text-align: left;
+              transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+          }
+
+          .sec-why-csp .csp-item:hover {
+              transform: translateY(-4px);
+          }
+
+          .sec-why-csp .csp-icon {
+              width: 48px;
+              height: 48px;
+              margin-bottom: 18px;
+              color: #111111;
+              display: flex;
+              align-items: center;
+              justify-content: flex-start;
+              transition: color 0.3s ease, transform 0.3s ease;
+          }
+
+          .sec-why-csp .csp-item:hover .csp-icon {
+              color: var(--gold-primary, #b89655);
+              transform: scale(1.05);
+          }
+
+          .sec-why-csp .csp-icon svg {
+              width: 46px;
+              height: 46px;
+              stroke: currentColor;
+              fill: none;
+              stroke-width: 1.75;
+              stroke-linecap: round;
+              stroke-linejoin: round;
+          }
+
+          .sec-why-csp .csp-item-title {
+              font-size: 1.15rem;
+              font-weight: 500;
+              color: var(--text-dark, #333333);
+              margin-bottom: 12px;
+              line-height: 1.4;
+          }
+
+          .sec-why-csp .csp-item-desc {
+              font-size: 0.92rem;
+              font-weight: 400;
+              color: #777777;
+              line-height: 1.65;
+              margin: 0;
+          }
+
+          /* Tablet Responsive */
+          @media (max-width: 992px) {
+              .sec-why-csp {
+                  padding: 75px 0;
+              }
+              .sec-why-csp .csp-grid {
+                  grid-template-columns: repeat(2, 1fr);
+                  column-gap: 36px;
+                  row-gap: 44px;
+              }
+          }
+
+          /* Mobile Responsive */
+          @media (max-width: 576px) {
+              .sec-why-csp {
+                  padding: 60px 0;
+              }
+              .sec-why-csp .csp-heading {
+                  font-size: 1.85rem;
+                  margin-bottom: 44px;
+              }
+              .sec-why-csp .csp-grid {
+                  grid-template-columns: 1fr;
+                  row-gap: 36px;
+              }
+              .sec-why-csp .csp-item {
+                  text-align: center;
+              }
+              .sec-why-csp .csp-icon {
+                  justify-content: center;
+                  margin-left: auto;
+                  margin-right: auto;
+              }
+          }
+      </style>
+
+        <canvas class="constellation-right-top"></canvas>
+        <div class="csp-container">
+            <h2 id="why-csp-heading" class="csp-heading">Why choose Devotion Global CSP ?</h2>
+
+            <div class="csp-grid">
+                <!-- 1. A coordinated point of contact -->
+                <div class="csp-item">
+                    <div class="csp-icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48">
+                            <circle cx="24" cy="24" r="6"></circle>
+                            <circle cx="24" cy="8" r="3"></circle>
+                            <circle cx="38" cy="16" r="3"></circle>
+                            <circle cx="38" cy="32" r="3"></circle>
+                            <circle cx="24" cy="40" r="3"></circle>
+                            <circle cx="10" cy="32" r="3"></circle>
+                            <circle cx="10" cy="16" r="3"></circle>
+                            <line x1="24" y1="11" x2="24" y2="18"></line>
+                            <line x1="35.4" y1="17.5" x2="29.2" y2="21"></line>
+                            <line x1="35.4" y1="30.5" x2="29.2" y2="27"></line>
+                            <line x1="24" y1="37" x2="24" y2="30"></line>
+                            <line x1="12.6" y1="30.5" x2="18.8" y2="27"></line>
+                            <line x1="12.6" y1="17.5" x2="18.8" y2="21"></line>
+                        </svg>
+                    </div>
+                    <h3 class="csp-item-title">A coordinated point of contact</h3>
+                    <p class="csp-item-desc">
+                      Connect corporate administration across entities and jurisdictions through one dedicated partner.
+                    </p>
+                </div>
+
+                <!-- 2. Local expertise, global reach -->
+                <div class="csp-item">
+                    <div class="csp-icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48">
+                            <rect x="11" y="11" width="26" height="26" rx="2"></rect>
+                            <circle cx="11" cy="11" r="3.5" fill="#ffffff"></circle>
+                            <circle cx="37" cy="11" r="3.5" fill="#ffffff"></circle>
+                            <circle cx="37" cy="37" r="3.5" fill="#ffffff"></circle>
+                            <circle cx="11" cy="37" r="3.5" fill="#ffffff"></circle>
+                            <circle cx="24" cy="24" r="3.5" fill="#ffffff"></circle>
+                            <line x1="24" y1="11" x2="24" y2="20.5"></line>
+                            <line x1="24" y1="27.5" x2="24" y2="37"></line>
+                            <line x1="11" y1="24" x2="20.5" y2="24"></line>
+                            <line x1="27.5" y1="24" x2="37" y2="24"></line>
+                        </svg>
+                    </div>
+                    <h3 class="csp-item-title">Local expertise, global reach</h3>
+                    <p class="csp-item-desc">
+                      Coordinate with local providers and professional advisers in key international markets.
+                    </p>
+                </div>
+
+                <!-- 3. Clear governance and records -->
+                <div class="csp-item">
+                    <div class="csp-icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48">
+                            <path d="M8 14L18 10L30 15L40 11V35L30 39L18 34L8 38V14Z"></path>
+                            <line x1="18" y1="10" x2="18" y2="34"></line>
+                            <line x1="30" y1="15" x2="30" y2="39"></line>
+                            <path d="M24 27C24 27 19.5 21.5 19.5 18C19.5 15.5 21.5 13.5 24 13.5C26.5 13.5 28.5 15.5 28.5 18C28.5 21.5 24 27 24 27Z" fill="#ffffff"></path>
+                            <circle cx="24" cy="18" r="1.5"></circle>
+                        </svg>
+                    </div>
+                    <h3 class="csp-item-title">Clear governance and records</h3>
+                    <p class="csp-item-desc">
+                      Maintain organized corporate information to support visibility and informed oversight.
+                    </p>
+                </div>
+
+                <!-- 4. Practical, tailored support -->
+                <div class="csp-item">
+                    <div class="csp-icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48">
+                            <rect x="8" y="10" width="32" height="28" rx="3"></rect>
+                            <line x1="8" y1="16" x2="40" y2="16"></line>
+                            <circle cx="13" cy="13" r="1" fill="currentColor"></circle>
+                            <circle cx="17" cy="13" r="1" fill="currentColor"></circle>
+                            <circle cx="21" cy="13" r="1" fill="currentColor"></circle>
+                            <circle cx="24" cy="23" r="3"></circle>
+                            <path d="M18.5 31C18.5 28.2 21 26.5 24 26.5C27 26.5 29.5 28.2 29.5 31"></path>
+                        </svg>
+                    </div>
+                    <h3 class="csp-item-title">Practical, tailored support</h3>
+                    <p class="csp-item-desc">
+                      Shape administrative support around your company structure, priorities, and growth plans.
+                    </p>
+                </div>
+
+                <!-- 5. Support as your business evolves -->
+                <div class="csp-item">
+                    <div class="csp-icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48">
+                            <ellipse cx="24" cy="24" rx="15" ry="6.5" transform="rotate(-35 24 24)"></ellipse>
+                            <ellipse cx="24" cy="24" rx="15" ry="6.5" transform="rotate(35 24 24)"></ellipse>
+                            <circle cx="24" cy="21.5" r="2.8"></circle>
+                            <path d="M19.5 28.5C19.5 26.3 21.5 24.8 24 24.8C26.5 24.8 28.5 26.3 28.5 28.5"></path>
+                        </svg>
+                    </div>
+                    <h3 class="csp-item-title">Support as your business evolves</h3>
+                    <p class="csp-item-desc">
+                      Coordinate corporate administration through expansion, restructuring, and ongoing operations.
+                    </p>
+                </div>
+
+                <!-- 6. One connected service experience -->
+                <div class="csp-item">
+                    <div class="csp-icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48">
+                            <path d="M9 12H31C32.7 12 34 13.3 34 15V25C34 26.7 32.7 28 31 28H17L11 33V28H9C7.3 28 6 26.7 6 25V15C6 13.3 7.3 12 9 12Z"></path>
+                            <path d="M17 20H39C40.7 20 42 21.3 42 23V33C42 34.7 40.7 36 39 36H37V41L31 36H17"></path>
+                            <circle cx="15" cy="20" r="1.2" fill="currentColor"></circle>
+                            <circle cx="20" cy="20" r="1.2" fill="currentColor"></circle>
+                            <circle cx="25" cy="20" r="1.2" fill="currentColor"></circle>
+                        </svg>
+                    </div>
+                    <h3 class="csp-item-title">One connected service experience</h3>
+                    <p class="csp-item-desc">
+                      Bring entity records, filing coordination, and governance administration into a consistent process.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 4. TRUST & KEY METRICS BELT SECTION (Gold Banner) -->
+    <section class="sec-stats-belt" aria-labelledby="stats-title">
+      <style>
+          .sec-stats-belt {
+              background-color: var(--gold-banner-bg);
+              color: var(--white);
+              padding: 50px 20px;
+              overflow: hidden;
+          }
+
+          .sec-stats-belt::before {
+              content: '';
+              position: absolute;
+              top: 0;
+              left: -100%;
+              width: 50%;
+              height: 100%;
+              background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+              animation: statsShimmer 7s infinite ease-in-out;
+              pointer-events: none;
+          }
+
+          @keyframes statsShimmer {
+              0% { left: -100%; }
+              50%, 100% { left: 200%; }
+          }
+
+          .sec-stats-belt .stats-container {
+              max-width: 1140px;
+              margin: 0 auto;
+          }
+
+          .sec-stats-belt .stats-heading {
+              text-align: center;
+              font-size: 2rem;
+              font-weight: 500;
+              color: var(--white);
+              margin-bottom: 20px;
+              letter-spacing: 0.5px;
+          }
+
+          .sec-stats-belt .stats-grid {
+              display: grid;
+              grid-template-columns: repeat(4, 1fr);
+              gap: 35px;
+          }
+
+          .sec-stats-belt .stat-item {
+              text-align: left;
+              padding: 15px;
+              border-left: 1px solid rgba(255, 255, 255, 0.25);
+              transition: transform 0.3s ease;
+          }
+
+          .sec-stats-belt .stat-item:hover {
+              transform: translateY(-4px);
+          }
+
+          .sec-stats-belt .stat-number {
+              font-size: 2.5rem;
+              font-weight: 700;
+              line-height: 1.15;
+              color: var(--white);
+              margin-bottom: 10px;
+              display: block;
+          }
+
+          .sec-stats-belt .stat-desc {
+              font-size: 0.95rem;
+              font-weight: 300;
+              line-height: 1.55;
+              color: rgba(255, 255, 255, 0.92);
+              margin: 0;
+          }
+      </style>
+
+        <div class="stats-container">
+            <h2 id="stats-title" class="stats-heading">You're in good hands</h2>
+            
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="1500" data-suffix="+">1500+</span>
+                    <p class="stat-desc">Corporate entities supported</p>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-number" data-target="5" data-suffix="+">5+</span>
+                    <p class="stat-desc">Jurisdictions covered</p>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-number" data-target="12" data-suffix=" +Yr">12 +Yr</span>
+                    <p class="stat-desc">Years of transaction support experience</p>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-number" data-target="80" data-suffix=" %">80 %</span>
+                    <p class="stat-desc">Corporate entities administered</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. CORE CAPABILITIES (Section AOS: flip-up) -->
+    <section class="gem-solutions-section position-relative" id="core-solutions" data-aos="fade-right" data-aos-duration="700">
+        <canvas class="constellation-left-top"></canvas>
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up" data-aos-delay="80">
+                <h2 class="ip-title">Our Corporate Advisory Capabilities</h2>
+                <p class="ip-sub">
+                  Coordinate the corporate administration that supports clear governance and informed business operations.
+                </p>
+            </div>
+
+            <div class="solutions-grid">
+                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="0">
+                    <article class="solution-card h-100">
+                        <div class="icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 7v14M21 7v14M6 10h4M6 14h4M6 18h4M14 10h4M14 14h4M14 18h4M9 3l3-2 3 2"/></svg>
+                        </div>
+                        <h3>Corporate Structure & Governance</h3>
+                        <p>Organize entity information and governance processes across your business.</p>
+                        <ul class="feature-list">
+                            <li>Entity and ownership information coordination</li>
+                            <li>Board and shareholder administration</li>
+                            <li>Governance records and calendars</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="120">
+                    <article class="solution-card h-100">
+                        <div class="icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+                        </div>
+                        <h3>Compliance & Company Secretarial</h3>
+                        <p>Coordinate routine corporate obligations with local providers and your appointed advisers.</p>
+                        <ul class="feature-list">
+                            <li>Statutory record maintenance</li>
+                            <li>Filing and key date tracking</li>
+                            <li>Director and officer change coordination</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="240">
+                    <article class="solution-card h-100">
+                        <div class="icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+                        </div>
+                        <h3>Growth & Corporate Change</h3>
+                        <p>Support corporate administration as your business expands or changes.</p>
+                        <ul class="feature-list">
+                            <li>New market setup coordination</li>
+                            <li>Restructuring and transaction administration</li>
+                            <li>Post-change entity record updates</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. PROCESS WORKFLOW (Section AOS: fade-right) -->
+    <section class="gem-process-section position-relative" id="how-it-works" data-aos="fade-left" data-aos-duration="700">
+        <canvas class="constellation-right-top"></canvas>
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-down" data-aos-delay="80">
+                <h2 class="ip-title">How We Streamline Your Corporate Advisory</h2>
+                <p class="ip-sub">A simple 4-step framework to consolidate multi-country entity operations and eliminate administrative friction.</p>
+            </div>
+
+            <div class="process-steps">
+                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="0">
+                    <div class="step-item">
+                        <div class="step-number">01</div>
+                        <h3>Understand Your Business</h3>
+                        <p>We learn about your entities, jurisdictions, governance needs, and current administrative processes.</p>
+                    </div>
+                </div>
+
+                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="100">
+                    <div class="step-item">
+                        <div class="step-number">02</div>
+                        <h3>Organize the Corporate Framework</h3>
+                        <p>We map records, responsibilities, filing dates, and points of contact across your structure.</p>
+                    </div>
+                </div>
+
+                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="200">
+                    <div class="step-item">
+                        <div class="step-number">03</div>
+                        <h3>Coordinate Local Requirements</h3>
+                        <p>We work with your appointed advisers and local providers to coordinate agreed corporate actions and filings.</p>
+                    </div>
+                </div>
+
+                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-item">
+                        <div class="step-number">04</div>
+                        <h3>Maintain Ongoing Oversight</h3>
+                        <p>We help keep corporate information current and provide continued administrative coordination as your business evolves.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. GLOBAL REACH (Section AOS: fade-left) -->
+    <section class="gem-reach-section position-relative" id="global-reach" data-aos="fade-right" data-aos-duration="700">
+        <canvas class="constellation-left-top"></canvas>
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up" data-aos-delay="80">
+                <h2 class="ip-title">Global Reach Across Major Financial Hubs</h2>
+                <p class="ip-sub">
+                  Coordinate corporate administration across key markets with support informed by local requirements and professional networks.
+                </p>
+            </div>
+
+            <div class="reach-grid">
+                <div class="gem-div-anim" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="reach-card">
+                        <h3>Asia-Pacific</h3>
+                        <p>
+                          Support corporate activity involving Singapore and Hong Kong, including entity administration and local provider coordination.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="gem-div-anim" data-aos="zoom-in" data-aos-delay="120">
+                    <div class="reach-card">
+                        <h3>Europe & Indian Ocean</h3>
+                        <p>
+                          Coordinate company administration involving the United Kingdom and Mauritius alongside your appointed advisers.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="gem-div-anim" data-aos="zoom-in" data-aos-delay="240">
+                    <div class="reach-card">
+                        <h3>Middle East & South Asia</h3>
+                        <p>
+                          Support corporate administration connected to the UAE and India.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+      <!-- Governance, made manageable CTA — ALTERNATE EDITORIAL LAYOUT -->
+    <section class="gem-governance-panel" id="contact" aria-labelledby="gem-governance-panel-title">
+        <div class="container">
+            <div class="gem-governance-panel__wrap">
+
+                <div class="gem-governance-panel__intro">
+                    <div class="gem-governance-panel__kicker"
+                        data-aos="fade-up" data-aos-duration="550">
+                        <span class="gem-governance-panel__kicker-line"></span>
+                        <span>Governance, made manageable</span>
+                    </div>
+
+                    <h2 id="gem-governance-panel-title"
+                        data-aos="fade-up" data-aos-duration="650" data-aos-delay="90">
+                        Clear structures.
+                        <span>Confident decisions.</span>
+                    </h2>
+
+                    <p class="gem-governance-panel__lead"
+                      data-aos="fade-up" data-aos-duration="600" data-aos-delay="180">
+                        Corporate governance across jurisdictions requires accurate records, accountable oversight, and attention to local obligations. We help keep the administrative framework clear and coordinated.
+                    </p>
+
+                    <div class="gem-governance-panel__action d-none"
+                        data-aos="fade-up" data-aos-duration="600" data-aos-delay="260">
+                        <a href="mailto:contact@devotioncsp.com" class="gem-governance-panel__button">
+                            Speak with a CSP Advisor
+                            <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="gem-governance-panel__details"
+                    aria-label="Key areas of global entity governance">
+
+                    <div class="gem-governance-panel__details-head"
+                        data-aos="fade-left" data-aos-duration="550" data-aos-delay="100">
+                        <span>Governance, made manageable</span>
+                        <!-- <span class="gem-governance-panel__details-mark" aria-hidden="true">GEM / 01</span> -->
+                    </div>
+
+                    <article class="gem-governance-panel__item"
+                            data-aos="fade-left" data-aos-duration="600" data-aos-delay="180">
+                        <span class="gem-governance-panel__number">01</span>
+                        <div class="gem-governance-panel__item-copy">
+                            <h3>Corporate records</h3>
+                            <p>
+                              Maintain organized company information and key documents across relevant entities.
+                            </p>
+                        </div>
+                        <svg class="gem-governance-panel__icon" viewBox="0 0 48 48" aria-hidden="true">
+                            <path d="M13 7.5h16l7 7V40H13z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M29 7.5v8h7M19 23h11M19 29h11M19 35h7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </article>
+
+                    <article class="gem-governance-panel__item"
+                            data-aos="fade-left" data-aos-duration="600" data-aos-delay="270">
+                        <span class="gem-governance-panel__number">02</span>
+                        <div class="gem-governance-panel__item-copy">
+                            <h3>Governance obligations</h3>
+                            <p>
+                              Track meetings, resolutions, filing dates, and agreed corporate responsibilities.
+                            </p>
+                        </div>
+                        <svg class="gem-governance-panel__icon" viewBox="0 0 48 48" aria-hidden="true">
+                            <rect x="9" y="12" width="30" height="27" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 8v8M32 8v8M9 20h30M16 26h6M27 26h5M16 32h6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </article>
+
+                    <article class="gem-governance-panel__item"
+                            data-aos="fade-left" data-aos-duration="600" data-aos-delay="360">
+                        <span class="gem-governance-panel__number">03</span>
+                        <div class="gem-governance-panel__item-copy">
+                            <h3>Local coordination</h3>
+                            <p>
+                              Coordinate oversight with local providers and your appointed advisers in each operating territory.
+                            </p>
+                        </div>
+                        <svg class="gem-governance-panel__icon" viewBox="0 0 48 48" aria-hidden="true">
+                            <path d="M24 7l14 6v10c0 9-5.8 14.5-14 18-8.2-3.5-14-9-14-18V13z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                            <path d="M17.5 24l4.5 4.5 9-10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </article>
+
+                </div>
+            </div>
+        </div>
+        <style>
+            /* =========================================================
+            GEM GOVERNANCE PANEL — SECTION-SCOPED STYLES
+            Uses the Poppins font already loaded by the site header.
+            ========================================================= */
+            .gem-governance-panel {
+                --gem-panel-gold: var(--gold-primary, #b38f51);
+                --gem-panel-ink: #202124;
+                --gem-panel-muted: #686b70;
+                position: relative;
+                padding: clamp(64px, 8vw, 60px) 0;
+                overflow: hidden;
+                background: #f1f2f6;
+                color: var(--gem-panel-ink);
+            }
+        
+            .gem-governance-panel *,
+            .gem-governance-panel *::before,
+            .gem-governance-panel *::after {
+                box-sizing: border-box;
+            }
+        
+            .gem-governance-panel__wrap {
+                display: grid;
+                grid-template-columns: minmax(0, 1fr) minmax(0, .92fr);
+                align-items: center;
+                gap: clamp(44px, 7vw, 104px);
+                max-width: 1210px;
+                margin: 0 auto;
+            }
+        
+            .gem-governance-panel__intro {
+                max-width: 570px;
+            }
+        
+            .gem-governance-panel__kicker {
+                display: flex;
+                align-items: center;
+                gap: 13px;
+                margin-bottom: 25px;
+                color: #777a7e;
+                font-size: 11px;
+                font-weight: 600;
+                letter-spacing: .22em;
+                line-height: 1.5;
+                text-transform: uppercase;
+            }
+        
+            .gem-governance-panel__kicker-line {
+                display: inline-block;
+                width: 35px;
+                height: 2px;
+                background: var(--gem-panel-gold);
+            }
+        
+            .gem-governance-panel__intro h2 {
+                max-width: 570px;
+                margin: 0 0 20px 0;
+                font-size: clamp(34px, 4vw, 40px);
+                font-weight: 500;
+                line-height: 1.2;
+                letter-spacing: -0.5px;
+            }
+        
+            .gem-governance-panel__intro h2 span {
+                display: block;
+                color: var(--gem-panel-gold);
+            }
+        
+            .gem-governance-panel__lead {
+                max-width: 500px;
+                margin: 27px 0 0;
+                color: var(--gem-panel-muted);
+                font-size: 15px;
+                font-weight: 400;
+                line-height: 1.9;
+            }
+        
+            .gem-governance-panel__action {
+                display: flex;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 18px 22px;
+                margin-top: 34px;
+            }
+        
+            .gem-governance-panel__button {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                gap: 25px;
+                min-height: 49px;
+                padding: 0 20px;
+                border: 1px solid var(--gem-panel-gold);
+                border-radius: 2px;
+                background: var(--gem-panel-gold);
+                color: #fff;
+                font-size: 13px;
+                font-weight: 500;
+                text-decoration: none;
+                transition: background-color .2s ease, color .2s ease, border-color .2s ease;
+            }
+        
+            .gem-governance-panel__button span {
+                font-size: 17px;
+                transition: transform .2s ease;
+            }
+        
+            .gem-governance-panel__button:hover,
+            .gem-governance-panel__button:focus-visible {
+                border-color: var(--gem-panel-ink);
+                background: transparent;
+                color: var(--gem-panel-ink);
+            }
+        
+            .gem-governance-panel__button:hover span {
+                transform: translate(2px, -2px);
+            }
+        
+            .gem-governance-panel__details {
+                position: relative;
+                padding: 0 0 0 28px;
+                border-left: 1px solid #d8d9dd;
+            }
+        
+            .gem-governance-panel__details-head {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 15px;
+                padding: 0 0 18px;
+                border-bottom: 1px solid #d8d9dd;
+                color: #55585d;
+                font-size: 11px;
+                font-weight: 600;
+                letter-spacing: .11em;
+                line-height: 1.5;
+                text-transform: uppercase;
+            }
+        
+            .gem-governance-panel__details-mark {
+                color: #9b9da1;
+                font-size: 9px;
+                font-weight: 500;
+                letter-spacing: .12em;
+                white-space: nowrap;
+            }
+        
+            .gem-governance-panel__item {
+                display: grid;
+                grid-template-columns: 34px minmax(0, 1fr) 42px;
+                align-items: center;
+                gap: 16px;
+                min-height: 120px;
+                padding: 10px;
+                border-bottom: 1px solid #d8d9dd;
+                transition: padding .22s ease, background-color .22s ease;
+            }
+        
+            .gem-governance-panel__item:hover {
+                padding-right: 12px;
+                padding-left: 12px;
+                background: rgba(255,255,255,.58);
+            }
+        
+            .gem-governance-panel__number {
+                align-self: start;
+                padding-top: 3px;
+                color: var(--gem-panel-gold);
+                font-size: 11px;
+                font-weight: 600;
+                letter-spacing: .08em;
+            }
+        
+            .gem-governance-panel__item-copy h3 {
+                margin: 0 0 7px;
+                color: var(--gem-panel-ink);
+                font-size: 16px;
+                font-weight: 600;
+                letter-spacing: -.025em;
+                line-height: 1.4;
+            }
+        
+            .gem-governance-panel__item-copy p {
+                max-width: 350px;
+                margin: 0 !important;
+                color: var(--gem-panel-muted);
+                font-size: 12px;
+                font-weight: 400;
+                line-height: 1.75;
+            }
+        
+            .gem-governance-panel__icon {
+                display: block;
+                width: 39px;
+                height: 39px;
+                color: var(--gem-panel-gold);
+                opacity: .9;
+            }
+        
+            @media (max-width: 991.98px) {
+                .gem-governance-panel__wrap {
+                    grid-template-columns: minmax(0, 1fr);
+                    gap: 48px;
+                    max-width: 720px;
+                }
+        
+                .gem-governance-panel__intro {
+                    max-width: 680px;
+                }
+        
+                .gem-governance-panel__details {
+                    max-width: 680px;
+                    width: 100%;
+                    margin: 0 auto;
+                }
+            }
+        
+            @media (max-width: 575.98px) {
+                .gem-governance-panel {
+                    padding: 52px 0 58px;
+                }
+        
+                .gem-governance-panel__wrap {
+                    gap: 38px;
+                }
+        
+                .gem-governance-panel__kicker {
+                    margin-bottom: 18px;
+                    font-size: 10px;
+                    letter-spacing: .17em;
+                }
+        
+                .gem-governance-panel__intro h2 {
+                    font-size: clamp(31px, 8.5vw, 39px);
+                    font-weight: 500;
+                    line-height: 1.2;
+                    letter-spacing: -0.5px;
+                }
+        
+                .gem-governance-panel__lead {
+                    margin-top: 19px;
+                    font-size: 14px;
+                    line-height: 1.8;
+                }
+        
+                .gem-governance-panel__action {
+                    align-items: flex-start;
+                    flex-direction: column;
+                    gap: 11px;
+                    margin-top: 25px;
+                }
+        
+                .gem-governance-panel__button {
+                    width: 100%;
+                    max-width: 310px;
+                }
+        
+                .gem-governance-panel__details {
+                    padding-left: 16px;
+                }
+        
+                .gem-governance-panel__details-head {
+                    align-items: flex-start;
+                    font-size: 9px;
+                    letter-spacing: .08em;
+                }
+        
+                .gem-governance-panel__item {
+                    grid-template-columns: 25px minmax(0, 1fr) 32px;
+                    gap: 10px;
+                    min-height: 116px;
+                    padding: 19px 0;
+                }
+        
+                .gem-governance-panel__item:hover {
+                    padding-right: 5px;
+                    padding-left: 5px;
+                }
+        
+                .gem-governance-panel__item-copy h3 {
+                    font-size: 14px;
+                }
+        
+                .gem-governance-panel__item-copy p {
+                    font-size: 11px;
+                    line-height: 1.65;
+                }
+        
+                .gem-governance-panel__icon {
+                    width: 30px;
+                    height: 30px;
+                }
+        
+            }
+        
+            @media (prefers-reduced-motion: reduce) {
+                .gem-governance-panel__button,
+                .gem-governance-panel__button span,
+                .gem-governance-panel__item {
+                    transition: none;
+                }
+            }
+        </style>
+    </section>
+
+    <!-- =========================================
+        BOTTOM CTA BANNER SECTION (Isolated CSS)
+        ========================================= -->
+    <section class="sec-bottom-banner" aria-labelledby="bottom-banner-heading">
+        <style>
+            .sec-bottom-banner {
+                display: block;
+                width: 100%;
+                position: relative;
+                clear: both;
+                isolation: isolate;
+                margin: 0;
+                padding: 110px 0;
+                background-color: #05080f;
+                /* Replace path with your hosted location for our-global-entity-mgt-service-bottom-belt.jpg */
+                background-image: 
+                    linear-gradient(90deg, #05080f 0%, rgba(5, 8, 15, 0.94) 42%, rgba(5, 8, 15, 0.25) 75%, rgba(5, 8, 15, 0.05) 100%),
+                    url('<?= $img; ?>/our-global-entity-mgt-service-bottom-belt.png');
+                background-size: contain;
+                background-position: right center;
+                background-repeat: no-repeat;
+                font-family: var(--font-family, 'Poppins', sans-serif);
+                color: #ffffff;
+                overflow: hidden;
+            }
+
+            .sec-bottom-banner .banner-container {
+                max-width: 1240px;
+                margin: 0 auto;
+                padding: 0 24px;
+                width: 100%;
+            }
+
+            .sec-bottom-banner .banner-content {
+                max-width: 900px;
+                position: relative;
+                z-index: 2;
+            }
+
+            .sec-bottom-banner h2 {
+                font-size: 2.5rem;
+                font-weight: 500;
+                line-height: 1.25;
+                color: #ffffff;
+                margin-bottom: 18px;
+                letter-spacing: -0.3px;
+            }
+
+            .sec-bottom-banner p {
+                font-size: 1.05rem;
+                font-weight: 300;
+                line-height: 1.65;
+                color: #d1d5db;
+                margin-bottom: 34px;
+            }
+
+            .sec-bottom-banner .btn-pill {
+                display: inline-block;
+                padding: 14px 34px;
+                background-color: var(--gold-banner-bg, #b58d3d);
+                color: #ffffff;
+                text-decoration: none;
+                border-radius: 50px;
+                font-size: 0.95rem;
+                font-weight: 500;
+                letter-spacing: 0.2px;
+                transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+                box-shadow: 0 4px 18px rgba(181, 141, 61, 0.3);
+                border: none;
+                cursor: pointer;
+            }
+
+            .sec-bottom-banner .btn-pill:hover {
+                background-color: var(--gold-hover, #96783d);
+                transform: translateY(-2px);
+                box-shadow: 0 8px 25px rgba(181, 141, 61, 0.45);
+            }
+
+            /* Tablet & Mobile Responsive */
+            @media (max-width: 992px) {
+                .sec-bottom-banner {
+                    padding: 85px 0;
+                    background-image: 
+                        linear-gradient(90deg, rgba(5, 8, 15, 0.95) 0%, rgba(5, 8, 15, 0.85) 60%, rgba(5, 8, 15, 0.4) 100%),
+                        url('our-global-entity-mgt-service-bottom-belt.jpg');
+                }
+                .sec-bottom-banner h2 {
+                    font-size: 2.1rem;
+                }
+            }
+
+            @media (max-width: 576px) {
+                .sec-bottom-banner {
+                    padding: 65px 0;
+                    background-position: 70% center;
+                    background-image: 
+                        linear-gradient(180deg, rgba(5, 8, 15, 0.92) 0%, rgba(5, 8, 15, 0.82) 100%),
+                        url('our-global-entity-mgt-service-bottom-belt.jpg');
+                    text-align: center;
+                }
+                .sec-bottom-banner .banner-content {
+                    margin: 0 auto;
+                }
+                .sec-bottom-banner h2 {
+                    font-size: 1.75rem;
+                }
+                .sec-bottom-banner p {
+                    font-size: 0.98rem;
+                }
+            }
+        </style>
+        <div class="banner-container">
+            <div class="banner-content">
+                <h2 id="bottom-banner-heading">Our Corporate Advisory Services</h2>
+                <p class="mb-2">
+                  Bring corporate records, governance administration, and local coordination together through one connected service.
+                </p>
+                <p>
+                  Partner with Devotion Global CSP to support clear corporate structures and coordinated administration across your operational territories.
+                </p>
+                <a href="#contact" class="btn-pill">Speak with a CSP Advisor</a>
+            </div>
+        </div>
+    </section>
 
 </main>
-
-<script src="<?= BASE_URL.BASE_FOLDER ?>/assets/js/inner-pages.js?v=<?= FILE_VERSISON ?>"></script>
 
 <?php include ROOT_PATH . '/elements/footer.php'; ?>
