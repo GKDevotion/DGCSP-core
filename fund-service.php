@@ -27,7 +27,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
             border-bottom: 1px solid var(--gold-border);
             padding: 100px 0;
             overflow: hidden;
-            min-height: 70vh;
+            min-height: 65vh;
         }
     
         .fs-hero::before {
@@ -198,6 +198,323 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
 </section>
 
 <section class="fund-section">
+    <!-- 3. WHY US -->
+    <style>
+        .fund-section {
+            padding: 75px 0;
+            overflow: hidden;
+        }
+    
+        /* Left Image */
+    
+        .visual-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+        }
+    
+        .visual-wrapper img {
+            width: 100%;
+            max-width: 550px;
+            height: auto;
+            display: block;
+            object-fit: contain;
+        }
+    
+        /* Right Content */
+    
+        .content-wrapper {
+            padding: 20px 10px 20px 30px;
+        }
+    
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            column-gap: 45px;
+            row-gap: 28px;
+            align-items: start;
+        }
+    
+        .main-heading {
+            grid-column: 1;
+            grid-row: 1;
+            padding-right: 5px;
+        }
+    
+        .main-heading h2 {
+            font-size: 34px;
+            font-weight: 600;
+            line-height: 1.55;
+            letter-spacing: -1px;
+            color: #080808;
+            margin-bottom: 34px;
+        }
+    
+        .heading-line {
+            width: 90px;
+            height: 2px;
+            background: var(--gold-dark);
+        }
+    
+        /* Information Items */
+    
+        .feature-item {
+            position: relative;
+        }
+    
+        .feature-01 {
+            grid-column: 2;
+            grid-row: 1;
+        }
+    
+        .feature-02 {
+            grid-column: 1;
+            grid-row: 2;
+        }
+    
+        .feature-03 {
+            grid-column: 2;
+            grid-row: 2;
+        }
+    
+        .feature-number {
+            display: block;
+            font-size: 30px;
+            font-weight: 600;
+            color: var(--gold);
+            line-height: 1.2;
+            margin-bottom: 5px;
+        }
+    
+        .feature-item h3 {
+            font-size: 19px;
+            font-weight: 600;
+            color: #080808;
+            line-height: 1.5;
+            margin-bottom: 3px;
+        }
+    
+        .feature-item p {
+            font-size: 15.5px;
+            font-weight: 400;
+            color: var(--text);
+            line-height: 1.85;
+            margin-bottom: 0;
+        }
+    
+        /* Tablet */
+    
+        @media (max-width: 1199px) {
+            .content-wrapper {
+                padding-left: 15px;
+            }
+    
+            .content-grid {
+                column-gap: 25px;
+                row-gap: 25px;
+            }
+    
+            .main-heading h2 {
+                font-size: 29px;
+            }
+    
+            .feature-item h3 {
+                font-size: 17px;
+            }
+    
+            .feature-item p {
+                font-size: 14px;
+            }
+        }
+    
+        /* Mobile */
+    
+        @media (max-width: 991px) {
+            .fund-section {
+                padding: 55px 0;
+            }
+    
+            .visual-wrapper {
+                margin-bottom: 35px;
+            }
+    
+            .visual-wrapper img {
+                max-width: 450px;
+            }
+    
+            .content-wrapper {
+                padding: 0 15px;
+            }
+    
+            .content-grid {
+                column-gap: 30px;
+            }
+    
+            .main-heading h2 {
+                font-size: 32px;
+            }
+        }
+    
+        @media (max-width: 575px) {
+            .fund-section {
+                padding: 35px 0 50px;
+            }
+    
+            .visual-wrapper {
+                margin-bottom: 25px;
+            }
+    
+            .visual-wrapper img {
+                max-width: 100%;
+            }
+    
+            .content-wrapper {
+                padding: 0 20px;
+            }
+    
+            .content-grid {
+                display: flex;
+                flex-direction: column;
+                gap: 27px;
+            }
+    
+            .main-heading {
+                width: 100%;
+                margin-bottom: 5px;
+            }
+    
+            .main-heading h2 {
+                font-size: 27px;
+                line-height: 1.4;
+                margin-bottom: 20px;
+            }
+    
+            .heading-line {
+                width: 70px;
+            }
+    
+            .feature-number {
+                font-size: 26px;
+            }
+    
+            .feature-item h3 {
+                font-size: 17px;
+            }
+    
+            .feature-item p {
+                font-size: 14px;
+                line-height: 1.8;
+            }
+        }
+    
+        @media (prefers-reduced-motion: reduce) {
+            [data-aos] {
+                opacity: 1 !important;
+                transform: none !important;
+                transition: none !important;
+            }
+        }
+    </style>
+    <canvas class="constellation-left-top"></canvas>
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- LEFT IMAGE -->
+            <div class="col-lg-5 col-md-12">
+                <div class="visual-wrapper"
+                    data-aos="zoom-in"
+                    data-aos-duration="1100">
+
+                    <img
+                        src="<?= $img ?>/why-leading-fund-manager.jpg?v=<?= FILE_VERSISON ?>"
+                        alt="Why leading fund managers partner with us"
+                        class="img-fluid"
+                    >
+
+                </div>
+            </div>
+
+            <!-- RIGHT CONTENT -->
+            <div class="col-lg-7 col-md-12">
+                <div class="content-wrapper">
+
+                    <div class="content-grid">
+
+                        <!-- MAIN HEADING -->
+                        <div class="main-heading"
+                            data-aos="fade-up"
+                            data-aos-delay="100">
+
+                            <h2>
+                                Why Leading<br>
+                                Fund Managers<br>
+                                Partner With Us
+                            </h2>
+
+                            <div class="heading-line"></div>
+                        </div>
+
+                        <!-- FEATURE 01 -->
+                        <div class="feature-item feature-01"
+                            data-aos="fade-left"
+                            data-aos-delay="200">
+
+                            <span class="feature-number">01</span>
+
+                            <h3>99.9% SLA Commitment</h3>
+
+                            <p>
+                                We operate strictly under contractually
+                                backed service level agreements to ensure
+                                fast query turnarounds and operational
+                                continuity.
+                            </p>
+                        </div>
+
+                        <!-- FEATURE 02 -->
+                        <div class="feature-item feature-02"
+                            data-aos="fade-up"
+                            data-aos-delay="300">
+
+                            <span class="feature-number">02</span>
+
+                            <h3>Bank-Grade Security</h3>
+
+                            <p>
+                                ISO 27001 certified and SOC 2 Type II
+                                compliant processes engineered to protect
+                                sensitive investor financial records.
+                            </p>
+                        </div>
+
+                        <!-- FEATURE 03 -->
+                        <div class="feature-item feature-03"
+                            data-aos="fade-up"
+                            data-aos-delay="400">
+
+                            <span class="feature-number">03</span>
+
+                            <h3>Multi-Jurisdictional Reach</h3>
+
+                            <p>
+                                Full operational readiness tailored for
+                                funds domiciled in the US, Cayman Islands,
+                                Luxembourg, Singapore, and Europe.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <canvas class="constellation-right-bottom"></canvas>
+</section>
+
+<section class="fund-section d-none">
     <style>
       .fund-section {
         position: relative;
@@ -1132,7 +1449,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
       .fs-scale-section {
         position: relative;
         font-family: var(--font-family), sans-serif;
-        background-color: var(--gray-color);
+        /* background-color: var(--gray-color); */
         background-image: radial-gradient(circle at 12% 25%, rgba(171, 129, 57, 0.06) 0%, transparent 45%),
                           radial-gradient(circle at 88% 75%, rgba(171, 129, 57, 0.07) 0%, transparent 50%);
         padding: 86px 0;
@@ -1322,322 +1639,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
     </div>
 </section>
 
-<section class="fund-section">
-    <!-- 3. WHY US -->
-    <style>
-        .fund-section {
-            padding: 75px 0;
-            overflow: hidden;
-        }
-    
-        /* Left Image */
-    
-        .visual-wrapper {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            height: 100%;
-        }
-    
-        .visual-wrapper img {
-            width: 100%;
-            max-width: 550px;
-            height: auto;
-            display: block;
-            object-fit: contain;
-        }
-    
-        /* Right Content */
-    
-        .content-wrapper {
-            padding: 20px 10px 20px 30px;
-        }
-    
-        .content-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            column-gap: 45px;
-            row-gap: 28px;
-            align-items: start;
-        }
-    
-        .main-heading {
-            grid-column: 1;
-            grid-row: 1;
-            padding-right: 5px;
-        }
-    
-        .main-heading h2 {
-            font-size: 34px;
-            font-weight: 600;
-            line-height: 1.55;
-            letter-spacing: -1px;
-            color: #080808;
-            margin-bottom: 34px;
-        }
-    
-        .heading-line {
-            width: 90px;
-            height: 2px;
-            background: var(--gold-dark);
-        }
-    
-        /* Information Items */
-    
-        .feature-item {
-            position: relative;
-        }
-    
-        .feature-01 {
-            grid-column: 2;
-            grid-row: 1;
-        }
-    
-        .feature-02 {
-            grid-column: 1;
-            grid-row: 2;
-        }
-    
-        .feature-03 {
-            grid-column: 2;
-            grid-row: 2;
-        }
-    
-        .feature-number {
-            display: block;
-            font-size: 30px;
-            font-weight: 600;
-            color: var(--gold);
-            line-height: 1.2;
-            margin-bottom: 5px;
-        }
-    
-        .feature-item h3 {
-            font-size: 19px;
-            font-weight: 600;
-            color: #080808;
-            line-height: 1.5;
-            margin-bottom: 3px;
-        }
-    
-        .feature-item p {
-            font-size: 15.5px;
-            font-weight: 400;
-            color: var(--text);
-            line-height: 1.85;
-            margin-bottom: 0;
-        }
-    
-        /* Tablet */
-    
-        @media (max-width: 1199px) {
-            .content-wrapper {
-                padding-left: 15px;
-            }
-    
-            .content-grid {
-                column-gap: 25px;
-                row-gap: 25px;
-            }
-    
-            .main-heading h2 {
-                font-size: 29px;
-            }
-    
-            .feature-item h3 {
-                font-size: 17px;
-            }
-    
-            .feature-item p {
-                font-size: 14px;
-            }
-        }
-    
-        /* Mobile */
-    
-        @media (max-width: 991px) {
-            .fund-section {
-                padding: 55px 0;
-            }
-    
-            .visual-wrapper {
-                margin-bottom: 35px;
-            }
-    
-            .visual-wrapper img {
-                max-width: 450px;
-            }
-    
-            .content-wrapper {
-                padding: 0 15px;
-            }
-    
-            .content-grid {
-                column-gap: 30px;
-            }
-    
-            .main-heading h2 {
-                font-size: 32px;
-            }
-        }
-    
-        @media (max-width: 575px) {
-            .fund-section {
-                padding: 35px 0 50px;
-            }
-    
-            .visual-wrapper {
-                margin-bottom: 25px;
-            }
-    
-            .visual-wrapper img {
-                max-width: 100%;
-            }
-    
-            .content-wrapper {
-                padding: 0 20px;
-            }
-    
-            .content-grid {
-                display: flex;
-                flex-direction: column;
-                gap: 27px;
-            }
-    
-            .main-heading {
-                width: 100%;
-                margin-bottom: 5px;
-            }
-    
-            .main-heading h2 {
-                font-size: 27px;
-                line-height: 1.4;
-                margin-bottom: 20px;
-            }
-    
-            .heading-line {
-                width: 70px;
-            }
-    
-            .feature-number {
-                font-size: 26px;
-            }
-    
-            .feature-item h3 {
-                font-size: 17px;
-            }
-    
-            .feature-item p {
-                font-size: 14px;
-                line-height: 1.8;
-            }
-        }
-    
-        @media (prefers-reduced-motion: reduce) {
-            [data-aos] {
-                opacity: 1 !important;
-                transform: none !important;
-                transition: none !important;
-            }
-        }
-    </style>
-    <canvas class="constellation-left-top"></canvas>
-    <div class="container">
-        <div class="row align-items-center">
 
-            <!-- LEFT IMAGE -->
-            <div class="col-lg-5 col-md-12">
-                <div class="visual-wrapper"
-                    data-aos="zoom-in"
-                    data-aos-duration="1100">
-
-                    <img
-                        src="<?= $img ?>/why-leading-fund-manager.jpg?v=<?= FILE_VERSISON ?>"
-                        alt="Why leading fund managers partner with us"
-                        class="img-fluid"
-                    >
-
-                </div>
-            </div>
-
-            <!-- RIGHT CONTENT -->
-            <div class="col-lg-7 col-md-12">
-                <div class="content-wrapper">
-
-                    <div class="content-grid">
-
-                        <!-- MAIN HEADING -->
-                        <div class="main-heading"
-                            data-aos="fade-up"
-                            data-aos-delay="100">
-
-                            <h2>
-                                Why Leading<br>
-                                Fund Managers<br>
-                                Partner With Us
-                            </h2>
-
-                            <div class="heading-line"></div>
-                        </div>
-
-                        <!-- FEATURE 01 -->
-                        <div class="feature-item feature-01"
-                            data-aos="fade-left"
-                            data-aos-delay="200">
-
-                            <span class="feature-number">01</span>
-
-                            <h3>99.9% SLA Commitment</h3>
-
-                            <p>
-                                We operate strictly under contractually
-                                backed service level agreements to ensure
-                                fast query turnarounds and operational
-                                continuity.
-                            </p>
-                        </div>
-
-                        <!-- FEATURE 02 -->
-                        <div class="feature-item feature-02"
-                            data-aos="fade-up"
-                            data-aos-delay="300">
-
-                            <span class="feature-number">02</span>
-
-                            <h3>Bank-Grade Security</h3>
-
-                            <p>
-                                ISO 27001 certified and SOC 2 Type II
-                                compliant processes engineered to protect
-                                sensitive investor financial records.
-                            </p>
-                        </div>
-
-                        <!-- FEATURE 03 -->
-                        <div class="feature-item feature-03"
-                            data-aos="fade-up"
-                            data-aos-delay="400">
-
-                            <span class="feature-number">03</span>
-
-                            <h3>Multi-Jurisdictional Reach</h3>
-
-                            <p>
-                                Full operational readiness tailored for
-                                funds domiciled in the US, Cayman Islands,
-                                Luxembourg, Singapore, and Europe.
-                            </p>
-                        </div>
-
-                    </div>
-
-                </div>
-            </div>
-
-        </div>
-    </div>
-    <canvas class="constellation-right-bottom"></canvas>
-</section>
 
 <!-- Global Fund Safeguards CTA — ALTERNATE EDITORIAL LAYOUT -->
 <section class="gem-governance-panel" id="contact" aria-labelledby="gem-governance-panel-title">

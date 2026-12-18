@@ -116,6 +116,674 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
 }
 </script>
 
+<style>
+    .gem-page {
+        --gem-gold: #b38f51;
+        --gem-gold-dark: #98733b;
+        --gem-ink: #171717;
+        --gem-body: #666970;
+        --gem-muted: #858891;
+        --gem-line: #e3e4e8;
+        --gem-white: #ffffff;
+        --gem-soft: #f1f2f6;
+        --gem-radius: 12px;
+        --gem-shadow: 0 10px 30px rgba(24, 28, 38, .055);
+        color: var(--gem-ink);
+        font-family: 'Poppins', sans-serif;
+        font-size: 15px;
+        line-height: 1.7;
+        overflow: clip;
+    }
+    .gem-page *,
+    .gem-page *::before,
+    .gem-page *::after { box-sizing: border-box; }
+    .gem-page img,
+    .gem-page svg { max-width: 100%; }
+    .gem-page section { position: relative; scroll-margin-top: 100px; }
+    .gem-page .container { position: relative; z-index: 1; }
+    .gem-page p { font-size: 15px; line-height: 1.85; margin: 0 0 1rem; }
+    .gem-page h1,
+    /* .gem-page h2, */
+    .gem-page h3,
+    .gem-page h4 
+    { color: var(--gem-ink); font-family: 'Poppins', sans-serif; }
+    .gem-page .ip-title {
+        font-size: 2.6rem;
+        font-weight: 500;
+        color: var(--navy-dark);
+        line-height: 1.2;
+        letter-spacing: -0.5px;
+    }
+    .gem-page .ip-line {
+        display: block;
+        width: 48px;
+        height: 2px;
+        background: var(--gem-gold);
+        margin: 20px 0 20px auto;
+    }
+    .gem-page .ip-line--grow { width: 48px; }
+    .gem-page .ip-pill {
+        display: inline-flex;
+        align-items: center;
+        border: 1px solid rgba(179,143,81,.28);
+        border-radius: 30px;
+        background: rgba(179,143,81,.08);
+        color: var(--gem-gold-dark);
+        padding: 7px 13px;
+        font-size: 10px;
+        font-weight: 600;
+        line-height: 1.4;
+        letter-spacing: 1.15px;
+        text-transform: uppercase;
+    }
+    .gem-page .ip-sub {
+        max-width: 700px;
+        margin: 13px auto 0;
+        color: var(--gem-body);
+        font-size: 14px;
+        line-height: 1.85;
+    }
+    .gem-page .gem-div-anim {
+        height: 100%;
+        border-radius: inherit;
+        transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+    }
+    .gem-page .ip-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 9px;
+        min-height: 46px;
+        padding: 12px 22px;
+        border: 1px solid var(--gem-gold);
+        border-radius: 4px;
+        background: var(--gem-gold);
+        color: #fff !important;
+        font-family: 'Poppins', sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        line-height: 1.4;
+        text-decoration: none;
+        transition: background .25s ease, border-color .25s ease, transform .25s ease, box-shadow .25s ease;
+    }
+    .gem-page .ip-btn:hover,
+    .gem-page .ip-btn:focus-visible {
+        background: var(--gem-gold-dark);
+        border-color: var(--gem-gold-dark);
+        color: #fff !important;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 18px rgba(125, 91, 39, .18);
+    }
+    .gem-page a:focus-visible,
+    .gem-page button:focus-visible { outline: 2px solid var(--gem-gold); outline-offset: 3px; }
+
+    /* ---------------------------------------------------------
+    SECTION 01 — HERO
+    Reference: restrained Poppins typography on soft grey.
+    --------------------------------------------------------- */
+    .gem-page .ip-hero {
+        position: relative;
+        display: flex;
+        align-items: center;
+        height: clamp(430px, 75vw, 590px);
+        padding: clamp(58px, 5vw, 78px) 0;
+        overflow: hidden;
+        isolation: isolate;
+        background: #fff;
+    }
+    .gem-page .ip-hero::before,
+    .gem-page .ip-hero::after { content: none; }
+    .gem-page .gem-hero-background {
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        overflow: hidden;
+        pointer-events: none;
+    }
+    .gem-page .gem-hero-background img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center center;
+    }
+    .gem-page .ip-hero__content { width: 100%; padding-top: 0; padding-bottom: 0; position: relative; z-index: 2; }
+    .gem-page .ip-hero .row { align-items: center; }
+    .gem-page .ip-hero .col-lg-6 { width: 58.333333%; }
+    .gem-page .ip-hero .ip-eyebrow {
+        margin: 0;
+        color: #6e7078;
+        font-size: 13px;
+        font-weight: 500;
+        letter-spacing: 5px;
+        line-height: 1.6;
+        text-transform: uppercase;
+    }
+    .gem-page .ip-hero .ip-line { margin: 24px 0 25px !important; }
+    .gem-page .ip-hero h1 {
+        max-width: 690px;
+        margin: 0 0 18px;
+        color: #171717;
+        font-size: clamp(36px, 4vw, 49px);
+        font-weight: 500;
+        line-height: 1.16;
+        letter-spacing: -.9px;
+    }
+    .gem-page .ip-hero h1 .ip-gold { color: var(--gem-gold); font-weight: 600; }
+    .gem-page .ip-hero p {
+        max-width: 590px;
+        margin: 0 0 24px;
+        color: #777b84;
+        font-size: 15px;
+        font-weight: 400;
+        line-height: 1.8;
+    }
+
+    /* ---------------------------------------------------------
+    SECTION 02 — INTRODUCTION
+    --------------------------------------------------------- */
+    .gem-page .ip-about {
+        padding: 76px 0;
+        background: #fff;
+    }
+    .gem-page .ip-about .row { align-items: center; }
+    /* .gem-page .ip-about .ip-title { max-width: 570px; } */
+    .gem-page .ip-about p {
+        /* max-width: 590px; */
+        margin: 0;
+        color: #666970;
+        font-size: 15px;
+        line-height: 1.95;
+    }
+    .gem-page .gem-illustration {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        min-height: 330px;
+        padding: 8px;
+    }
+    .gem-page .gem-illustration--overview {
+        min-height: 0;
+        padding: 0;
+    }
+    .gem-page .gem-overview-motion {
+        position: relative;
+        display: block;
+        width: 100%;
+        max-width: 720px;
+        aspect-ratio: 1579 / 1011;
+        min-height: 0;
+        margin-inline: auto;
+        overflow: visible;
+        isolation: isolate;
+    }
+    .gem-page .gem-overview-image,
+    .gem-page .gem-overview-reveal,
+    .gem-page .gem-overview-reveal img {
+        position: absolute;
+        inset: 0;
+        display: block;
+        width: 100%;
+        height: 100%;
+        max-width: none;
+        object-fit: contain;
+        object-position: center;
+    }
+    .gem-page .gem-overview-image--base {
+        z-index: 0;
+        opacity: 0.1;
+        transition: opacity .30s ease;
+    }
+    /* If AOS is unavailable or disabled, keep the complete infographic visible. */
+    .gem-page .gem-div-anim:not(.aos-animate) .gem-overview-image--base { opacity: 1; }
+    .gem-page .gem-overview-reveal {
+        z-index: 1;
+        overflow: hidden;
+        pointer-events: none;
+        clip-path: circle(0 at var(--reveal-x) var(--reveal-y));
+        -webkit-clip-path: circle(0 at var(--reveal-x) var(--reveal-y));
+    }
+    .gem-page .gem-overview-reveal img { opacity: 1; }
+    .gem-page .gem-div-anim.aos-animate .gem-overview-reveal {
+        animation: gemOverviewNodeReveal 900ms cubic-bezier(.2,.75,.25,1) var(--reveal-delay) both;
+    }
+    .gem-page .gem-overview-reveal--company { --reveal-x: 29%; --reveal-y: 21%; --reveal-radius: 32%; --reveal-delay: 300ms; }
+    .gem-page .gem-overview-reveal--fund { --reveal-x: 60%; --reveal-y: 21%; --reveal-radius: 18%; --reveal-delay: 500ms; }
+    .gem-page .gem-overview-reveal--private { --reveal-x: 29%; --reveal-y: 65%; --reveal-radius: 28%; --reveal-delay: 700ms; }
+    .gem-page .gem-overview-reveal--hub { --reveal-x: 49%; --reveal-y: 48%; --reveal-radius: 25%; --reveal-delay: 900ms; }
+    .gem-page .gem-overview-reveal--advisory { --reveal-x: 81%; --reveal-y: 46%; --reveal-radius: 34%; --reveal-delay: 1100ms; }
+    .gem-page .gem-overview-reveal--compliance { --reveal-x: 66%; --reveal-y: 71%; --reveal-radius: 24%; --reveal-delay: 1300ms; }
+    .gem-page .gem-overview-reveal--left-icon { --reveal-x: 11%; --reveal-y: 53%; --reveal-radius: 13%; --reveal-delay: 1500ms; }
+    .gem-page .gem-overview-reveal--right-icon { --reveal-x: 90%; --reveal-y: 64%; --reveal-radius: 12%; --reveal-delay: 1700ms; }
+    .gem-page .gem-overview-reveal--gavel { --reveal-x: 50%; --reveal-y: 80%; --reveal-radius: 14%; --reveal-delay: 1900ms; }
+    @keyframes gemOverviewNodeReveal {
+        from { clip-path: circle(0 at var(--reveal-x) var(--reveal-y)); -webkit-clip-path: circle(0 at var(--reveal-x) var(--reveal-y)); }
+        to { clip-path: circle(var(--reveal-radius) at var(--reveal-x) var(--reveal-y)); -webkit-clip-path: circle(var(--reveal-radius) at var(--reveal-x) var(--reveal-y)); }
+    }
+    .gem-page .ip-about__img { display: block; width: 100%; height: auto; object-fit: contain; }
+
+    /* ---------------------------------------------------------
+    SECTION 03 — CORE SERVICES
+    --------------------------------------------------------- */
+    .gem-page .ip-suite {
+        padding: 78px 0 82px;
+        background: #f1f2f6;
+    }
+    .gem-page .ip-suite__head { max-width: 760px; margin: 0 auto 42px; text-align: center; }
+    .gem-page .ip-suite__head .ip-title { margin-top: 15px; }
+    .gem-page .ip-suite .row.g-4 {
+        display: grid;
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        gap: 20px;
+        margin: 0;
+    }
+    .gem-page .ip-suite .row.g-4 > [class*="col-"] {
+        width: auto;
+        max-width: none;
+        min-width: 0;
+        padding: 0;
+        grid-column: span 4;
+    }
+    .gem-page .ip-suite .row.g-4 > [class*="col-"]:nth-child(1) { grid-column: span 6; }
+    .gem-page .ip-suite .row.g-4 > [class*="col-"]:nth-child(2),
+    .gem-page .ip-suite .row.g-4 > [class*="col-"]:nth-child(3) { grid-column: span 3; }
+    .gem-page .ip-card {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        min-height: 265px;
+        padding: 25px 23px;
+        overflow: hidden;
+        border: 1px solid #e4e5e9;
+        border-radius: 9px;
+        background: #fff;
+        box-shadow: 0 3px 12px rgba(24,28,38,.025);
+        transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+    }
+    .gem-page .ip-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 3px;
+        background: var(--gem-gold);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform .3s ease;
+    }
+    .gem-page .ip-card:hover { transform: translateY(-5px); border-color: rgba(179,143,81,.55); box-shadow: 0 14px 30px rgba(24,28,38,.075); }
+    .gem-page .ip-card:hover::before { transform: scaleX(1); }
+    .gem-page .ip-card__head { display: flex; align-items: flex-start; justify-content: space-between; gap: 15px; }
+    .gem-page .ip-card__title { margin: 0; color: #202126; font-size: 17px; font-weight: 600; line-height: 1.45; letter-spacing: -.25px; }
+    .gem-page .ip-card__icon { flex: 0 0 46px; width: 46px; height: 46px; object-fit: contain; }
+    /* .gem-page .ip-card__divider { display: block; width: 38px; height: 2px; margin: 20px 0 15px; background: var(--gem-gold); } */
+    .gem-page .ip-card__desc { margin: 0 0 15px; color: #747780; font-size: 13px; line-height: 1.8; }
+    .gem-page .ip-card__list { color: #5f626a; font-size: 12px; line-height: 1.8; }
+    /* list-style: none; margin: auto 0 0; padding: 13px 0 0; border-top: 1px solid #ececf0; */
+    .gem-page .ip-card__list li { position: relative; padding-left: 17px; margin: 4px 0; }
+    .gem-page .ip-card__list li::before { content: "✓"; position: absolute; left: 0; color: var(--gem-gold); font-weight: 600; }
+
+    /* ---------------------------------------------------------
+    SECTION 04 — CAPABILITIES
+    --------------------------------------------------------- */
+    .gem-page .gem-solutions-section { padding: 78px 0; background: #fff; }
+    .gem-page .section-header { margin: 0 auto 40px; text-align: center; }
+    .gem-page .section-header .ip-title { margin-top: 14px; }
+    .gem-page .solutions-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; }
+    .gem-page .solution-card {
+        height: 100%;
+        padding: 27px 25px;
+        border: 1px solid #e5e5e9;
+        border-radius: 9px;
+        background: #fff;
+        box-shadow: 0 4px 16px rgba(24,28,38,.035);
+        transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+    }
+    .gem-page .solution-card:hover { transform: translateY(-5px); border-color: rgba(179,143,81,.55); box-shadow: 0 14px 30px rgba(24,28,38,.075); }
+    .gem-page .icon-wrapper { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; margin-bottom: 20px; border: 1px solid rgba(179,143,81,.3); border-radius: 8px; background: #f8f5ef; color: var(--gem-gold-dark); }
+    .gem-page .solution-card h3 { margin: 0 0 11px; font-size: 17px; font-weight: 600; line-height: 1.45; }
+    .gem-page .solution-card p { margin: 0 0 18px; color: #747780; font-size: 13px; line-height: 1.8; }
+    .gem-page .feature-list { list-style: none; margin: 0; padding: 14px 0 0; border-top: 1px solid #ececf0; }
+    .gem-page .feature-list li { position: relative; margin: 5px 0; padding-left: 17px; color: #5f626a; font-size: 12px; line-height: 1.75; }
+    .gem-page .feature-list li::before { content: "✓"; position: absolute; left: 0; color: var(--gem-gold); font-weight: 600; }
+
+    /* ---------------------------------------------------------
+    SECTION 05 — FOUR-STEP PROCESS
+    --------------------------------------------------------- */
+    .gem-page .gem-process-section { padding: 78px 0; background: #f1f2f6; }
+    .gem-page .process-steps { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 16px; }
+    .gem-page .step-item {
+        position: relative;
+        height: 100%;
+        min-height: 220px;
+        padding: 25px 22px;
+        border: 1px solid #e1e2e7;
+        border-radius: 9px;
+        background: #fff;
+        transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+    }
+    .gem-page .step-item:hover { transform: translateY(-4px); border-color: rgba(179,143,81,.55); box-shadow: 0 12px 26px rgba(24,28,38,.06); }
+    .gem-page .step-number { margin-bottom: 17px; color: var(--gem-gold); font-size: 32px; font-weight: 500; line-height: 1; letter-spacing: -1px; }
+    .gem-page .step-item h3 { margin: 0 0 10px; font-size: 16px; font-weight: 600; line-height: 1.45; }
+    .gem-page .step-item p { margin: 0; color: #747780; font-size: 13px; line-height: 1.8; }
+
+    /* ---------------------------------------------------------
+    SECTION 06 — GLOBAL REACH
+    --------------------------------------------------------- */
+    .gem-page .gem-reach-section { padding: 78px 0; background: #fff; }
+    .gem-page .reach-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; }
+    .gem-page .reach-card {
+        height: 100%;
+        padding: 28px 25px;
+        border: 1px solid #e5e5e9;
+        border-radius: 9px;
+        background: #fff;
+        transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+    }
+    .gem-page .reach-card:hover { transform: translateY(-5px); border-color: rgba(179,143,81,.55); box-shadow: 0 14px 30px rgba(24,28,38,.07); }
+    .gem-page .reach-region { display: inline-flex; margin-bottom: 13px; padding: 6px 11px; border: 1px solid rgba(179,143,81,.25); border-radius: 30px; background: #f8f5ef; color: var(--gem-gold-dark); font-size: 10px; font-weight: 600; letter-spacing: 1px; }
+    .gem-page .reach-card h3 { margin: 0 0 12px; font-size: 18px; font-weight: 600; line-height: 1.45; }
+    .gem-page .reach-card p { margin: 0 0 18px; color: #747780; font-size: 13px; line-height: 1.8; }
+    .gem-page .reach-list { list-style: none; margin: 0; padding: 14px 0 0; border-top: 1px solid #ececf0; }
+    .gem-page .reach-list li { position: relative; margin: 6px 0; padding-left: 17px; color: #5f626a; font-size: 12px; line-height: 1.75; }
+    .gem-page .reach-list li::before { content: "•"; position: absolute; left: 3px; color: var(--gem-gold); font-size: 17px; line-height: 1.2; }
+
+    /* ---------------------------------------------------------
+    SECTION 07 — FAQ
+    --------------------------------------------------------- */
+    .gem-page .ip-faq { display: block !important; padding: 78px 0; background: #f1f2f6; }
+    .gem-page .ip-faq__art { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto 22px; }
+    .gem-page .ip-faq__tag { display: flex; align-items: center; gap: 10px; margin: 0 0 17px; }
+    .gem-page .ip-faq h2 { margin: 0 0 12px; font-size: clamp(28px, 3vw, 36px); font-weight: 600; line-height: 1.25; letter-spacing: -.7px; }
+    .gem-page .ip-faq__lead { max-width: 430px; margin: 0; color: #747780; font-size: 14px; line-height: 1.85; }
+    .gem-page .ip-acc { display: grid; gap: 11px; }
+    .gem-page .ip-acc-item { overflow: hidden; border: 1px solid #e1e2e7; border-radius: 8px; background: #fff; transition: border-color .25s ease, box-shadow .25s ease; }
+    .gem-page .ip-acc-item.is-open { border-color: rgba(179,143,81,.55); box-shadow: 0 7px 18px rgba(24,28,38,.045); }
+    .gem-page .ip-acc-btn { display: flex; align-items: center; justify-content: space-between; gap: 18px; width: 100%; padding: 17px 19px; border: 0; background: transparent; color: #25262b; text-align: left; font-family: 'Poppins', sans-serif; font-size: 13px; font-weight: 600; line-height: 1.6; cursor: pointer; }
+    .gem-page .ip-acc-icon { position: relative; flex: 0 0 23px; width: 23px; height: 23px; border: 1px solid #e3d8c3; border-radius: 50%; }
+    .gem-page .ip-acc-icon::before,
+    .gem-page .ip-acc-icon::after { content: ""; position: absolute; top: 10px; left: 6px; width: 9px; height: 1.5px; background: var(--gem-gold-dark); transition: transform .2s ease; }
+    .gem-page .ip-acc-icon::after { transform: rotate(90deg); }
+    .gem-page .ip-acc-item.is-open .ip-acc-icon::after { transform: rotate(0); }
+    .gem-page .ip-acc-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .3s ease; }
+    .gem-page .ip-acc-item.is-open .ip-acc-panel { grid-template-rows: 1fr; }
+    .gem-page .ip-acc-panel > div { overflow: hidden; }
+    .gem-page .ip-acc-panel p { margin: 0; padding: 0 19px 18px; color: #747780; font-size: 12px; line-height: 1.85; }
+
+    /* ---------------------------------------------------------
+    SECTION 08 — FINAL CONTACT CTA
+    --------------------------------------------------------- */
+    .gem-page #contact.ip-about { padding: 76px 0; background: #fff; }
+    .gem-page #contact .ip-title { max-width: 570px; }
+    .gem-page #contact p { max-width: 560px; }
+    .gem-page #contact .mt-4.w-100.text-center { text-align: left !important; }
+    .gem-page #contact .ip-btn { margin-top: 7px !important; }
+
+    /* ---------------------------------------------------------
+    RESPONSIVE — LARGE TABLET / SMALL LAPTOP
+    --------------------------------------------------------- */
+    @media (max-width: 1199.98px) {
+        .gem-page .ip-hero { min-height: 470px; }
+        .gem-page .gem-hero-background img { object-position: center center; }
+        .gem-page .ip-suite .row.g-4 > [class*="col-"]:nth-child(1) { grid-column: span 6; }
+        .gem-page .ip-suite .row.g-4 > [class*="col-"]:nth-child(2),
+        .gem-page .ip-suite .row.g-4 > [class*="col-"]:nth-child(3) { grid-column: span 6; }
+    }
+    @media (max-width: 991.98px) {
+        .gem-page .ip-hero { min-height: 440px; padding: 58px 0; }
+        .gem-page .ip-hero .col-lg-6 { width: 66.666667%; }
+        .gem-page .gem-hero-background img { object-position: 58% center; }
+        .gem-page .solutions-grid,
+        .gem-page .reach-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+        .gem-page .process-steps { grid-template-columns: repeat(2, minmax(0,1fr)); }
+        .gem-page .ip-suite .row.g-4 > [class*="col-"] { grid-column: span 6 !important; }
+        .gem-page .ip-about,
+        .gem-page .ip-suite,
+        .gem-page .gem-solutions-section,
+        .gem-page .gem-process-section,
+        .gem-page .gem-reach-section,
+        .gem-page .ip-faq { padding-top: 62px; padding-bottom: 62px; }
+    }
+    @media (max-width: 767.98px) {
+        .gem-page { font-size: 14px; }
+        .gem-page .ip-hero { min-height: 0; padding: 62px 0 58px; }
+        .gem-page .ip-hero .col-lg-6 { width: 100%; }
+        .gem-page .ip-hero .ip-eyebrow { font-size: 10px; letter-spacing: 3.5px; }
+        .gem-page .ip-hero .ip-line { margin: 18px 0 20px !important; }
+        .gem-page .ip-hero h1 { max-width: 560px; font-size: clamp(32px, 8vw, 42px); line-height: 1.18; letter-spacing: -.65px; }
+        .gem-page .ip-hero p { max-width: 540px; font-size: 14px; line-height: 1.8; }
+        .gem-page .gem-hero-background {
+            inset: auto 0 0 auto;
+            width: 100%;
+            height: 48%;
+            opacity: .42;
+            -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 35%);
+            mask-image: linear-gradient(to bottom, transparent 0%, #000 35%);
+        }
+        .gem-page .gem-hero-background img {
+            object-fit: cover;
+            object-position: 72% center;
+        }
+        .gem-page .ip-about,
+        .gem-page .ip-suite,
+        .gem-page .gem-solutions-section,
+        .gem-page .gem-process-section,
+        .gem-page .gem-reach-section,
+        .gem-page .ip-faq,
+        .gem-page #contact.ip-about { padding: 54px 0; }
+        .gem-page .ip-title { 
+            font-size: 2.6rem;
+            font-weight: 500;
+            color: var(--navy-dark);
+            line-height: 1.2;
+            letter-spacing: -0.5px;
+        }
+        /* .gem-page .ip-line { margin: 20px 0 20px auto; } */
+        .gem-page .ip-about .row { row-gap: 28px; }
+        .gem-page .gem-illustration { min-height: 0; padding: 0; }
+        .gem-page .gem-overview-motion { width: 100%; max-width: 620px; }
+        .gem-page .ip-suite__head { margin-bottom: 28px; }
+        .gem-page .ip-suite .row.g-4 { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 13px; }
+        .gem-page .ip-suite .row.g-4 > [class*="col-"] { grid-column: auto !important; }
+        .gem-page .ip-card { min-height: 0; padding: 18px 16px; }
+        .gem-page .ip-card__title { font-size: 14px; }
+        .gem-page .ip-card__icon { flex-basis: 36px; width: 36px; height: 36px; }
+        .gem-page .ip-card__desc { font-size: 12px; }
+        .gem-page .ip-card__list { font-size: 11px; }
+        .gem-page .solutions-grid,
+        .gem-page .reach-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 13px; }
+        .gem-page .solution-card,
+        .gem-page .reach-card { padding: 20px 17px; }
+        .gem-page .solution-card h3,
+        .gem-page .reach-card h3 { font-size: 15px; }
+        .gem-page .solution-card p,
+        .gem-page .reach-card p { font-size: 12px; }
+        .gem-page .process-steps { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 13px; }
+        .gem-page .step-item { min-height: 0; padding: 20px 17px; }
+        .gem-page .step-number { font-size: 27px; }
+        .gem-page .step-item h3 { font-size: 14px; }
+        .gem-page .step-item p { font-size: 12px; }
+        .gem-page .ip-faq .row { row-gap: 28px; }
+        .gem-page .ip-faq h2 { font-size: 29px; }
+        .gem-page .ip-acc-btn { padding: 14px; font-size: 12px; }
+        .gem-page .ip-acc-panel p { padding: 0 14px 15px; font-size: 11px; }
+    }
+    @media (max-width: 479.98px) {
+        .gem-page .ip-hero { padding: 50px 0 48px; }
+        .gem-page .gem-hero-background { height: 42%; opacity: .32; }
+        .gem-page .gem-hero-background img { object-position: 75% center; }
+        .gem-page .ip-hero h1 { font-size: 32px; }
+        .gem-page .ip-hero p { font-size: 13px; }
+        .gem-page .ip-suite .row.g-4,
+        .gem-page .solutions-grid,
+        .gem-page .reach-grid,
+        .gem-page .process-steps { grid-template-columns: 1fr; }
+        .gem-page .ip-card { padding: 20px; }
+        .gem-page .ip-card__title { font-size: 16px; }
+        .gem-page .solution-card,
+        .gem-page .reach-card { padding: 22px 20px; }
+        .gem-page .step-item { padding: 22px 20px; }
+        .gem-page .ip-faq h2 { font-size: 26px; }
+    }
+    @media (max-width: 575.98px) {
+        .gem-page .gem-illustration--overview { width: 100%; margin-inline: auto; }
+        .gem-page .gem-overview-motion { max-width: 100%; }
+    }
+    /* Respect accessibility settings and avoid forced motion. */
+    @media (prefers-reduced-motion: reduce) {
+        .gem-page *,
+        .gem-page *::before,
+        .gem-page *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+        .gem-page .gem-overview-image--base { opacity: 1; }
+        .gem-page .gem-overview-reveal { display: none; }
+    }
+
+    /* ---------------------------------------------------------
+    FINAL HERO REFINEMENT — MATCH THE APPROVED REFERENCE
+    All rules are scoped to this page's hero only.
+    --------------------------------------------------------- */
+    .gem-page .ip-hero {
+        min-height: clamp(360px, 34.5vw, 560px);
+        padding: clamp(42px, 4.8vw, 76px) 0;
+        background: #f1f2f6;
+    }
+    .gem-page .ip-hero .gem-hero-background {
+        inset: 0;
+        background: #f1f2f6;
+    }
+    .gem-page .ip-hero .gem-hero-background img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center center;
+        mix-blend-mode: multiply;
+    }
+    .gem-page .ip-hero__content.container {
+        width: 100%;
+        max-width: none;
+        padding-left: clamp(28px, 10.8vw, 170px);
+        padding-right: clamp(24px, 5vw, 80px);
+    }
+    .gem-page .ip-hero .row {
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+    .gem-page .ip-hero .col-lg-6 {
+        width: 58.333333%;
+        padding-left: 0;
+    }
+    .gem-page .ip-hero .gem-div-anim {
+        max-width: 620px;
+    }
+    .gem-page .ip-hero h1 {
+        max-width: 620px;
+        margin: 0 0 16px;
+        font-size: clamp(36px, 3.95vw, 49px);
+        line-height: 1.16;
+        letter-spacing: -0.8px;
+        font-weight: 500;
+    }
+    .gem-page .ip-hero h1 .ip-gold {
+        font-weight: 600;
+    }
+    .gem-page .ip-hero p {
+        max-width: 540px;
+        margin: 0 0 25px;
+        font-size: clamp(14px, 1.18vw, 15px);
+        line-height: 1.72;
+    }
+    .gem-page .ip-hero .ip-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 11px 17px;
+        white-space: normal;
+    }
+
+    /* Laptop and tablet: retain the text/globe balance without clipping. */
+    @media (max-width: 1199.98px) {
+        .gem-page .ip-hero {
+            min-height: clamp(390px, 42vw, 500px);
+        }
+        .gem-page .ip-hero__content.container {
+            padding-left: clamp(36px, 7vw, 90px);
+            padding-right: 32px;
+        }
+        .gem-page .ip-hero .col-lg-6 {
+            width: 62%;
+        }
+        .gem-page .ip-hero .gem-hero-background img {
+            object-position: 56% center;
+        }
+    }
+    @media (max-width: 767.98px) {
+        .gem-page .ip-hero {
+            min-height: 0;
+            padding: 68px 0 76px;
+            align-items: center;
+        }
+        .gem-page .ip-hero .gem-hero-background img {
+            object-position: 69% center;
+            opacity: .52;
+        }
+        .gem-page .ip-hero .gem-hero-background::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                90deg,
+                rgba(241,242,246,.98) 0%,
+                rgba(241,242,246,.93) 48%,
+                rgba(241,242,246,.62) 100%
+            );
+        }
+        .gem-page .ip-hero__content.container {
+            padding-left: 26px;
+            padding-right: 26px;
+        }
+        .gem-page .ip-hero .col-lg-6 {
+            width: 100%;
+            max-width: 590px;
+        }
+        .gem-page .ip-hero h1 {
+            max-width: 520px;
+            margin-bottom: 16px;
+            font-size: clamp(34px, 8.2vw, 43px);
+            line-height: 1.14;
+            letter-spacing: -.65px;
+        }
+        .gem-page .ip-hero p {
+            max-width: 490px;
+            margin-bottom: 22px;
+            font-size: 14px;
+            line-height: 1.75;
+        }
+    }
+    @media (max-width: 420px) {
+        .gem-page .ip-hero {
+            padding-top: 58px;
+            padding-bottom: 64px;
+        }
+        .gem-page .ip-hero__content.container {
+            padding-left: 21px;
+            padding-right: 21px;
+        }
+        .gem-page .ip-hero h1 {
+            font-size: 32px;
+            line-height: 1.17;
+        }
+        .gem-page .ip-hero p {
+            font-size: 13.5px;
+        }
+    }
+
+</style>
+
 <main class="gem-page">
 
     <!-- 1. HERO (Section AOS: fade-down) -->
@@ -1277,676 +1945,6 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
     include ROOT_PATH . '/elements/speak-with-csp-advisor.php';
     include ROOT_PATH . '/elements/bottom-cta-button.php'; 
     ?>
-
-    
-
-    <style>
-        .gem-page {
-            --gem-gold: #b38f51;
-            --gem-gold-dark: #98733b;
-            --gem-ink: #171717;
-            --gem-body: #666970;
-            --gem-muted: #858891;
-            --gem-line: #e3e4e8;
-            --gem-white: #ffffff;
-            --gem-soft: #f1f2f6;
-            --gem-radius: 12px;
-            --gem-shadow: 0 10px 30px rgba(24, 28, 38, .055);
-            color: var(--gem-ink);
-            font-family: 'Poppins', sans-serif;
-            font-size: 15px;
-            line-height: 1.7;
-            overflow: clip;
-        }
-        .gem-page *,
-        .gem-page *::before,
-        .gem-page *::after { box-sizing: border-box; }
-        .gem-page img,
-        .gem-page svg { max-width: 100%; }
-        .gem-page section { position: relative; scroll-margin-top: 100px; }
-        .gem-page .container { position: relative; z-index: 1; }
-        .gem-page p { font-size: 15px; line-height: 1.85; margin: 0 0 1rem; }
-        .gem-page h1,
-        /* .gem-page h2, */
-        .gem-page h3,
-        .gem-page h4 
-        { color: var(--gem-ink); font-family: 'Poppins', sans-serif; }
-        .gem-page .ip-title {
-            font-size: 2.6rem;
-            font-weight: 500;
-            color: var(--navy-dark);
-            line-height: 1.2;
-            letter-spacing: -0.5px;
-        }
-        .gem-page .ip-line {
-            display: block;
-            width: 48px;
-            height: 2px;
-            background: var(--gem-gold);
-            margin: 20px 0 20px auto;
-        }
-        .gem-page .ip-line--grow { width: 48px; }
-        .gem-page .ip-pill {
-            display: inline-flex;
-            align-items: center;
-            border: 1px solid rgba(179,143,81,.28);
-            border-radius: 30px;
-            background: rgba(179,143,81,.08);
-            color: var(--gem-gold-dark);
-            padding: 7px 13px;
-            font-size: 10px;
-            font-weight: 600;
-            line-height: 1.4;
-            letter-spacing: 1.15px;
-            text-transform: uppercase;
-        }
-        .gem-page .ip-sub {
-            max-width: 700px;
-            margin: 13px auto 0;
-            color: var(--gem-body);
-            font-size: 14px;
-            line-height: 1.85;
-        }
-        .gem-page .gem-div-anim {
-            height: 100%;
-            border-radius: inherit;
-            transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
-        }
-        .gem-page .ip-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 9px;
-            min-height: 46px;
-            padding: 12px 22px;
-            border: 1px solid var(--gem-gold);
-            border-radius: 4px;
-            background: var(--gem-gold);
-            color: #fff !important;
-            font-family: 'Poppins', sans-serif;
-            font-size: 13px;
-            font-weight: 600;
-            line-height: 1.4;
-            text-decoration: none;
-            transition: background .25s ease, border-color .25s ease, transform .25s ease, box-shadow .25s ease;
-        }
-        .gem-page .ip-btn:hover,
-        .gem-page .ip-btn:focus-visible {
-            background: var(--gem-gold-dark);
-            border-color: var(--gem-gold-dark);
-            color: #fff !important;
-            transform: translateY(-2px);
-            box-shadow: 0 8px 18px rgba(125, 91, 39, .18);
-        }
-        .gem-page a:focus-visible,
-        .gem-page button:focus-visible { outline: 2px solid var(--gem-gold); outline-offset: 3px; }
-
-        /* ---------------------------------------------------------
-        SECTION 01 — HERO
-        Reference: restrained Poppins typography on soft grey.
-        --------------------------------------------------------- */
-        .gem-page .ip-hero {
-            position: relative;
-            display: flex;
-            align-items: center;
-            height: clamp(430px, 75vw, 590px);
-            padding: clamp(58px, 5vw, 78px) 0;
-            overflow: hidden;
-            isolation: isolate;
-            background: #fff;
-        }
-        .gem-page .ip-hero::before,
-        .gem-page .ip-hero::after { content: none; }
-        .gem-page .gem-hero-background {
-            position: absolute;
-            inset: 0;
-            z-index: -1;
-            overflow: hidden;
-            pointer-events: none;
-        }
-        .gem-page .gem-hero-background img {
-            display: block;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: center center;
-        }
-        .gem-page .ip-hero__content { width: 100%; padding-top: 0; padding-bottom: 0; position: relative; z-index: 2; }
-        .gem-page .ip-hero .row { align-items: center; }
-        .gem-page .ip-hero .col-lg-6 { width: 58.333333%; }
-        .gem-page .ip-hero .ip-eyebrow {
-            margin: 0;
-            color: #6e7078;
-            font-size: 13px;
-            font-weight: 500;
-            letter-spacing: 5px;
-            line-height: 1.6;
-            text-transform: uppercase;
-        }
-        .gem-page .ip-hero .ip-line { margin: 24px 0 25px !important; }
-        .gem-page .ip-hero h1 {
-            max-width: 690px;
-            margin: 0 0 18px;
-            color: #171717;
-            font-size: clamp(36px, 4vw, 49px);
-            font-weight: 500;
-            line-height: 1.16;
-            letter-spacing: -.9px;
-        }
-        .gem-page .ip-hero h1 .ip-gold { color: var(--gem-gold); font-weight: 600; }
-        .gem-page .ip-hero p {
-            max-width: 590px;
-            margin: 0 0 24px;
-            color: #777b84;
-            font-size: 15px;
-            font-weight: 400;
-            line-height: 1.8;
-        }
-
-        /* ---------------------------------------------------------
-        SECTION 02 — INTRODUCTION
-        --------------------------------------------------------- */
-        .gem-page .ip-about {
-            padding: 76px 0;
-            background: #fff;
-        }
-        .gem-page .ip-about .row { align-items: center; }
-        /* .gem-page .ip-about .ip-title { max-width: 570px; } */
-        .gem-page .ip-about p {
-            /* max-width: 590px; */
-            margin: 0;
-            color: #666970;
-            font-size: 15px;
-            line-height: 1.95;
-        }
-        .gem-page .gem-illustration {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 100%;
-            min-height: 330px;
-            padding: 8px;
-        }
-        .gem-page .gem-illustration--overview {
-            min-height: 0;
-            padding: 0;
-        }
-        .gem-page .gem-overview-motion {
-            position: relative;
-            display: block;
-            width: 100%;
-            max-width: 720px;
-            aspect-ratio: 1579 / 1011;
-            min-height: 0;
-            margin-inline: auto;
-            overflow: visible;
-            isolation: isolate;
-        }
-        .gem-page .gem-overview-image,
-        .gem-page .gem-overview-reveal,
-        .gem-page .gem-overview-reveal img {
-            position: absolute;
-            inset: 0;
-            display: block;
-            width: 100%;
-            height: 100%;
-            max-width: none;
-            object-fit: contain;
-            object-position: center;
-        }
-        .gem-page .gem-overview-image--base {
-            z-index: 0;
-            opacity: 0.1;
-            transition: opacity .30s ease;
-        }
-        /* If AOS is unavailable or disabled, keep the complete infographic visible. */
-        .gem-page .gem-div-anim:not(.aos-animate) .gem-overview-image--base { opacity: 1; }
-        .gem-page .gem-overview-reveal {
-            z-index: 1;
-            overflow: hidden;
-            pointer-events: none;
-            clip-path: circle(0 at var(--reveal-x) var(--reveal-y));
-            -webkit-clip-path: circle(0 at var(--reveal-x) var(--reveal-y));
-        }
-        .gem-page .gem-overview-reveal img { opacity: 1; }
-        .gem-page .gem-div-anim.aos-animate .gem-overview-reveal {
-            animation: gemOverviewNodeReveal 900ms cubic-bezier(.2,.75,.25,1) var(--reveal-delay) both;
-        }
-        .gem-page .gem-overview-reveal--company { --reveal-x: 29%; --reveal-y: 21%; --reveal-radius: 32%; --reveal-delay: 300ms; }
-        .gem-page .gem-overview-reveal--fund { --reveal-x: 60%; --reveal-y: 21%; --reveal-radius: 18%; --reveal-delay: 500ms; }
-        .gem-page .gem-overview-reveal--private { --reveal-x: 29%; --reveal-y: 65%; --reveal-radius: 28%; --reveal-delay: 700ms; }
-        .gem-page .gem-overview-reveal--hub { --reveal-x: 49%; --reveal-y: 48%; --reveal-radius: 25%; --reveal-delay: 900ms; }
-        .gem-page .gem-overview-reveal--advisory { --reveal-x: 81%; --reveal-y: 46%; --reveal-radius: 34%; --reveal-delay: 1100ms; }
-        .gem-page .gem-overview-reveal--compliance { --reveal-x: 66%; --reveal-y: 71%; --reveal-radius: 24%; --reveal-delay: 1300ms; }
-        .gem-page .gem-overview-reveal--left-icon { --reveal-x: 11%; --reveal-y: 53%; --reveal-radius: 13%; --reveal-delay: 1500ms; }
-        .gem-page .gem-overview-reveal--right-icon { --reveal-x: 90%; --reveal-y: 64%; --reveal-radius: 12%; --reveal-delay: 1700ms; }
-        .gem-page .gem-overview-reveal--gavel { --reveal-x: 50%; --reveal-y: 80%; --reveal-radius: 14%; --reveal-delay: 1900ms; }
-        @keyframes gemOverviewNodeReveal {
-            from { clip-path: circle(0 at var(--reveal-x) var(--reveal-y)); -webkit-clip-path: circle(0 at var(--reveal-x) var(--reveal-y)); }
-            to { clip-path: circle(var(--reveal-radius) at var(--reveal-x) var(--reveal-y)); -webkit-clip-path: circle(var(--reveal-radius) at var(--reveal-x) var(--reveal-y)); }
-        }
-        .gem-page .ip-about__img { display: block; width: 100%; height: auto; object-fit: contain; }
-
-        /* ---------------------------------------------------------
-        SECTION 03 — CORE SERVICES
-        --------------------------------------------------------- */
-        .gem-page .ip-suite {
-            padding: 78px 0 82px;
-            background: #f1f2f6;
-        }
-        .gem-page .ip-suite__head { max-width: 760px; margin: 0 auto 42px; text-align: center; }
-        .gem-page .ip-suite__head .ip-title { margin-top: 15px; }
-        .gem-page .ip-suite .row.g-4 {
-            display: grid;
-            grid-template-columns: repeat(12, minmax(0, 1fr));
-            gap: 20px;
-            margin: 0;
-        }
-        .gem-page .ip-suite .row.g-4 > [class*="col-"] {
-            width: auto;
-            max-width: none;
-            min-width: 0;
-            padding: 0;
-            grid-column: span 4;
-        }
-        .gem-page .ip-suite .row.g-4 > [class*="col-"]:nth-child(1) { grid-column: span 6; }
-        .gem-page .ip-suite .row.g-4 > [class*="col-"]:nth-child(2),
-        .gem-page .ip-suite .row.g-4 > [class*="col-"]:nth-child(3) { grid-column: span 3; }
-        .gem-page .ip-card {
-            position: relative;
-            display: flex;
-            flex-direction: column;
-            height: 100%;
-            min-height: 265px;
-            padding: 25px 23px;
-            overflow: hidden;
-            border: 1px solid #e4e5e9;
-            border-radius: 9px;
-            background: #fff;
-            box-shadow: 0 3px 12px rgba(24,28,38,.025);
-            transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
-        }
-        .gem-page .ip-card::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 3px;
-            background: var(--gem-gold);
-            transform: scaleX(0);
-            transform-origin: left;
-            transition: transform .3s ease;
-        }
-        .gem-page .ip-card:hover { transform: translateY(-5px); border-color: rgba(179,143,81,.55); box-shadow: 0 14px 30px rgba(24,28,38,.075); }
-        .gem-page .ip-card:hover::before { transform: scaleX(1); }
-        .gem-page .ip-card__head { display: flex; align-items: flex-start; justify-content: space-between; gap: 15px; }
-        .gem-page .ip-card__title { margin: 0; color: #202126; font-size: 17px; font-weight: 600; line-height: 1.45; letter-spacing: -.25px; }
-        .gem-page .ip-card__icon { flex: 0 0 46px; width: 46px; height: 46px; object-fit: contain; }
-        /* .gem-page .ip-card__divider { display: block; width: 38px; height: 2px; margin: 20px 0 15px; background: var(--gem-gold); } */
-        .gem-page .ip-card__desc { margin: 0 0 15px; color: #747780; font-size: 13px; line-height: 1.8; }
-        .gem-page .ip-card__list { color: #5f626a; font-size: 12px; line-height: 1.8; }
-        /* list-style: none; margin: auto 0 0; padding: 13px 0 0; border-top: 1px solid #ececf0; */
-        .gem-page .ip-card__list li { position: relative; padding-left: 17px; margin: 4px 0; }
-        .gem-page .ip-card__list li::before { content: "✓"; position: absolute; left: 0; color: var(--gem-gold); font-weight: 600; }
-
-        /* ---------------------------------------------------------
-        SECTION 04 — CAPABILITIES
-        --------------------------------------------------------- */
-        .gem-page .gem-solutions-section { padding: 78px 0; background: #fff; }
-        .gem-page .section-header { margin: 0 auto 40px; text-align: center; }
-        .gem-page .section-header .ip-title { margin-top: 14px; }
-        .gem-page .solutions-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; }
-        .gem-page .solution-card {
-            height: 100%;
-            padding: 27px 25px;
-            border: 1px solid #e5e5e9;
-            border-radius: 9px;
-            background: #fff;
-            box-shadow: 0 4px 16px rgba(24,28,38,.035);
-            transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
-        }
-        .gem-page .solution-card:hover { transform: translateY(-5px); border-color: rgba(179,143,81,.55); box-shadow: 0 14px 30px rgba(24,28,38,.075); }
-        .gem-page .icon-wrapper { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; margin-bottom: 20px; border: 1px solid rgba(179,143,81,.3); border-radius: 8px; background: #f8f5ef; color: var(--gem-gold-dark); }
-        .gem-page .solution-card h3 { margin: 0 0 11px; font-size: 17px; font-weight: 600; line-height: 1.45; }
-        .gem-page .solution-card p { margin: 0 0 18px; color: #747780; font-size: 13px; line-height: 1.8; }
-        .gem-page .feature-list { list-style: none; margin: 0; padding: 14px 0 0; border-top: 1px solid #ececf0; }
-        .gem-page .feature-list li { position: relative; margin: 5px 0; padding-left: 17px; color: #5f626a; font-size: 12px; line-height: 1.75; }
-        .gem-page .feature-list li::before { content: "✓"; position: absolute; left: 0; color: var(--gem-gold); font-weight: 600; }
-
-        /* ---------------------------------------------------------
-        SECTION 05 — FOUR-STEP PROCESS
-        --------------------------------------------------------- */
-        .gem-page .gem-process-section { padding: 78px 0; background: #f1f2f6; }
-        .gem-page .process-steps { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 16px; }
-        .gem-page .step-item {
-            position: relative;
-            height: 100%;
-            min-height: 220px;
-            padding: 25px 22px;
-            border: 1px solid #e1e2e7;
-            border-radius: 9px;
-            background: #fff;
-            transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
-        }
-        .gem-page .step-item:hover { transform: translateY(-4px); border-color: rgba(179,143,81,.55); box-shadow: 0 12px 26px rgba(24,28,38,.06); }
-        .gem-page .step-number { margin-bottom: 17px; color: var(--gem-gold); font-size: 32px; font-weight: 500; line-height: 1; letter-spacing: -1px; }
-        .gem-page .step-item h3 { margin: 0 0 10px; font-size: 16px; font-weight: 600; line-height: 1.45; }
-        .gem-page .step-item p { margin: 0; color: #747780; font-size: 13px; line-height: 1.8; }
-
-        /* ---------------------------------------------------------
-        SECTION 06 — GLOBAL REACH
-        --------------------------------------------------------- */
-        .gem-page .gem-reach-section { padding: 78px 0; background: #fff; }
-        .gem-page .reach-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; }
-        .gem-page .reach-card {
-            height: 100%;
-            padding: 28px 25px;
-            border: 1px solid #e5e5e9;
-            border-radius: 9px;
-            background: #fff;
-            transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
-        }
-        .gem-page .reach-card:hover { transform: translateY(-5px); border-color: rgba(179,143,81,.55); box-shadow: 0 14px 30px rgba(24,28,38,.07); }
-        .gem-page .reach-region { display: inline-flex; margin-bottom: 13px; padding: 6px 11px; border: 1px solid rgba(179,143,81,.25); border-radius: 30px; background: #f8f5ef; color: var(--gem-gold-dark); font-size: 10px; font-weight: 600; letter-spacing: 1px; }
-        .gem-page .reach-card h3 { margin: 0 0 12px; font-size: 18px; font-weight: 600; line-height: 1.45; }
-        .gem-page .reach-card p { margin: 0 0 18px; color: #747780; font-size: 13px; line-height: 1.8; }
-        .gem-page .reach-list { list-style: none; margin: 0; padding: 14px 0 0; border-top: 1px solid #ececf0; }
-        .gem-page .reach-list li { position: relative; margin: 6px 0; padding-left: 17px; color: #5f626a; font-size: 12px; line-height: 1.75; }
-        .gem-page .reach-list li::before { content: "•"; position: absolute; left: 3px; color: var(--gem-gold); font-size: 17px; line-height: 1.2; }
-
-        /* ---------------------------------------------------------
-        SECTION 07 — FAQ
-        --------------------------------------------------------- */
-        .gem-page .ip-faq { display: block !important; padding: 78px 0; background: #f1f2f6; }
-        .gem-page .ip-faq__art { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto 22px; }
-        .gem-page .ip-faq__tag { display: flex; align-items: center; gap: 10px; margin: 0 0 17px; }
-        .gem-page .ip-faq h2 { margin: 0 0 12px; font-size: clamp(28px, 3vw, 36px); font-weight: 600; line-height: 1.25; letter-spacing: -.7px; }
-        .gem-page .ip-faq__lead { max-width: 430px; margin: 0; color: #747780; font-size: 14px; line-height: 1.85; }
-        .gem-page .ip-acc { display: grid; gap: 11px; }
-        .gem-page .ip-acc-item { overflow: hidden; border: 1px solid #e1e2e7; border-radius: 8px; background: #fff; transition: border-color .25s ease, box-shadow .25s ease; }
-        .gem-page .ip-acc-item.is-open { border-color: rgba(179,143,81,.55); box-shadow: 0 7px 18px rgba(24,28,38,.045); }
-        .gem-page .ip-acc-btn { display: flex; align-items: center; justify-content: space-between; gap: 18px; width: 100%; padding: 17px 19px; border: 0; background: transparent; color: #25262b; text-align: left; font-family: 'Poppins', sans-serif; font-size: 13px; font-weight: 600; line-height: 1.6; cursor: pointer; }
-        .gem-page .ip-acc-icon { position: relative; flex: 0 0 23px; width: 23px; height: 23px; border: 1px solid #e3d8c3; border-radius: 50%; }
-        .gem-page .ip-acc-icon::before,
-        .gem-page .ip-acc-icon::after { content: ""; position: absolute; top: 10px; left: 6px; width: 9px; height: 1.5px; background: var(--gem-gold-dark); transition: transform .2s ease; }
-        .gem-page .ip-acc-icon::after { transform: rotate(90deg); }
-        .gem-page .ip-acc-item.is-open .ip-acc-icon::after { transform: rotate(0); }
-        .gem-page .ip-acc-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .3s ease; }
-        .gem-page .ip-acc-item.is-open .ip-acc-panel { grid-template-rows: 1fr; }
-        .gem-page .ip-acc-panel > div { overflow: hidden; }
-        .gem-page .ip-acc-panel p { margin: 0; padding: 0 19px 18px; color: #747780; font-size: 12px; line-height: 1.85; }
-
-        /* ---------------------------------------------------------
-        SECTION 08 — FINAL CONTACT CTA
-        --------------------------------------------------------- */
-        .gem-page #contact.ip-about { padding: 76px 0; background: #fff; }
-        .gem-page #contact .ip-title { max-width: 570px; }
-        .gem-page #contact p { max-width: 560px; }
-        .gem-page #contact .mt-4.w-100.text-center { text-align: left !important; }
-        .gem-page #contact .ip-btn { margin-top: 7px !important; }
-
-        /* ---------------------------------------------------------
-        RESPONSIVE — LARGE TABLET / SMALL LAPTOP
-        --------------------------------------------------------- */
-        @media (max-width: 1199.98px) {
-            .gem-page .ip-hero { min-height: 470px; }
-            .gem-page .gem-hero-background img { object-position: center center; }
-            .gem-page .ip-suite .row.g-4 > [class*="col-"]:nth-child(1) { grid-column: span 6; }
-            .gem-page .ip-suite .row.g-4 > [class*="col-"]:nth-child(2),
-            .gem-page .ip-suite .row.g-4 > [class*="col-"]:nth-child(3) { grid-column: span 6; }
-        }
-        @media (max-width: 991.98px) {
-            .gem-page .ip-hero { min-height: 440px; padding: 58px 0; }
-            .gem-page .ip-hero .col-lg-6 { width: 66.666667%; }
-            .gem-page .gem-hero-background img { object-position: 58% center; }
-            .gem-page .solutions-grid,
-            .gem-page .reach-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
-            .gem-page .process-steps { grid-template-columns: repeat(2, minmax(0,1fr)); }
-            .gem-page .ip-suite .row.g-4 > [class*="col-"] { grid-column: span 6 !important; }
-            .gem-page .ip-about,
-            .gem-page .ip-suite,
-            .gem-page .gem-solutions-section,
-            .gem-page .gem-process-section,
-            .gem-page .gem-reach-section,
-            .gem-page .ip-faq { padding-top: 62px; padding-bottom: 62px; }
-        }
-        @media (max-width: 767.98px) {
-            .gem-page { font-size: 14px; }
-            .gem-page .ip-hero { min-height: 0; padding: 62px 0 58px; }
-            .gem-page .ip-hero .col-lg-6 { width: 100%; }
-            .gem-page .ip-hero .ip-eyebrow { font-size: 10px; letter-spacing: 3.5px; }
-            .gem-page .ip-hero .ip-line { margin: 18px 0 20px !important; }
-            .gem-page .ip-hero h1 { max-width: 560px; font-size: clamp(32px, 8vw, 42px); line-height: 1.18; letter-spacing: -.65px; }
-            .gem-page .ip-hero p { max-width: 540px; font-size: 14px; line-height: 1.8; }
-            .gem-page .gem-hero-background {
-                inset: auto 0 0 auto;
-                width: 100%;
-                height: 48%;
-                opacity: .42;
-                -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 35%);
-                mask-image: linear-gradient(to bottom, transparent 0%, #000 35%);
-            }
-            .gem-page .gem-hero-background img {
-                object-fit: cover;
-                object-position: 72% center;
-            }
-            .gem-page .ip-about,
-            .gem-page .ip-suite,
-            .gem-page .gem-solutions-section,
-            .gem-page .gem-process-section,
-            .gem-page .gem-reach-section,
-            .gem-page .ip-faq,
-            .gem-page #contact.ip-about { padding: 54px 0; }
-            .gem-page .ip-title { 
-                font-size: 2.6rem;
-                font-weight: 500;
-                color: var(--navy-dark);
-                line-height: 1.2;
-                letter-spacing: -0.5px;
-            }
-            /* .gem-page .ip-line { margin: 20px 0 20px auto; } */
-            .gem-page .ip-about .row { row-gap: 28px; }
-            .gem-page .gem-illustration { min-height: 0; padding: 0; }
-            .gem-page .gem-overview-motion { width: 100%; max-width: 620px; }
-            .gem-page .ip-suite__head { margin-bottom: 28px; }
-            .gem-page .ip-suite .row.g-4 { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 13px; }
-            .gem-page .ip-suite .row.g-4 > [class*="col-"] { grid-column: auto !important; }
-            .gem-page .ip-card { min-height: 0; padding: 18px 16px; }
-            .gem-page .ip-card__title { font-size: 14px; }
-            .gem-page .ip-card__icon { flex-basis: 36px; width: 36px; height: 36px; }
-            .gem-page .ip-card__desc { font-size: 12px; }
-            .gem-page .ip-card__list { font-size: 11px; }
-            .gem-page .solutions-grid,
-            .gem-page .reach-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 13px; }
-            .gem-page .solution-card,
-            .gem-page .reach-card { padding: 20px 17px; }
-            .gem-page .solution-card h3,
-            .gem-page .reach-card h3 { font-size: 15px; }
-            .gem-page .solution-card p,
-            .gem-page .reach-card p { font-size: 12px; }
-            .gem-page .process-steps { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 13px; }
-            .gem-page .step-item { min-height: 0; padding: 20px 17px; }
-            .gem-page .step-number { font-size: 27px; }
-            .gem-page .step-item h3 { font-size: 14px; }
-            .gem-page .step-item p { font-size: 12px; }
-            .gem-page .ip-faq .row { row-gap: 28px; }
-            .gem-page .ip-faq h2 { font-size: 29px; }
-            .gem-page .ip-acc-btn { padding: 14px; font-size: 12px; }
-            .gem-page .ip-acc-panel p { padding: 0 14px 15px; font-size: 11px; }
-        }
-        @media (max-width: 479.98px) {
-            .gem-page .ip-hero { padding: 50px 0 48px; }
-            .gem-page .gem-hero-background { height: 42%; opacity: .32; }
-            .gem-page .gem-hero-background img { object-position: 75% center; }
-            .gem-page .ip-hero h1 { font-size: 32px; }
-            .gem-page .ip-hero p { font-size: 13px; }
-            .gem-page .ip-suite .row.g-4,
-            .gem-page .solutions-grid,
-            .gem-page .reach-grid,
-            .gem-page .process-steps { grid-template-columns: 1fr; }
-            .gem-page .ip-card { padding: 20px; }
-            .gem-page .ip-card__title { font-size: 16px; }
-            .gem-page .solution-card,
-            .gem-page .reach-card { padding: 22px 20px; }
-            .gem-page .step-item { padding: 22px 20px; }
-            .gem-page .ip-faq h2 { font-size: 26px; }
-        }
-        @media (max-width: 575.98px) {
-            .gem-page .gem-illustration--overview { width: 100%; margin-inline: auto; }
-            .gem-page .gem-overview-motion { max-width: 100%; }
-        }
-        /* Respect accessibility settings and avoid forced motion. */
-        @media (prefers-reduced-motion: reduce) {
-            .gem-page *,
-            .gem-page *::before,
-            .gem-page *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
-            .gem-page .gem-overview-image--base { opacity: 1; }
-            .gem-page .gem-overview-reveal { display: none; }
-        }
-
-        /* ---------------------------------------------------------
-        FINAL HERO REFINEMENT — MATCH THE APPROVED REFERENCE
-        All rules are scoped to this page's hero only.
-        --------------------------------------------------------- */
-        .gem-page .ip-hero {
-            min-height: clamp(360px, 34.5vw, 560px);
-            padding: clamp(42px, 4.8vw, 76px) 0;
-            background: #f1f2f6;
-        }
-        .gem-page .ip-hero .gem-hero-background {
-            inset: 0;
-            background: #f1f2f6;
-        }
-        .gem-page .ip-hero .gem-hero-background img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: center center;
-            mix-blend-mode: multiply;
-        }
-        .gem-page .ip-hero__content.container {
-            width: 100%;
-            max-width: none;
-            padding-left: clamp(28px, 10.8vw, 170px);
-            padding-right: clamp(24px, 5vw, 80px);
-        }
-        .gem-page .ip-hero .row {
-            width: 100%;
-            margin-left: 0;
-            margin-right: 0;
-        }
-        .gem-page .ip-hero .col-lg-6 {
-            width: 58.333333%;
-            padding-left: 0;
-        }
-        .gem-page .ip-hero .gem-div-anim {
-            max-width: 620px;
-        }
-        .gem-page .ip-hero h1 {
-            max-width: 620px;
-            margin: 0 0 16px;
-            font-size: clamp(36px, 3.95vw, 49px);
-            line-height: 1.16;
-            letter-spacing: -0.8px;
-            font-weight: 500;
-        }
-        .gem-page .ip-hero h1 .ip-gold {
-            font-weight: 600;
-        }
-        .gem-page .ip-hero p {
-            max-width: 540px;
-            margin: 0 0 25px;
-            font-size: clamp(14px, 1.18vw, 15px);
-            line-height: 1.72;
-        }
-        .gem-page .ip-hero .ip-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 44px;
-            padding: 11px 17px;
-            white-space: normal;
-        }
-
-        /* Laptop and tablet: retain the text/globe balance without clipping. */
-        @media (max-width: 1199.98px) {
-            .gem-page .ip-hero {
-                min-height: clamp(390px, 42vw, 500px);
-            }
-            .gem-page .ip-hero__content.container {
-                padding-left: clamp(36px, 7vw, 90px);
-                padding-right: 32px;
-            }
-            .gem-page .ip-hero .col-lg-6 {
-                width: 62%;
-            }
-            .gem-page .ip-hero .gem-hero-background img {
-                object-position: 56% center;
-            }
-        }
-        @media (max-width: 767.98px) {
-            .gem-page .ip-hero {
-                min-height: 0;
-                padding: 68px 0 76px;
-                align-items: center;
-            }
-            .gem-page .ip-hero .gem-hero-background img {
-                object-position: 69% center;
-                opacity: .52;
-            }
-            .gem-page .ip-hero .gem-hero-background::after {
-                content: "";
-                position: absolute;
-                inset: 0;
-                background: linear-gradient(
-                    90deg,
-                    rgba(241,242,246,.98) 0%,
-                    rgba(241,242,246,.93) 48%,
-                    rgba(241,242,246,.62) 100%
-                );
-            }
-            .gem-page .ip-hero__content.container {
-                padding-left: 26px;
-                padding-right: 26px;
-            }
-            .gem-page .ip-hero .col-lg-6 {
-                width: 100%;
-                max-width: 590px;
-            }
-            .gem-page .ip-hero h1 {
-                max-width: 520px;
-                margin-bottom: 16px;
-                font-size: clamp(34px, 8.2vw, 43px);
-                line-height: 1.14;
-                letter-spacing: -.65px;
-            }
-            .gem-page .ip-hero p {
-                max-width: 490px;
-                margin-bottom: 22px;
-                font-size: 14px;
-                line-height: 1.75;
-            }
-        }
-        @media (max-width: 420px) {
-            .gem-page .ip-hero {
-                padding-top: 58px;
-                padding-bottom: 64px;
-            }
-            .gem-page .ip-hero__content.container {
-                padding-left: 21px;
-                padding-right: 21px;
-            }
-            .gem-page .ip-hero h1 {
-                font-size: 32px;
-                line-height: 1.17;
-            }
-            .gem-page .ip-hero p {
-                font-size: 13.5px;
-            }
-        }
-
-    </style>
 
 </main>
 
