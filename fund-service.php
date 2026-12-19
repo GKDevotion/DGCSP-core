@@ -134,8 +134,8 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
     <div class="container">
         <div class="row align-items-center">
             <div class="col-lg-7" data-aos="fade-up" data-aos-duration="700">
-                <span class="fs-eyebrow">Global Treasury & Asset Protection</span>
-                <h1 class="fs-hero-title">Your Global Presense, <br><span>Our Expertise.</span></h1>
+                <span class="fs-eyebrow">Institutional Grade Support</span>
+                <h1 class="fs-hero-title">Your Global Presense, <br><span>Our Fund Serices.</span></h1>
                 <p class="fs-hero-lead">
                     Protect operating capital, client settlements, and multi-jurisdictional reserves with segregated accounts, multi-signature governance, and continuous compliance monitoring across international markets.
                 </p>
@@ -197,12 +197,174 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
     </div>
 </section>
 
+<section class="sec-why-csp position-relative" aria-labelledby="why-csp-heading">
+    <style>
+        .sec-why-csp {
+            display: block;
+            width: 100%;
+            position: relative;
+            clear: both;
+            isolation: isolate;
+            margin: 0;
+            padding: 90px 0;
+            background-color: #ffffff;
+            font-family: var(--font-family, 'Poppins', sans-serif);
+            color: var(--text-dark, #333333);
+        }
+    
+        .sec-why-csp .csp-container {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 0 24px;
+            width: 100%;
+        }
+    
+        .sec-why-csp .csp-heading {
+            text-align: center;
+            font-size: 2.35rem;
+            font-weight: 500;
+            color: var(--text-dark, #333333);
+            margin-bottom: 64px;
+            letter-spacing: -0.3px;
+        }
+    
+        .sec-why-csp .csp-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            column-gap: 48px;
+            row-gap: 56px;
+        }
+    
+        .sec-why-csp .csp-item {
+            text-align: left;
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+    
+        .sec-why-csp .csp-item:hover {
+            transform: translateY(-4px);
+        }
+    
+        .sec-why-csp .csp-icon {
+            width: 48px;
+            height: 48px;
+            margin-bottom: 18px;
+            color: #111111;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+    
+        .sec-why-csp .csp-item:hover .csp-icon {
+            color: var(--gold-primary, #b89655);
+            transform: scale(1.05);
+        }
+    
+        .sec-why-csp .csp-icon svg {
+            width: 46px;
+            height: 46px;
+            stroke: currentColor;
+            fill: none;
+            stroke-width: 1.75;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+    
+        .sec-why-csp .csp-item-title {
+            font-size: 1.15rem;
+            font-weight: 500;
+            color: var(--text-dark, #333333);
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+    
+        .sec-why-csp .csp-item-desc {
+            font-size: 0.92rem;
+            font-weight: 400;
+            color: #777777;
+            line-height: 1.65;
+            margin: 0;
+        }
+    
+        /* Tablet Responsive */
+        @media (max-width: 992px) {
+            .sec-why-csp {
+                padding: 75px 0;
+            }
+            .sec-why-csp .csp-grid {
+                grid-template-columns: repeat(2, 1fr);
+                column-gap: 36px;
+                row-gap: 44px;
+            }
+        }
+    
+        /* Mobile Responsive */
+        @media (max-width: 576px) {
+            .sec-why-csp {
+                padding: 60px 0;
+            }
+            .sec-why-csp .csp-heading {
+                font-size: 1.85rem;
+                margin-bottom: 44px;
+            }
+            .sec-why-csp .csp-grid {
+                grid-template-columns: 1fr;
+                row-gap: 36px;
+            }
+            .sec-why-csp .csp-item {
+                text-align: center;
+            }
+            .sec-why-csp .csp-icon {
+                justify-content: center;
+                margin-left: auto;
+                margin-right: auto;
+            }
+        }
+    </style>
+    <canvas class="constellation-right-top"></canvas>
+    <div class="csp-container">
+        <h2 id="why-csp-heading" class="csp-heading">Why choose Devotion Global CSP ?</h2>
+
+        <div class="csp-grid">
+            <!-- 1. Global asset-specific specialised expertise -->
+            <div class="csp-item">
+                <div class="csp-icon" aria-hidden="true">
+                    <img src=" <?= $img; ?>/asset-specification.svg ">
+                </div>
+                <h3 class="csp-item-title">Global asset-specific specialised expertise</h3>
+                <p class="csp-item-desc">Supporting asset managers with tailored solutions across asset classes, investment vehicles, and jurisdictions, including PE, VC, real estate, infrastructure and fund of funds.</p>
+            </div>
+
+            <!-- 2. Full service solutions provider for asset managers -->
+            <div class="csp-item">
+                <div class="csp-icon" aria-hidden="true">
+                    <img src=" <?= $img; ?>/full-service-solution.svg ">
+                </div>
+                <h3 class="csp-item-title">Full service solutions provider for asset managers</h3>
+                <p class="csp-item-desc">Simplify fund operations and modernise processes with our comprehensive fund services and integrated platform for incentive compensation.</p>
+            </div>
+
+            <!-- 3. Technology solutions -->
+            <div class="csp-item">
+                <div class="csp-icon" aria-hidden="true">
+                    <img src=" <?= $img; ?>/tech-solution.svg ">
+                </div>
+                <h3 class="csp-item-title">Technology solutions</h3>
+                <p class="csp-item-desc">We bring together proprietary and industry-leading software solutions to deliver the full scope of fund administration services, increasing service quality and efficiency.</p>
+            </div>
+
+        </div>
+    </div>
+    <canvas class="constellation-left-bottom"></canvas>
+</section>
+
 <section class="fund-section">
     <!-- 3. WHY US -->
     <style>
         .fund-section {
             padding: 75px 0;
             overflow: hidden;
+            background-color: #f1f2f6;
         }
     
         /* Left Image */
@@ -519,11 +681,28 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
       .fund-section {
         position: relative;
         isolation: isolate;
-        background: var(--white);
+        /* background: var(--white); */
         padding: clamp(58px, 7vw, 100px) 0;
         overflow: hidden;
       }
     
+      .fund-section .visual-wrapper {
+            position: relative;
+            isolation: isolate; /* keeps blend mode contained */
+            background-color: #f1f2f6;
+            border-radius: 12px; /* optional, softens corners */
+            overflow: hidden;
+        }
+
+        .fund-section .visual-wrapper img {
+            display: block;
+            width: 100%;
+            max-width: 550px;
+            height: auto;
+            object-fit: contain;
+            mix-blend-mode: multiply; /* turns white background into #f1f2f6 */
+        }
+
       .fund-container {
         max-width: 1360px;
       }
@@ -811,10 +990,9 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
             --suite-bg: #eff0f5;
             --suite-text: #111111;
             --suite-muted: #484848;
-    
             position: relative;
             padding: 75px 0 85px;
-            background: var(--suite-bg);
+            /* background: var(--suite-bg); */
             overflow: hidden;
         }
     
@@ -1281,167 +1459,6 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
         </div>
     </div>
 
-</section>
-
-<section class="sec-why-csp position-relative" aria-labelledby="why-csp-heading">
-    <style>
-        .sec-why-csp {
-            display: block;
-            width: 100%;
-            position: relative;
-            clear: both;
-            isolation: isolate;
-            margin: 0;
-            padding: 90px 0;
-            background-color: #ffffff;
-            font-family: var(--font-family, 'Poppins', sans-serif);
-            color: var(--text-dark, #333333);
-        }
-    
-        .sec-why-csp .csp-container {
-            max-width: 1180px;
-            margin: 0 auto;
-            padding: 0 24px;
-            width: 100%;
-        }
-    
-        .sec-why-csp .csp-heading {
-            text-align: center;
-            font-size: 2.35rem;
-            font-weight: 500;
-            color: var(--text-dark, #333333);
-            margin-bottom: 64px;
-            letter-spacing: -0.3px;
-        }
-    
-        .sec-why-csp .csp-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            column-gap: 48px;
-            row-gap: 56px;
-        }
-    
-        .sec-why-csp .csp-item {
-            text-align: left;
-            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-    
-        .sec-why-csp .csp-item:hover {
-            transform: translateY(-4px);
-        }
-    
-        .sec-why-csp .csp-icon {
-            width: 48px;
-            height: 48px;
-            margin-bottom: 18px;
-            color: #111111;
-            display: flex;
-            align-items: center;
-            justify-content: flex-start;
-            transition: color 0.3s ease, transform 0.3s ease;
-        }
-    
-        .sec-why-csp .csp-item:hover .csp-icon {
-            color: var(--gold-primary, #b89655);
-            transform: scale(1.05);
-        }
-    
-        .sec-why-csp .csp-icon svg {
-            width: 46px;
-            height: 46px;
-            stroke: currentColor;
-            fill: none;
-            stroke-width: 1.75;
-            stroke-linecap: round;
-            stroke-linejoin: round;
-        }
-    
-        .sec-why-csp .csp-item-title {
-            font-size: 1.15rem;
-            font-weight: 500;
-            color: var(--text-dark, #333333);
-            margin-bottom: 12px;
-            line-height: 1.4;
-        }
-    
-        .sec-why-csp .csp-item-desc {
-            font-size: 0.92rem;
-            font-weight: 400;
-            color: #777777;
-            line-height: 1.65;
-            margin: 0;
-        }
-    
-        /* Tablet Responsive */
-        @media (max-width: 992px) {
-            .sec-why-csp {
-                padding: 75px 0;
-            }
-            .sec-why-csp .csp-grid {
-                grid-template-columns: repeat(2, 1fr);
-                column-gap: 36px;
-                row-gap: 44px;
-            }
-        }
-    
-        /* Mobile Responsive */
-        @media (max-width: 576px) {
-            .sec-why-csp {
-                padding: 60px 0;
-            }
-            .sec-why-csp .csp-heading {
-                font-size: 1.85rem;
-                margin-bottom: 44px;
-            }
-            .sec-why-csp .csp-grid {
-                grid-template-columns: 1fr;
-                row-gap: 36px;
-            }
-            .sec-why-csp .csp-item {
-                text-align: center;
-            }
-            .sec-why-csp .csp-icon {
-                justify-content: center;
-                margin-left: auto;
-                margin-right: auto;
-            }
-        }
-    </style>
-    <canvas class="constellation-right-top"></canvas>
-    <div class="csp-container">
-        <h2 id="why-csp-heading" class="csp-heading">Why choose Devotion Global CSP ?</h2>
-
-        <div class="csp-grid">
-            <!-- 1. Global asset-specific specialised expertise -->
-            <div class="csp-item">
-                <div class="csp-icon" aria-hidden="true">
-                    <img src=" <?= $img; ?>/asset-specification.svg ">
-                </div>
-                <h3 class="csp-item-title">Global asset-specific specialised expertise</h3>
-                <p class="csp-item-desc">Supporting asset managers with tailored solutions across asset classes, investment vehicles, and jurisdictions, including PE, VC, real estate, infrastructure and fund of funds.</p>
-            </div>
-
-            <!-- 2. Full service solutions provider for asset managers -->
-            <div class="csp-item">
-                <div class="csp-icon" aria-hidden="true">
-                    <img src=" <?= $img; ?>/full-service-solution.svg ">
-                </div>
-                <h3 class="csp-item-title">Full service solutions provider for asset managers</h3>
-                <p class="csp-item-desc">Simplify fund operations and modernise processes with our comprehensive fund services and integrated platform for incentive compensation.</p>
-            </div>
-
-            <!-- 3. Technology solutions -->
-            <div class="csp-item">
-                <div class="csp-icon" aria-hidden="true">
-                    <img src=" <?= $img; ?>/tech-solution.svg ">
-                </div>
-                <h3 class="csp-item-title">Technology solutions</h3>
-                <p class="csp-item-desc">We bring together proprietary and industry-leading software solutions to deliver the full scope of fund administration services, increasing service quality and efficiency.</p>
-            </div>
-
-        </div>
-    </div>
-    <canvas class="constellation-left-bottom"></canvas>
 </section>
 
 <section id="global-scale-expertise" class="fs-scale-section">

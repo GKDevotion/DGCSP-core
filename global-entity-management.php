@@ -5,117 +5,6 @@ include ROOT_PATH . '/elements/header.php';
 $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
 ?>
 
-<!-- JSON-LD Structured Data for SEO / AEO / GEO -->
-<script type="application/ld+json">
-{
-    "@context": "https://schema.org",
-    "@graph": [
-        {
-            "@type": "Organization",
-            "@id": "https://www.devotioncsp.com/#organization",
-            "name": "Devotion Global CSP",
-            "url": "https://www.devotioncsp.com",
-            "logo": "https://www.devotioncsp.com/logo.png",
-            "sameAs": [
-                "https://www.linkedin.com/company/devotion-global-csp"
-            ]
-        },
-        {
-            "@type": "Service",
-            "@id": "https://www.devotioncsp.com/global-entity-management/#service",
-            "name": "Global Entity Management",
-            "provider": {
-                "@id": "https://www.devotioncsp.com/#organization"
-            },
-            "serviceType": "Corporate Services Provider",
-            "description": "Comprehensive global entity management, multi-jurisdictional incorporation, annual compliance filings, and statutory record governance.",
-            "areaServed": "Global",
-            "hasOfferCatalog": {
-                "@type": "OfferCatalog",
-                "name": "Global Corporate Services",
-                "itemListElement": [
-                    {
-                        "@type": "Offer",
-                        "itemOffered": {
-                            "@type": "Service",
-                            "name": "Company Incorporation"
-                        }
-                    },
-                    {
-                        "@type": "Offer",
-                        "itemOffered": {
-                            "@type": "Service",
-                            "name": "Corporate Secretarial Services"
-                        }
-                    },
-                    {
-                        "@type": "Offer",
-                        "itemOffered": {
-                            "@type": "Service",
-                            "name": "Annual Compliance & Filings"
-                        }
-                    }
-                ]
-            }
-        },
-        {
-            "@type": "FAQPage",
-            "@id": "https://www.devotioncsp.com/global-entity-management/#faq",
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "What is Global Entity Management?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Global Entity Management is a centralized service provided by Corporate Service Providers (CSPs) to oversee, maintain, and ensure local legal compliance for a multinational enterprise's subsidiaries, branches, and affiliates across different jurisdictions."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Why do expanding companies need centralized corporate secretarial services?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Centralizing corporate secretarial services prevents compliance blind spots, avoids legal penalties due to missed local deadlines, lowers administrative costs, and provides leadership with a transparent overview of all global subsidiaries."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How does Devotion Global CSP handle multi-jurisdictional filings?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Devotion Global CSP combines local jurisdictional expertise with a single point of administrative control, ensuring every statutory return, tax filing, and license renewal adheres precisely to local legislation."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Can Devotion Global CSP set up a new entity in another jurisdiction?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes. We fast-track local and cross-border entity setup with complete legal incorporation across premier global financial hubs, including entity classification and structuring, statutory registration filings, and operational setup with local tax IDs."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Do you provide a registered office address and mail handling?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes. Our registered office services fulfill statutory address obligations using official commercial addresses and local mail processing networks, with mail scanning, legal correspondence routing, and statutory representation support."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How do you keep our entities compliant with annual filings and licenses?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "We guarantee on-time submission of mandatory annual returns, financial statements, and regulatory declarations with automated filing deadline alerts, and we acquire, track, and renew specialized business licenses and permits automatically."
-                    }
-                }
-            ]
-        }
-    ]
-}
-</script>
-
 <style>
     .gem-page {
         --gem-gold: #b38f51;
@@ -1443,134 +1332,131 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
         </div>
     </section>
 
-    <!-- =========================================
-        WHY CHOOSE GLOBAL CSP SECTION (Isolated CSS)
-        ========================================= -->
-    <style>
-        .sec-why-csp {
-            display: block;
-            width: 100%;
-            position: relative;
-            clear: both;
-            isolation: isolate;
-            margin: 0;
-            padding: 90px 0;
-            background-color: #ffffff;
-            font-family: var(--font-family, 'Poppins', sans-serif);
-            color: var(--text-dark, #333333);
-        }
-
-        .sec-why-csp .csp-container {
-            max-width: 1180px;
-            margin: 0 auto;
-            padding: 0 24px;
-            width: 100%;
-        }
-
-        .sec-why-csp .csp-heading {
-            text-align: center;
-            font-size: 2.35rem;
-            font-weight: 500;
-            color: var(--text-dark, #333333);
-            margin-bottom: 64px;
-            letter-spacing: -0.3px;
-        }
-
-        .sec-why-csp .csp-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            column-gap: 48px;
-            row-gap: 56px;
-        }
-
-        .sec-why-csp .csp-item {
-            text-align: left;
-            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-
-        .sec-why-csp .csp-item:hover {
-            transform: translateY(-4px);
-        }
-
-        .sec-why-csp .csp-icon {
-            width: 48px;
-            height: 48px;
-            margin-bottom: 18px;
-            color: #111111;
-            display: flex;
-            align-items: center;
-            justify-content: flex-start;
-            transition: color 0.3s ease, transform 0.3s ease;
-        }
-
-        .sec-why-csp .csp-item:hover .csp-icon {
-            color: var(--gold-primary, #b89655);
-            transform: scale(1.05);
-        }
-
-        .sec-why-csp .csp-icon svg {
-            width: 46px;
-            height: 46px;
-            stroke: currentColor;
-            fill: none;
-            stroke-width: 1.75;
-            stroke-linecap: round;
-            stroke-linejoin: round;
-        }
-
-        .sec-why-csp .csp-item-title {
-            font-size: 1.15rem;
-            font-weight: 500;
-            color: var(--text-dark, #333333);
-            margin-bottom: 12px;
-            line-height: 1.4;
-        }
-
-        .sec-why-csp .csp-item-desc {
-            font-size: 0.92rem;
-            font-weight: 400;
-            color: #777777;
-            line-height: 1.65;
-            margin: 0;
-        }
-
-        /* Tablet Responsive */
-        @media (max-width: 992px) {
-            .sec-why-csp {
-                padding: 75px 0;
-            }
-            .sec-why-csp .csp-grid {
-                grid-template-columns: repeat(2, 1fr);
-                column-gap: 36px;
-                row-gap: 44px;
-            }
-        }
-
-        /* Mobile Responsive */
-        @media (max-width: 576px) {
-            .sec-why-csp {
-                padding: 60px 0;
-            }
-            .sec-why-csp .csp-heading {
-                font-size: 1.85rem;
-                margin-bottom: 44px;
-            }
-            .sec-why-csp .csp-grid {
-                grid-template-columns: 1fr;
-                row-gap: 36px;
-            }
-            .sec-why-csp .csp-item {
-                text-align: center;
-            }
-            .sec-why-csp .csp-icon {
-                justify-content: center;
-                margin-left: auto;
-                margin-right: auto;
-            }
-        }
-    </style>
-
+    <!-- WHY CHOOSE GLOBAL CSP SECTION (Isolated CSS) -->
     <section class="sec-why-csp position-relative" aria-labelledby="why-csp-heading">
+        <style>
+            .sec-why-csp {
+                display: block;
+                width: 100%;
+                position: relative;
+                clear: both;
+                isolation: isolate;
+                margin: 0;
+                padding: 90px 0;
+                background-color: #ffffff;
+                font-family: var(--font-family, 'Poppins', sans-serif);
+                color: var(--text-dark, #333333);
+            }
+
+            .sec-why-csp .csp-container {
+                max-width: 1180px;
+                margin: 0 auto;
+                padding: 0 24px;
+                width: 100%;
+            }
+
+            .sec-why-csp .csp-heading {
+                text-align: center;
+                font-size: 2.35rem;
+                font-weight: 500;
+                color: var(--text-dark, #333333);
+                margin-bottom: 64px;
+                letter-spacing: -0.3px;
+            }
+
+            .sec-why-csp .csp-grid {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                column-gap: 48px;
+                row-gap: 56px;
+            }
+
+            .sec-why-csp .csp-item {
+                text-align: left;
+                transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            }
+
+            .sec-why-csp .csp-item:hover {
+                transform: translateY(-4px);
+            }
+
+            .sec-why-csp .csp-icon {
+                width: 48px;
+                height: 48px;
+                margin-bottom: 18px;
+                color: #111111;
+                display: flex;
+                align-items: center;
+                justify-content: flex-start;
+                transition: color 0.3s ease, transform 0.3s ease;
+            }
+
+            .sec-why-csp .csp-item:hover .csp-icon {
+                color: var(--gold-primary, #b89655);
+                transform: scale(1.05);
+            }
+
+            .sec-why-csp .csp-icon svg {
+                width: 46px;
+                height: 46px;
+                stroke: currentColor;
+                fill: none;
+                stroke-width: 1.75;
+                stroke-linecap: round;
+                stroke-linejoin: round;
+            }
+
+            .sec-why-csp .csp-item-title {
+                font-size: 1.15rem;
+                font-weight: 500;
+                color: var(--text-dark, #333333);
+                margin-bottom: 12px;
+                line-height: 1.4;
+            }
+
+            .sec-why-csp .csp-item-desc {
+                font-size: 0.92rem;
+                font-weight: 400;
+                color: #777777;
+                line-height: 1.65;
+                margin: 0;
+            }
+
+            /* Tablet Responsive */
+            @media (max-width: 992px) {
+                .sec-why-csp {
+                    padding: 75px 0;
+                }
+                .sec-why-csp .csp-grid {
+                    grid-template-columns: repeat(2, 1fr);
+                    column-gap: 36px;
+                    row-gap: 44px;
+                }
+            }
+
+            /* Mobile Responsive */
+            @media (max-width: 576px) {
+                .sec-why-csp {
+                    padding: 60px 0;
+                }
+                .sec-why-csp .csp-heading {
+                    font-size: 1.85rem;
+                    margin-bottom: 44px;
+                }
+                .sec-why-csp .csp-grid {
+                    grid-template-columns: 1fr;
+                    row-gap: 36px;
+                }
+                .sec-why-csp .csp-item {
+                    text-align: center;
+                }
+                .sec-why-csp .csp-icon {
+                    justify-content: center;
+                    margin-left: auto;
+                    margin-right: auto;
+                }
+            }
+        </style>
         <canvas class="constellation-right-top"></canvas>
         <div class="csp-container">
             <h2 id="why-csp-heading" class="csp-heading">Why choose Devotion Global CSP ?</h2>
@@ -1947,49 +1833,5 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
     ?>
 
 </main>
-
-
-<script>
-    /* =========================================================
-    GLOBAL ENTITY MANAGEMENT — PAGE-ONLY INTERACTIONS
-    Bootstrap and AOS are supplied by elements/header.php.
-    ========================================================= */
-    (function () {
-        'use strict';
-
-        function initGemFaq() {
-            var page = document.querySelector('.gem-page');
-            if (!page || page.dataset.gemFaqReady === '1') return;
-            page.dataset.gemFaqReady = '1';
-
-            var buttons = page.querySelectorAll('.ip-acc-btn');
-            buttons.forEach(function (button) {
-                button.addEventListener('click', function () {
-                    var currentItem = button.closest('.ip-acc-item');
-                    if (!currentItem) return;
-
-                    var shouldOpen = !currentItem.classList.contains('is-open');
-
-                    page.querySelectorAll('.ip-acc-item').forEach(function (item) {
-                        item.classList.remove('is-open');
-                        var trigger = item.querySelector('.ip-acc-btn');
-                        if (trigger) trigger.setAttribute('aria-expanded', 'false');
-                    });
-
-                    if (shouldOpen) {
-                        currentItem.classList.add('is-open');
-                        button.setAttribute('aria-expanded', 'true');
-                    }
-                });
-            });
-        }
-
-        if (document.readyState === 'loading') {
-            document.addEventListener('DOMContentLoaded', initGemFaq, { once: true });
-        } else {
-            initGemFaq();
-        }
-    })();
-</script>
 
 <?php include ROOT_PATH . '/elements/footer.php'; ?>
