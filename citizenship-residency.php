@@ -1194,7 +1194,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
         <div class="container position-relative" style="z-index:2;">
             <div class="ip-suite__head text-center" data-aos="fade-down" data-aos-delay="80">
                 <h2 class="ip-title">Core Citizenship & Residency Services</h2>
-                <p class="ip-sub">An integrated suite of legal entity management solutions designed for international businesses and holding operations.</p>
+                <p class="ip-sub">Administrative coordination for residency and citizenship applications, family relocation, document preparation and ongoing status requirements.</p>
             </div>
 
             <div class="ip-services-grid">
@@ -1202,7 +1202,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                     <article class="ip-card" itemscope itemtype="https://schema.org/Service">
                         <div class="ip-card__head">
                             <h3 class="ip-card__title" itemprop="name">Residency Application Coordination</h3>
-                            <img src="<?= $img ?>/company-corporation.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                            <img src="<?= $img ?>/residency-application-coordination.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
                         </div>
                         <span class="ip-card__divider"></span>
                         <p class="ip-card__desc" itemprop="description">
@@ -1220,7 +1220,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                     <article class="ip-card" itemscope itemtype="https://schema.org/Service">
                         <div class="ip-card__head">
                             <h3 class="ip-card__title" itemprop="name">Citizenship Application Administration</h3>
-                            <img src="<?= $img ?>/global-business.svg" alt="" class="ip-card__icon" width="76" height="76" loading="lazy" decoding="async">
+                            <img src="<?= $img ?>/citizenship-application-administration.svg" alt="" class="ip-card__icon" width="76" height="76" loading="lazy" decoding="async">
                         </div>
                         <span class="ip-card__divider"></span>
                         <p class="ip-card__desc" itemprop="description">
@@ -1238,7 +1238,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                     <article class="ip-card" itemscope itemtype="https://schema.org/Service">
                         <div class="ip-card__head">
                             <h3 class="ip-card__title" itemprop="name">Investor & Business Route Coordination</h3>
-                            <img src="<?= $img ?>/registered.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                            <img src="<?= $img ?>/investor-business-route-coordination.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
                         </div>
                         <span class="ip-card__divider"></span>
                         <p class="ip-card__desc" itemprop="description">
@@ -1256,7 +1256,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                     <article class="ip-card" itemscope itemtype="https://schema.org/Service">
                         <div class="ip-card__head">
                             <h3 class="ip-card__title" itemprop="name">Family Relocation Coordination</h3>
-                            <img src="<?= $img ?>/corporate-sacratrail.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                            <img src="<?= $img ?>/family-relocation-coordination.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
                         </div>
                         <span class="ip-card__divider"></span>
                         <p class="ip-card__desc" itemprop="description">
@@ -1274,7 +1274,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                     <article class="ip-card" itemscope itemtype="https://schema.org/Service">
                         <div class="ip-card__head">
                             <h3 class="ip-card__title" itemprop="name">Document Preparation Support</h3>
-                            <img src="<?= $img ?>/annual-compliance.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                            <img src="<?= $img ?>/personal-document-preparation.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
                         </div>
                         <span class="ip-card__divider"></span>
                         <p class="ip-card__desc" itemprop="description">
@@ -1292,7 +1292,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                     <article class="ip-card" itemscope itemtype="https://schema.org/Service">
                         <div class="ip-card__head">
                             <h3 class="ip-card__title" itemprop="name">Ongoing Residency Administration</h3>
-                            <img src="<?= $img ?>/entity-governance.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                            <img src="<?= $img ?>/ongoing-residency-administration.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
                         </div>
                         <span class="ip-card__divider"></span>
                         <p class="ip-card__desc" itemprop="description">
@@ -1310,7 +1310,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                     <article class="ip-card" itemscope itemtype="https://schema.org/Service">
                         <div class="ip-card__head">
                             <h3 class="ip-card__title" itemprop="name">Relocation Readiness Coordination</h3>
-                            <img src="<?= $img ?>/record-management.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                            <img src="<?= $img ?>/relocation-readiness.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
                         </div>
                         <span class="ip-card__divider"></span>
                         <p class="ip-card__desc" itemprop="description">
@@ -1328,7 +1328,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                     <article class="ip-card" itemscope itemtype="https://schema.org/Service">
                         <div class="ip-card__head">
                             <h3 class="ip-card__title" itemprop="name">Application Status & Correspondence Tracking</h3>
-                            <img src="<?= $img ?>/contract_1.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                            <img src="<?= $img ?>/application-status-tracking.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
                         </div>
                         <span class="ip-card__divider"></span>
                         <p class="ip-card__desc" itemprop="description">
@@ -1346,7 +1346,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
             <!-- Final service intentionally displayed as a wide horizontal belt. -->
             <article class="ip-service-belt" itemscope itemtype="https://schema.org/Service" data-aos="fade-up" data-aos-delay="100">
                 <div class="ip-service-belt__identity">
-                    <img src="<?= $img ?>/compliance-monitoring.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                    <img src="<?= $img ?>/residency-renewal-continuity.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
                     <h3 class="ip-card__title" itemprop="name">Residency Renewal & Continuity Support</h3>
                 </div>
                 <p class="ip-card__desc" itemprop="description">
@@ -1365,153 +1365,139 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
       WHY CHOOSE GLOBAL CSP SECTION (Isolated CSS)
       ========================================= -->
     <section class="sec-why-csp position-relative" aria-labelledby="why-csp-heading">
-      <style>
-          .sec-why-csp {
-              display: block;
-              width: 100%;
-              position: relative;
-              clear: both;
-              isolation: isolate;
-              margin: 0;
-              padding: 90px 0;
-              background-color: #ffffff;
-              font-family: var(--font-family, 'Poppins', sans-serif);
-              color: var(--text-dark, #333333);
-          }
+        <style>
+            .sec-why-csp {
+                display: block;
+                width: 100%;
+                position: relative;
+                clear: both;
+                isolation: isolate;
+                margin: 0;
+                padding: 90px 0;
+                background-color: #ffffff;
+                font-family: var(--font-family, 'Poppins', sans-serif);
+                color: var(--text-dark, #333333);
+            }
 
-          .sec-why-csp .csp-container {
-              max-width: 1180px;
-              margin: 0 auto;
-              padding: 0 24px;
-              width: 100%;
-          }
+            .sec-why-csp .csp-container {
+                max-width: 1180px;
+                margin: 0 auto;
+                padding: 0 24px;
+                width: 100%;
+            }
 
-          .sec-why-csp .csp-heading {
-              text-align: center;
-              font-size: 2.35rem;
-              font-weight: 500;
-              color: var(--text-dark, #333333);
-              margin-bottom: 64px;
-              letter-spacing: -0.3px;
-          }
+            .sec-why-csp .csp-heading {
+                text-align: center;
+                font-size: 2.35rem;
+                font-weight: 500;
+                color: var(--text-dark, #333333);
+                margin-bottom: 64px;
+                letter-spacing: -0.3px;
+            }
 
-          .sec-why-csp .csp-grid {
-              display: grid;
-              grid-template-columns: repeat(3, 1fr);
-              column-gap: 48px;
-              row-gap: 56px;
-          }
+            .sec-why-csp .csp-grid {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                column-gap: 48px;
+                row-gap: 56px;
+            }
 
-          .sec-why-csp .csp-item {
-              text-align: left;
-              transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-          }
+            .sec-why-csp .csp-item {
+                text-align: left;
+                transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            }
 
-          .sec-why-csp .csp-item:hover {
-              transform: translateY(-4px);
-          }
+            .sec-why-csp .csp-item:hover {
+                transform: translateY(-4px);
+            }
 
-          .sec-why-csp .csp-icon {
-              width: 48px;
-              height: 48px;
-              margin-bottom: 18px;
-              color: #111111;
-              display: flex;
-              align-items: center;
-              justify-content: flex-start;
-              transition: color 0.3s ease, transform 0.3s ease;
-          }
+            .sec-why-csp .csp-icon {
+                width: 48px;
+                height: 48px;
+                margin-bottom: 18px;
+                color: #111111;
+                display: flex;
+                align-items: center;
+                justify-content: flex-start;
+                transition: color 0.3s ease, transform 0.3s ease;
+            }
 
-          .sec-why-csp .csp-item:hover .csp-icon {
-              color: var(--gold-primary, #b89655);
-              transform: scale(1.05);
-          }
+            .sec-why-csp .csp-item:hover .csp-icon {
+                color: var(--gold-primary, #b89655);
+                transform: scale(1.05);
+            }
 
-          .sec-why-csp .csp-icon svg {
-              width: 46px;
-              height: 46px;
-              stroke: currentColor;
-              fill: none;
-              stroke-width: 1.75;
-              stroke-linecap: round;
-              stroke-linejoin: round;
-          }
+            .sec-why-csp .csp-icon svg {
+                width: 46px;
+                height: 46px;
+                stroke: currentColor;
+                fill: none;
+                stroke-width: 1.75;
+                stroke-linecap: round;
+                stroke-linejoin: round;
+            }
 
-          .sec-why-csp .csp-item-title {
-              font-size: 1.15rem;
-              font-weight: 500;
-              color: var(--text-dark, #333333);
-              margin-bottom: 12px;
-              line-height: 1.4;
-          }
+            .sec-why-csp .csp-item-title {
+                font-size: 1.15rem;
+                font-weight: 500;
+                color: var(--text-dark, #333333);
+                margin-bottom: 12px;
+                line-height: 1.4;
+            }
 
-          .sec-why-csp .csp-item-desc {
-              font-size: 0.92rem;
-              font-weight: 400;
-              color: #777777;
-              line-height: 1.65;
-              margin: 0;
-          }
+            .sec-why-csp .csp-item-desc {
+                font-size: 0.92rem;
+                font-weight: 400;
+                color: #777777;
+                line-height: 1.65;
+                margin: 0;
+            }
 
-          /* Tablet Responsive */
-          @media (max-width: 992px) {
-              .sec-why-csp {
-                  padding: 75px 0;
-              }
-              .sec-why-csp .csp-grid {
-                  grid-template-columns: repeat(2, 1fr);
-                  column-gap: 36px;
-                  row-gap: 44px;
-              }
-          }
+            /* Tablet Responsive */
+            @media (max-width: 992px) {
+                .sec-why-csp {
+                    padding: 75px 0;
+                }
+                .sec-why-csp .csp-grid {
+                    grid-template-columns: repeat(2, 1fr);
+                    column-gap: 36px;
+                    row-gap: 44px;
+                }
+            }
 
-          /* Mobile Responsive */
-          @media (max-width: 576px) {
-              .sec-why-csp {
-                  padding: 60px 0;
-              }
-              .sec-why-csp .csp-heading {
-                  font-size: 1.85rem;
-                  margin-bottom: 44px;
-              }
-              .sec-why-csp .csp-grid {
-                  grid-template-columns: 1fr;
-                  row-gap: 36px;
-              }
-              .sec-why-csp .csp-item {
-                  text-align: center;
-              }
-              .sec-why-csp .csp-icon {
-                  justify-content: center;
-                  margin-left: auto;
-                  margin-right: auto;
-              }
-          }
-      </style>
+            /* Mobile Responsive */
+            @media (max-width: 576px) {
+                .sec-why-csp {
+                    padding: 60px 0;
+                }
+                .sec-why-csp .csp-heading {
+                    font-size: 1.85rem;
+                    margin-bottom: 44px;
+                }
+                .sec-why-csp .csp-grid {
+                    grid-template-columns: 1fr;
+                    row-gap: 36px;
+                }
+                .sec-why-csp .csp-item {
+                    text-align: center;
+                }
+                .sec-why-csp .csp-icon {
+                    justify-content: center;
+                    margin-left: auto;
+                    margin-right: auto;
+                }
+            }
+        </style>
 
         <canvas class="constellation-right-top"></canvas>
         <div class="csp-container">
-            <h2 id="why-csp-heading" class="csp-heading">Why choose Devotion Global CSP ?</h2>
+            <h2 id="why-csp-heading" class="csp-heading">Why Choose Devotion Global CSP?</h2>
 
             <div class="csp-grid">
                 <!-- 1. A coordinated process -->
                 <div class="csp-item">
                     <div class="csp-icon" aria-hidden="true">
-                        <svg viewBox="0 0 48 48">
-                            <circle cx="24" cy="24" r="6"></circle>
-                            <circle cx="24" cy="8" r="3"></circle>
-                            <circle cx="38" cy="16" r="3"></circle>
-                            <circle cx="38" cy="32" r="3"></circle>
-                            <circle cx="24" cy="40" r="3"></circle>
-                            <circle cx="10" cy="32" r="3"></circle>
-                            <circle cx="10" cy="16" r="3"></circle>
-                            <line x1="24" y1="11" x2="24" y2="18"></line>
-                            <line x1="35.4" y1="17.5" x2="29.2" y2="21"></line>
-                            <line x1="35.4" y1="30.5" x2="29.2" y2="27"></line>
-                            <line x1="24" y1="37" x2="24" y2="30"></line>
-                            <line x1="12.6" y1="30.5" x2="18.8" y2="27"></line>
-                            <line x1="12.6" y1="17.5" x2="18.8" y2="21"></line>
-                        </svg>
+                        <svg viewBox="0 0 48 48"><rect x="11" y="7" width="23" height="34" rx="3"/><path d="M17 15h11m-11 7h11m-11 7h7"/><circle cx="35" cy="34" r="8"/><path d="M35 29v5l3 2"/></svg>
                     </div>
                     <h3 class="csp-item-title">A coordinated process</h3>
                     <p class="csp-item-desc">
@@ -1522,18 +1508,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                 <!-- 2. Support shaped around your plans -->
                 <div class="csp-item">
                     <div class="csp-icon" aria-hidden="true">
-                        <svg viewBox="0 0 48 48">
-                            <rect x="11" y="11" width="26" height="26" rx="2"></rect>
-                            <circle cx="11" cy="11" r="3.5" fill="#ffffff"></circle>
-                            <circle cx="37" cy="11" r="3.5" fill="#ffffff"></circle>
-                            <circle cx="37" cy="37" r="3.5" fill="#ffffff"></circle>
-                            <circle cx="11" cy="37" r="3.5" fill="#ffffff"></circle>
-                            <circle cx="24" cy="24" r="3.5" fill="#ffffff"></circle>
-                            <line x1="24" y1="11" x2="24" y2="20.5"></line>
-                            <line x1="24" y1="27.5" x2="24" y2="37"></line>
-                            <line x1="11" y1="24" x2="20.5" y2="24"></line>
-                            <line x1="27.5" y1="24" x2="37" y2="24"></line>
-                        </svg>
+                        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M7 24h34M24 7c5 5 7 11 7 17s-2 12-7 17m0-34c-5 5-7 11-7 17s2 12 7 17"/><path d="M32 22s-5-6-5-9a5 5 0 1 1 10 0c0 3-5 9-5 9Z"/><circle cx="32" cy="13" r="1.5"/></svg>
                     </div>
                     <h3 class="csp-item-title">Support shaped around your plans</h3>
                     <p class="csp-item-desc">
@@ -1544,13 +1519,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                 <!-- 3. Professional adviser connections -->
                 <div class="csp-item">
                     <div class="csp-icon" aria-hidden="true">
-                        <svg viewBox="0 0 48 48">
-                            <path d="M8 14L18 10L30 15L40 11V35L30 39L18 34L8 38V14Z"></path>
-                            <line x1="18" y1="10" x2="18" y2="34"></line>
-                            <line x1="30" y1="15" x2="30" y2="39"></line>
-                            <path d="M24 27C24 27 19.5 21.5 19.5 18C19.5 15.5 21.5 13.5 24 13.5C26.5 13.5 28.5 15.5 28.5 18C28.5 21.5 24 27 24 27Z" fill="#ffffff"></path>
-                            <circle cx="24" cy="18" r="1.5"></circle>
-                        </svg>
+                        <svg viewBox="0 0 48 48"><circle cx="17" cy="17" r="6"/><circle cx="33" cy="17" r="6"/><path d="M6 39c1-8 5-12 11-12 4 0 7 2 9 6m16 6c-1-8-5-12-11-12-3 0-5 1-7 3"/><path d="m20 38 5 5 11-13"/></svg>
                     </div>
                     <h3 class="csp-item-title">Professional adviser connections</h3>
                     <p class="csp-item-desc">
@@ -1561,15 +1530,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                 <!-- 4. Cross-border coordination -->
                 <div class="csp-item">
                     <div class="csp-icon" aria-hidden="true">
-                        <svg viewBox="0 0 48 48">
-                            <rect x="8" y="10" width="32" height="28" rx="3"></rect>
-                            <line x1="8" y1="16" x2="40" y2="16"></line>
-                            <circle cx="13" cy="13" r="1" fill="currentColor"></circle>
-                            <circle cx="17" cy="13" r="1" fill="currentColor"></circle>
-                            <circle cx="21" cy="13" r="1" fill="currentColor"></circle>
-                            <circle cx="24" cy="23" r="3"></circle>
-                            <path d="M18.5 31C18.5 28.2 21 26.5 24 26.5C27 26.5 29.5 28.2 29.5 31"></path>
-                        </svg>
+                        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="5"/><circle cx="24" cy="8" r="3"/><circle cx="38" cy="16" r="3"/><circle cx="38" cy="32" r="3"/><circle cx="24" cy="40" r="3"/><circle cx="10" cy="32" r="3"/><circle cx="10" cy="16" r="3"/><path d="M24 11v8m11.4-1-7 4m7 10-7-4m-4.4 9v-8m-11.4 3 7-4m-7-10 7 4"/></svg>
                     </div>
                     <h3 class="csp-item-title">Cross-border coordination</h3>
                     <p class="csp-item-desc">
@@ -1580,12 +1541,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                 <!-- 5. Ongoing administrative support -->
                 <div class="csp-item">
                     <div class="csp-icon" aria-hidden="true">
-                        <svg viewBox="0 0 48 48">
-                            <ellipse cx="24" cy="24" rx="15" ry="6.5" transform="rotate(-35 24 24)"></ellipse>
-                            <ellipse cx="24" cy="24" rx="15" ry="6.5" transform="rotate(35 24 24)"></ellipse>
-                            <circle cx="24" cy="21.5" r="2.8"></circle>
-                            <path d="M19.5 28.5C19.5 26.3 21.5 24.8 24 24.8C26.5 24.8 28.5 26.3 28.5 28.5"></path>
-                        </svg>
+                        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="19"/><path d="M24 13v12l8 5"/><path d="M12 8 8 12m32-4 4 4"/></svg>
                     </div>
                     <h3 class="csp-item-title">Ongoing administrative support</h3>
                     <p class="csp-item-desc">
@@ -1596,13 +1552,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                 <!-- 6. Clear visibility -->
                 <div class="csp-item">
                     <div class="csp-icon" aria-hidden="true">
-                        <svg viewBox="0 0 48 48">
-                            <path d="M9 12H31C32.7 12 34 13.3 34 15V25C34 26.7 32.7 28 31 28H17L11 33V28H9C7.3 28 6 26.7 6 25V15C6 13.3 7.3 12 9 12Z"></path>
-                            <path d="M17 20H39C40.7 20 42 21.3 42 23V33C42 34.7 40.7 36 39 36H37V41L31 36H17"></path>
-                            <circle cx="15" cy="20" r="1.2" fill="currentColor"></circle>
-                            <circle cx="20" cy="20" r="1.2" fill="currentColor"></circle>
-                            <circle cx="25" cy="20" r="1.2" fill="currentColor"></circle>
-                        </svg>
+                        <svg viewBox="0 0 48 48"><path d="M5 24s7-12 19-12 19 12 19 12-7 12-19 12S5 24 5 24Z"/><circle cx="24" cy="24" r="6"/><path d="m33 35 4 4 7-8"/></svg>
                     </div>
                     <h3 class="csp-item-title">Clear visibility</h3>
                     <p class="csp-item-desc">
@@ -1612,6 +1562,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
             </div>
         </div>
     </section>
+
     
     <!-- 4. TRUST & KEY METRICS BELT SECTION (Gold Banner) -->
     <section class="sec-stats-belt" aria-labelledby="stats-title">

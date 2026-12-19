@@ -827,375 +827,375 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
 
     <!-- 3. CORE SERVICES -->
     <section class="ip-suite position-relative" id="services" data-aos="fade-up" data-aos-duration="700">
-      <style>
-          #services.ip-suite {
-              --gem-gold: #b38f51;
-              --gem-ink: #202124;
-              --gem-muted: #686b72;
-              --gem-line: #e4e5e9;
-              position: relative;
-              isolation: isolate;
-              overflow: hidden;
-              padding: clamp(64px, 7vw, 104px) 0;
-              background: #f1f2f6;
-          }
+        <style>
+            #services.ip-suite {
+                --gem-gold: #b38f51;
+                --gem-ink: #202124;
+                --gem-muted: #686b72;
+                --gem-line: #e4e5e9;
+                position: relative;
+                isolation: isolate;
+                overflow: hidden;
+                padding: clamp(64px, 7vw, 104px) 0;
+                background: #f1f2f6;
+            }
 
-          #services.ip-suite .ip-constellation {
-              position: absolute;
-              inset: 0;
-              z-index: -1;
-              width: 100%;
-              height: 100%;
-              pointer-events: none;
-              opacity: .16;
-          }
+            #services.ip-suite .ip-constellation {
+                position: absolute;
+                inset: 0;
+                z-index: -1;
+                width: 100%;
+                height: 100%;
+                pointer-events: none;
+                opacity: .16;
+            }
 
-          #services.ip-suite .ip-suite__head {
-              max-width: 760px;
-              margin: 0 auto clamp(34px, 4vw, 54px);
-          }
+            #services.ip-suite .ip-suite__head {
+                max-width: 760px;
+                margin: 0 auto clamp(34px, 4vw, 54px);
+            }
 
-          #services.ip-suite .ip-pill {
-              display: inline-flex;
-              align-items: center;
-              justify-content: center;
-              margin-bottom: 15px;
-              padding: 7px 14px;
-              border: 1px solid rgba(179, 143, 81, .35);
-              border-radius: 30px;
-              background: rgba(255, 255, 255, .72);
-              color: var(--gem-gold);
-              font-size: 11px;
-              font-weight: 600;
-              letter-spacing: 1.5px;
-              line-height: 1.4;
-              text-transform: uppercase;
-          }
+            #services.ip-suite .ip-pill {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                margin-bottom: 15px;
+                padding: 7px 14px;
+                border: 1px solid rgba(179, 143, 81, .35);
+                border-radius: 30px;
+                background: rgba(255, 255, 255, .72);
+                color: var(--gem-gold);
+                font-size: 11px;
+                font-weight: 600;
+                letter-spacing: 1.5px;
+                line-height: 1.4;
+                text-transform: uppercase;
+            }
 
-          #services.ip-suite .ip-suite__head .ip-title {
-              margin: 0 0 14px;
-              color: var(--gem-ink);
-              font-family: inherit;
-              font-size: clamp(28px, 3vw, 40px);
-              font-weight: 600;
-              letter-spacing: -.7px;
-              line-height: 1.2;
-          }
+            #services.ip-suite .ip-suite__head .ip-title {
+                margin: 0 0 14px;
+                color: var(--gem-ink);
+                font-family: inherit;
+                font-size: clamp(28px, 3vw, 40px);
+                font-weight: 600;
+                letter-spacing: -.7px;
+                line-height: 1.2;
+            }
 
-          #services.ip-suite .ip-suite__head .ip-sub {
-              max-width: 680px;
-              margin: 0 auto;
-              color: var(--gem-muted);
-              font-size: 15px;
-              font-weight: 400;
-              line-height: 1.8;
-          }
+            #services.ip-suite .ip-suite__head .ip-sub {
+                max-width: 680px;
+                margin: 0 auto;
+                color: var(--gem-muted);
+                font-size: 15px;
+                font-weight: 400;
+                line-height: 1.8;
+            }
 
-          /* Deliberate editorial grid: boxed cards, one tall centre card. */
-          #services.ip-suite .ip-services-grid {
-              display: grid;
-              grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr) minmax(0, 1fr);
-              grid-template-areas:
-                  "company registered secretary"
-                  "annual expansion governance"
-                  "records expansion licensing";
-              grid-template-rows: repeat(3, minmax(205px, auto));
-              gap: 20px;
-              align-items: stretch;
-          }
+            /* Deliberate editorial grid: boxed cards, one tall centre card. */
+            #services.ip-suite .ip-services-grid {
+                display: grid;
+                grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr) minmax(0, 1fr);
+                grid-template-areas:
+                    "company registered secretary"
+                    "annual expansion governance"
+                    "records expansion licensing";
+                grid-template-rows: repeat(3, minmax(205px, auto));
+                gap: 20px;
+                align-items: stretch;
+            }
 
-          #services.ip-suite .ip-service-item { min-width: 0; min-height: 0; }
-          #services.ip-suite .ip-service-item--company { grid-area: company; }
-          #services.ip-suite .ip-service-item--expansion { grid-area: expansion; }
-          #services.ip-suite .ip-service-item--registered { grid-area: registered; }
-          #services.ip-suite .ip-service-item--secretary { grid-area: secretary; }
-          #services.ip-suite .ip-service-item--annual { grid-area: annual; }
-          #services.ip-suite .ip-service-item--governance { grid-area: governance; }
-          #services.ip-suite .ip-service-item--records { grid-area: records; }
-          #services.ip-suite .ip-service-item--licensing { grid-area: licensing; }
+            #services.ip-suite .ip-service-item { min-width: 0; min-height: 0; }
+            #services.ip-suite .ip-service-item--company { grid-area: company; }
+            #services.ip-suite .ip-service-item--expansion { grid-area: expansion; }
+            #services.ip-suite .ip-service-item--registered { grid-area: registered; }
+            #services.ip-suite .ip-service-item--secretary { grid-area: secretary; }
+            #services.ip-suite .ip-service-item--annual { grid-area: annual; }
+            #services.ip-suite .ip-service-item--governance { grid-area: governance; }
+            #services.ip-suite .ip-service-item--records { grid-area: records; }
+            #services.ip-suite .ip-service-item--licensing { grid-area: licensing; }
 
-          #services.ip-suite .ip-card {
-              position: relative;
-              display: flex;
-              width: 100%;
-              height: 100%;
-              min-height: 205px;
-              flex-direction: column;
-              padding: clamp(21px, 2.1vw, 29px);
-              overflow: hidden;
-              border: 1px solid rgba(32, 33, 36, .09);
-              border-radius: 5px;
-              background: #fff;
-              box-shadow: 0 8px 24px rgba(28, 31, 38, .045);
-              transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
-          }
+            #services.ip-suite .ip-card {
+                position: relative;
+                display: flex;
+                width: 100%;
+                height: 100%;
+                min-height: 205px;
+                flex-direction: column;
+                padding: clamp(21px, 2.1vw, 29px);
+                overflow: hidden;
+                border: 1px solid rgba(32, 33, 36, .09);
+                border-radius: 5px;
+                background: #fff;
+                box-shadow: 0 8px 24px rgba(28, 31, 38, .045);
+                transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+            }
 
-          #services.ip-suite .ip-card::before {
-              position: absolute;
-              top: 0;
-              left: 0;
-              width: 0;
-              height: 3px;
-              background: var(--gem-gold);
-              content: "";
-              transition: width .3s ease;
-          }
+            #services.ip-suite .ip-card::before {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 0;
+                height: 3px;
+                background: var(--gem-gold);
+                content: "";
+                transition: width .3s ease;
+            }
 
-          #services.ip-suite .ip-card:hover {
-              transform: translateY(-6px);
-              border-color: rgba(179, 143, 81, .42);
-              box-shadow: 0 17px 38px rgba(28, 31, 38, .10);
-          }
-          #services.ip-suite .ip-card:hover::before { width: 100%; }
+            #services.ip-suite .ip-card:hover {
+                transform: translateY(-6px);
+                border-color: rgba(179, 143, 81, .42);
+                box-shadow: 0 17px 38px rgba(28, 31, 38, .10);
+            }
+            #services.ip-suite .ip-card:hover::before { width: 100%; }
 
-          #services.ip-suite .ip-card__head {
-              display: flex;
-              min-height: 57px;
-              align-items: flex-start;
-              justify-content: space-between;
-              gap: 12px;
-          }
+            #services.ip-suite .ip-card__head {
+                display: flex;
+                min-height: 57px;
+                align-items: flex-start;
+                justify-content: space-between;
+                gap: 12px;
+            }
 
-          #services.ip-suite .ip-card__title {
-              margin: 0;
-              color: var(--gem-ink);
-              font-family: inherit;
-              font-size: clamp(16px, 1.25vw, 19px);
-              font-weight: 600;
-              letter-spacing: -.2px;
-              line-height: 1.4;
-          }
+            #services.ip-suite .ip-card__title {
+                margin: 0;
+                color: var(--gem-ink);
+                font-family: inherit;
+                font-size: clamp(16px, 1.25vw, 19px);
+                font-weight: 600;
+                letter-spacing: -.2px;
+                line-height: 1.4;
+            }
 
-          #services.ip-suite .ip-card__icon {
-              display: block;
-              width: 45px;
-              height: 45px;
-              flex: 0 0 45px;
-              object-fit: contain;
-              object-position: center;
-              opacity: .9;
-              transition: transform .3s ease;
-          }
-          #services.ip-suite .ip-card:hover .ip-card__icon { transform: translateY(-3px) scale(1.06); }
+            #services.ip-suite .ip-card__icon {
+                display: block;
+                width: 45px;
+                height: 45px;
+                flex: 0 0 45px;
+                object-fit: contain;
+                object-position: center;
+                opacity: .9;
+                transition: transform .3s ease;
+            }
+            #services.ip-suite .ip-card:hover .ip-card__icon { transform: translateY(-3px) scale(1.06); }
 
-          #services.ip-suite .ip-card__desc {
-              margin: 0 0 15px;
-              color: var(--gem-muted);
-              font-size: 15px;
-              font-weight: 400;
-              line-height: 1.7;
-          }
+            #services.ip-suite .ip-card__desc {
+                margin: 0 0 15px;
+                color: var(--gem-muted);
+                font-size: 15px;
+                font-weight: 400;
+                line-height: 1.7;
+            }
 
-          #services.ip-suite .ip-card__list {
-              display: grid;
-              gap: 7px;
-              margin: auto 0 0;
-              padding: 0;
-              list-style: none;
-          }
+            #services.ip-suite .ip-card__list {
+                display: grid;
+                gap: 7px;
+                margin: auto 0 0;
+                padding: 0;
+                list-style: none;
+            }
 
-          #services.ip-suite .ip-card__list li {
-              position: relative;
-              padding-left: 15px;
-              color: #555961;
-              font-size: 13px;
-              font-weight: 400;
-              line-height: 1.5;
-          }
-          #services.ip-suite .ip-card__list li::before {
-              position: absolute;
-              top: .58em;
-              left: 0;
-              width: 5px;
-              height: 5px;
-              border-radius: 50%;
-              background: var(--gem-gold);
-              content: "";
-          }
+            #services.ip-suite .ip-card__list li {
+                position: relative;
+                padding-left: 15px;
+                color: #555961;
+                font-size: 13px;
+                font-weight: 400;
+                line-height: 1.5;
+            }
+            #services.ip-suite .ip-card__list li::before {
+                position: absolute;
+                top: .58em;
+                left: 0;
+                width: 5px;
+                height: 5px;
+                border-radius: 50%;
+                background: var(--gem-gold);
+                content: "";
+            }
 
-          /* Tall centre feature card — still a box, not a circular/AI-style tile. */
-          #services.ip-suite .ip-service-item--expansion .ip-card {
-              justify-content: center;
-              min-height: 100%;
-              padding: clamp(28px, 3vw, 42px);
-              border-color: rgba(179, 143, 81, .34);
-              background: #fff;
-              text-align: center;
-          }
-          #services.ip-suite .ip-service-item--expansion .ip-card__head {
-              min-height: 0;
-              flex-direction: column-reverse;
-              align-items: center;
-              gap: 18px;
-          }
-          #services.ip-suite .ip-service-item--expansion .ip-card__icon {
-              width: 76px;
-              height: 76px;
-              flex-basis: 76px;
-          }
-          #services.ip-suite .ip-service-item--expansion .ip-card__title {
-              max-width: 270px;
-              font-size: clamp(21px, 1.8vw, 27px);
-              line-height: 1.3;
-          }
-          #services.ip-suite .ip-service-item--expansion .ip-card__divider { margin: 20px auto 16px; }
-          #services.ip-suite .ip-service-item--expansion .ip-card__desc {
-              /* max-width: 340px; */
-              margin: 0 auto 20px;
-              font-size: 15px;
-              line-height: 1.8;
-              text-align: start;
-          }
-          #services.ip-suite .ip-service-item--expansion .ip-card__list {
-              width: 100%;
-              /* max-width: 290px; */
-              margin: 0 auto;
-              text-align: left;
-          }
+            /* Tall centre feature card — still a box, not a circular/AI-style tile. */
+            #services.ip-suite .ip-service-item--expansion .ip-card {
+                justify-content: center;
+                min-height: 100%;
+                padding: clamp(28px, 3vw, 42px);
+                border-color: rgba(179, 143, 81, .34);
+                background: #fff;
+                text-align: center;
+            }
+            #services.ip-suite .ip-service-item--expansion .ip-card__head {
+                min-height: 0;
+                flex-direction: column-reverse;
+                align-items: center;
+                gap: 18px;
+            }
+            #services.ip-suite .ip-service-item--expansion .ip-card__icon {
+                width: 76px;
+                height: 76px;
+                flex-basis: 76px;
+            }
+            #services.ip-suite .ip-service-item--expansion .ip-card__title {
+                max-width: 270px;
+                font-size: clamp(21px, 1.8vw, 27px);
+                line-height: 1.3;
+            }
+            #services.ip-suite .ip-service-item--expansion .ip-card__divider { margin: 20px auto 16px; }
+            #services.ip-suite .ip-service-item--expansion .ip-card__desc {
+                /* max-width: 340px; */
+                margin: 0 auto 20px;
+                font-size: 15px;
+                line-height: 1.8;
+                text-align: start;
+            }
+            #services.ip-suite .ip-service-item--expansion .ip-card__list {
+                width: 100%;
+                /* max-width: 290px; */
+                margin: 0 auto;
+                text-align: left;
+            }
 
-          /* Last service is intentionally a horizontal belt-style panel. */
-          #services.ip-suite .ip-service-belt {
-              display: grid;
-              grid-template-columns: minmax(210px, .9fr) minmax(250px, 1.2fr) minmax(260px, 1.2fr);
-              align-items: center;
-              gap: 26px;
-              margin-top: 22px;
-              padding: 25px clamp(22px, 3vw, 38px);
-              border: 1px solid rgba(179, 143, 81, .3);
-              border-radius: 5px;
-              background: #fff;
-              box-shadow: 0 8px 24px rgba(28, 31, 38, .045);
-              transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
-          }
-          #services.ip-suite .ip-service-belt:hover {
-              transform: translateY(-6px);
-              border-color: rgba(179, 143, 81, .6);
-              box-shadow: 0 14px 30px rgba(28, 31, 38, .08);
-          }
-          #services.ip-suite .ip-service-belt__identity {
-              display: flex;
-              align-items: center;
-              gap: 16px;
-          }
-          #services.ip-suite .ip-service-belt__identity .ip-card__icon {
-              width: 52px;
-              height: 52px;
-              flex-basis: 52px;
-          }
-          #services.ip-suite .ip-service-belt__identity .ip-card__title {
-              margin: 0;
-              color: var(--gem-ink);
-              font-size: 18px;
-              font-weight: 600;
-              line-height: 1.4;
-          }
-          #services.ip-suite .ip-service-belt .ip-card__desc {
-              margin: 0;
-              padding-left: 24px;
-              border-left: 1px solid var(--gem-line);
-              font-size: 13px;
-              line-height: 1.75;
-          }
-          #services.ip-suite .ip-service-belt .ip-card__list {
-              display: grid;
-              /* grid-template-columns: repeat(2, minmax(0, 1fr)); */
-              gap: 8px 18px;
-              margin: 0;
-          }
+            /* Last service is intentionally a horizontal belt-style panel. */
+            #services.ip-suite .ip-service-belt {
+                display: grid;
+                grid-template-columns: minmax(210px, .9fr) minmax(250px, 1.2fr) minmax(260px, 1.2fr);
+                align-items: center;
+                gap: 26px;
+                margin-top: 22px;
+                padding: 25px clamp(22px, 3vw, 38px);
+                border: 1px solid rgba(179, 143, 81, .3);
+                border-radius: 5px;
+                background: #fff;
+                box-shadow: 0 8px 24px rgba(28, 31, 38, .045);
+                transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+            }
+            #services.ip-suite .ip-service-belt:hover {
+                transform: translateY(-6px);
+                border-color: rgba(179, 143, 81, .6);
+                box-shadow: 0 14px 30px rgba(28, 31, 38, .08);
+            }
+            #services.ip-suite .ip-service-belt__identity {
+                display: flex;
+                align-items: center;
+                gap: 16px;
+            }
+            #services.ip-suite .ip-service-belt__identity .ip-card__icon {
+                width: 52px;
+                height: 52px;
+                flex-basis: 52px;
+            }
+            #services.ip-suite .ip-service-belt__identity .ip-card__title {
+                margin: 0;
+                color: var(--gem-ink);
+                font-size: 18px;
+                font-weight: 600;
+                line-height: 1.4;
+            }
+            #services.ip-suite .ip-service-belt .ip-card__desc {
+                margin: 0;
+                padding-left: 24px;
+                border-left: 1px solid var(--gem-line);
+                font-size: 13px;
+                line-height: 1.75;
+            }
+            #services.ip-suite .ip-service-belt .ip-card__list {
+                display: grid;
+                /* grid-template-columns: repeat(2, minmax(0, 1fr)); */
+                gap: 8px 18px;
+                margin: 0;
+            }
 
-          @media (max-width: 1199.98px) {
-              #services.ip-suite .ip-services-grid { gap: 16px; grid-template-rows: repeat(3, minmax(220px, auto)); }
-              #services.ip-suite .ip-card { padding: 21px; }
-              #services.ip-suite .ip-card__icon { width: 39px; height: 39px; flex-basis: 39px; }
-              #services.ip-suite .ip-service-belt { gap: 20px; }
-          }
+            @media (max-width: 1199.98px) {
+                #services.ip-suite .ip-services-grid { gap: 16px; grid-template-rows: repeat(3, minmax(220px, auto)); }
+                #services.ip-suite .ip-card { padding: 21px; }
+                #services.ip-suite .ip-card__icon { width: 39px; height: 39px; flex-basis: 39px; }
+                #services.ip-suite .ip-service-belt { gap: 20px; }
+            }
 
-          @media (max-width: 991.98px) {
-              #services.ip-suite .ip-services-grid {
-                  grid-template-columns: repeat(2, minmax(0, 1fr));
-                  grid-template-areas:
-                      "company registered"
-                      "secretary annual"
-                      "expansion expansion"
-                      "governance records"
-                      "licensing licensing";
-                  grid-template-rows: auto;
-              }
-              #services.ip-suite .ip-card { min-height: 220px; }
-              #services.ip-suite .ip-service-item--expansion .ip-card {
-                  min-height: 280px;
-                  text-align: left;
-              }
-              #services.ip-suite .ip-service-item--expansion .ip-card__head {
-                  flex-direction: row;
-                  align-items: center;
-              }
-              #services.ip-suite .ip-service-item--expansion .ip-card__divider { margin-left: 0; }
-              #services.ip-suite .ip-service-item--expansion .ip-card__desc,
-              #services.ip-suite .ip-service-item--expansion .ip-card__list { margin-left: 0; }
-              #services.ip-suite .ip-service-belt {
-                  grid-template-columns: 1fr 1.2fr;
-              }
-              #services.ip-suite .ip-service-belt .ip-card__list {
-                  grid-column: 1 / -1;
-                  grid-template-columns: repeat(3, minmax(0, 1fr));
-              }
-          }
+            @media (max-width: 991.98px) {
+                #services.ip-suite .ip-services-grid {
+                    grid-template-columns: repeat(2, minmax(0, 1fr));
+                    grid-template-areas:
+                        "company registered"
+                        "secretary annual"
+                        "expansion expansion"
+                        "governance records"
+                        "licensing licensing";
+                    grid-template-rows: auto;
+                }
+                #services.ip-suite .ip-card { min-height: 220px; }
+                #services.ip-suite .ip-service-item--expansion .ip-card {
+                    min-height: 280px;
+                    text-align: left;
+                }
+                #services.ip-suite .ip-service-item--expansion .ip-card__head {
+                    flex-direction: row;
+                    align-items: center;
+                }
+                #services.ip-suite .ip-service-item--expansion .ip-card__divider { margin-left: 0; }
+                #services.ip-suite .ip-service-item--expansion .ip-card__desc,
+                #services.ip-suite .ip-service-item--expansion .ip-card__list { margin-left: 0; }
+                #services.ip-suite .ip-service-belt {
+                    grid-template-columns: 1fr 1.2fr;
+                }
+                #services.ip-suite .ip-service-belt .ip-card__list {
+                    grid-column: 1 / -1;
+                    grid-template-columns: repeat(3, minmax(0, 1fr));
+                }
+            }
 
-          @media (max-width: 575.98px) {
-              #services.ip-suite { padding: 58px 0; }
-              #services.ip-suite .ip-suite__head { margin-bottom: 28px; }
-              #services.ip-suite .ip-suite__head .ip-title { font-size: 27px; letter-spacing: -.4px; }
-              #services.ip-suite .ip-suite__head .ip-sub { font-size: 13px; line-height: 1.75; }
-              #services.ip-suite .ip-services-grid {
-                  grid-template-columns: minmax(0, 1fr);
-                  grid-template-areas:
-                      "company"
-                      "registered"
-                      "secretary"
-                      "annual"
-                      "expansion"
-                      "governance"
-                      "records"
-                      "licensing";
-                  gap: 13px;
-              }
-              #services.ip-suite .ip-card { min-height: 0; padding: 22px; }
-              #services.ip-suite .ip-card__head { min-height: 0; }
-              #services.ip-suite .ip-service-item--expansion .ip-card { min-height: 0; padding: 25px 22px; }
-              #services.ip-suite .ip-service-item--expansion .ip-card__head { flex-direction: row; }
-              #services.ip-suite .ip-service-item--expansion .ip-card__icon { width: 55px; height: 55px; flex-basis: 55px; }
-              #services.ip-suite .ip-service-item--expansion .ip-card__title { font-size: 20px; }
-              #services.ip-suite .ip-service-belt {
-                  grid-template-columns: minmax(0, 1fr);
-                  gap: 15px;
-                  margin-top: 14px;
-                  padding: 22px;
-              }
-              #services.ip-suite .ip-service-belt .ip-card__desc {
-                  padding: 13px 0 0;
-                  border-top: 1px solid var(--gem-line);
-                  border-left: 0;
-              }
-              #services.ip-suite .ip-service-belt .ip-card__list {
-                  grid-column: auto;
-                  grid-template-columns: minmax(0, 1fr);
-              }
-          }
+            @media (max-width: 575.98px) {
+                #services.ip-suite { padding: 58px 0; }
+                #services.ip-suite .ip-suite__head { margin-bottom: 28px; }
+                #services.ip-suite .ip-suite__head .ip-title { font-size: 27px; letter-spacing: -.4px; }
+                #services.ip-suite .ip-suite__head .ip-sub { font-size: 13px; line-height: 1.75; }
+                #services.ip-suite .ip-services-grid {
+                    grid-template-columns: minmax(0, 1fr);
+                    grid-template-areas:
+                        "company"
+                        "registered"
+                        "secretary"
+                        "annual"
+                        "expansion"
+                        "governance"
+                        "records"
+                        "licensing";
+                    gap: 13px;
+                }
+                #services.ip-suite .ip-card { min-height: 0; padding: 22px; }
+                #services.ip-suite .ip-card__head { min-height: 0; }
+                #services.ip-suite .ip-service-item--expansion .ip-card { min-height: 0; padding: 25px 22px; }
+                #services.ip-suite .ip-service-item--expansion .ip-card__head { flex-direction: row; }
+                #services.ip-suite .ip-service-item--expansion .ip-card__icon { width: 55px; height: 55px; flex-basis: 55px; }
+                #services.ip-suite .ip-service-item--expansion .ip-card__title { font-size: 20px; }
+                #services.ip-suite .ip-service-belt {
+                    grid-template-columns: minmax(0, 1fr);
+                    gap: 15px;
+                    margin-top: 14px;
+                    padding: 22px;
+                }
+                #services.ip-suite .ip-service-belt .ip-card__desc {
+                    padding: 13px 0 0;
+                    border-top: 1px solid var(--gem-line);
+                    border-left: 0;
+                }
+                #services.ip-suite .ip-service-belt .ip-card__list {
+                    grid-column: auto;
+                    grid-template-columns: minmax(0, 1fr);
+                }
+            }
 
-          @media (prefers-reduced-motion: reduce) {
-              #services.ip-suite .ip-card,
-              #services.ip-suite .ip-card::before,
-              #services.ip-suite .ip-card__icon,
-              #services.ip-suite .ip-service-belt { transition: none !important; }
-          }
-      </style>
+            @media (prefers-reduced-motion: reduce) {
+                #services.ip-suite .ip-card,
+                #services.ip-suite .ip-card::before,
+                #services.ip-suite .ip-card__icon,
+                #services.ip-suite .ip-service-belt { transition: none !important; }
+            }
+        </style>
         <canvas class="constellation-left-top"></canvas>
 
         <div class="container position-relative" style="z-index:2;">
             <div class="ip-suite__head text-center" data-aos="fade-down" data-aos-delay="80">
-                <h2 class="ip-title">Core Private Wealth & Family Office Services</h2>
-                <p class="ip-sub">An integrated suite of legal entity management solutions designed for international businesses and holding operations.</p>
+                <h2 class="ip-title">Merger & Acquisition Support Services</h2>
+                <p class="ip-sub">Coordinated corporate support across transaction structuring, due diligence administration, approvals, entity changes and post-completion integration.</p>
             </div>
 
             <div class="ip-services-grid">
@@ -1203,7 +1203,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     <article class="ip-card" itemscope itemtype="https://schema.org/Service">
                         <div class="ip-card__head">
                             <h3 class="ip-card__title" itemprop="name">Transaction Structuring Coordination</h3>
-                            <img src="<?= $img ?>/company-corporation.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                            <img src="<?= $img ?>/transaction-structuring.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
                         </div>
                         <span class="ip-card__divider"></span>
                         <p class="ip-card__desc" itemprop="description">
@@ -1221,7 +1221,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     <article class="ip-card" itemscope itemtype="https://schema.org/Service">
                         <div class="ip-card__head">
                             <h3 class="ip-card__title" itemprop="name">Due Diligence Support</h3>
-                            <img src="<?= $img ?>/global-business.svg" alt="" class="ip-card__icon" width="76" height="76" loading="lazy" decoding="async">
+                            <img src="<?= $img ?>/due-diligence.svg" alt="" class="ip-card__icon" width="76" height="76" loading="lazy" decoding="async">
                         </div>
                         <span class="ip-card__divider"></span>
                         <p class="ip-card__desc" itemprop="description">
@@ -1239,7 +1239,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     <article class="ip-card" itemscope itemtype="https://schema.org/Service">
                         <div class="ip-card__head">
                             <h3 class="ip-card__title" itemprop="name">Corporate Approvals & Governance</h3>
-                            <img src="<?= $img ?>/registered.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                            <img src="<?= $img ?>/corporate-approvals-governance.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
                         </div>
                         <span class="ip-card__divider"></span>
                         <p class="ip-card__desc" itemprop="description">
@@ -1257,7 +1257,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     <article class="ip-card" itemscope itemtype="https://schema.org/Service">
                         <div class="ip-card__head">
                             <h3 class="ip-card__title" itemprop="name">Entity Formation & Acquisition Setup</h3>
-                            <img src="<?= $img ?>/corporate-sacratrail.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                            <img src="<?= $img ?>/entity-acquisition-setup.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
                         </div>
                         <span class="ip-card__divider"></span>
                         <p class="ip-card__desc" itemprop="description">
@@ -1275,7 +1275,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     <article class="ip-card" itemscope itemtype="https://schema.org/Service">
                         <div class="ip-card__head">
                             <h3 class="ip-card__title" itemprop="name">Regulatory Filing Coordination</h3>
-                            <img src="<?= $img ?>/annual-compliance.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                            <img src="<?= $img ?>/regulatory-filing-coordination.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
                         </div>
                         <span class="ip-card__divider"></span>
                         <p class="ip-card__desc" itemprop="description">
@@ -1293,7 +1293,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     <article class="ip-card" itemscope itemtype="https://schema.org/Service">
                         <div class="ip-card__head">
                             <h3 class="ip-card__title" itemprop="name">Post-Transaction Integration</h3>
-                            <img src="<?= $img ?>/entity-governance.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                            <img src="<?= $img ?>/post-transaction-integration.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
                         </div>
                         <span class="ip-card__divider"></span>
                         <p class="ip-card__desc" itemprop="description">
@@ -1311,7 +1311,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     <article class="ip-card" itemscope itemtype="https://schema.org/Service">
                         <div class="ip-card__head">
                             <h3 class="ip-card__title" itemprop="name">Merger Integration Coordination</h3>
-                            <img src="<?= $img ?>/record-management.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                            <img src="<?= $img ?>/merger-integration.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
                         </div>
                         <span class="ip-card__divider"></span>
                         <p class="ip-card__desc" itemprop="description">
@@ -1329,7 +1329,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     <article class="ip-card" itemscope itemtype="https://schema.org/Service">
                         <div class="ip-card__head">
                             <h3 class="ip-card__title" itemprop="name">Carve-Out & Divestiture Support</h3>
-                            <img src="<?= $img ?>/contract_1.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                            <img src="<?= $img ?>/carve-out-divestiture.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
                         </div>
                         <span class="ip-card__divider"></span>
                         <p class="ip-card__desc" itemprop="description">
@@ -1347,7 +1347,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
             <!-- Final service intentionally displayed as a wide horizontal belt. -->
             <article class="ip-service-belt" itemscope itemtype="https://schema.org/Service" data-aos="fade-up" data-aos-delay="100">
                 <div class="ip-service-belt__identity">
-                    <img src="<?= $img ?>/compliance-monitoring.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                    <img src="<?= $img ?>/post-completion-entity-changes.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
                     <h3 class="ip-card__title" itemprop="name">Post-Completion Entity Changes</h3>
                 </div>
                 <p class="ip-card__desc" itemprop="description">
@@ -1492,27 +1492,13 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
 
         <canvas class="constellation-right-top"></canvas>
         <div class="csp-container">
-            <h2 id="why-csp-heading" class="csp-heading">Why choose Devotion Global CSP ?</h2>
+            <h2 id="why-csp-heading" class="csp-heading">Why Choose Devotion Global CSP?</h2>
 
             <div class="csp-grid">
                 <!-- 1. Coordinated cross-border support -->
                 <div class="csp-item">
                     <div class="csp-icon" aria-hidden="true">
-                        <svg viewBox="0 0 48 48">
-                            <circle cx="24" cy="24" r="6"></circle>
-                            <circle cx="24" cy="8" r="3"></circle>
-                            <circle cx="38" cy="16" r="3"></circle>
-                            <circle cx="38" cy="32" r="3"></circle>
-                            <circle cx="24" cy="40" r="3"></circle>
-                            <circle cx="10" cy="32" r="3"></circle>
-                            <circle cx="10" cy="16" r="3"></circle>
-                            <line x1="24" y1="11" x2="24" y2="18"></line>
-                            <line x1="35.4" y1="17.5" x2="29.2" y2="21"></line>
-                            <line x1="35.4" y1="30.5" x2="29.2" y2="27"></line>
-                            <line x1="24" y1="37" x2="24" y2="30"></line>
-                            <line x1="12.6" y1="30.5" x2="18.8" y2="27"></line>
-                            <line x1="12.6" y1="17.5" x2="18.8" y2="21"></line>
-                        </svg>
+                        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M7 24h34M24 7c5 5 7 11 7 17s-2 12-7 17m0-34c-5 5-7 11-7 17s2 12 7 17"/><circle cx="11" cy="15" r="2"/><circle cx="37" cy="32" r="2"/><path d="m13 16 6 5m11 7 5 3"/></svg>
                     </div>
                     <h3 class="csp-item-title">Coordinated cross-border support</h3>
                     <p class="csp-item-desc">
@@ -1523,18 +1509,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                 <!-- 2. Clear transaction administration -->
                 <div class="csp-item">
                     <div class="csp-icon" aria-hidden="true">
-                        <svg viewBox="0 0 48 48">
-                            <rect x="11" y="11" width="26" height="26" rx="2"></rect>
-                            <circle cx="11" cy="11" r="3.5" fill="#ffffff"></circle>
-                            <circle cx="37" cy="11" r="3.5" fill="#ffffff"></circle>
-                            <circle cx="37" cy="37" r="3.5" fill="#ffffff"></circle>
-                            <circle cx="11" cy="37" r="3.5" fill="#ffffff"></circle>
-                            <circle cx="24" cy="24" r="3.5" fill="#ffffff"></circle>
-                            <line x1="24" y1="11" x2="24" y2="20.5"></line>
-                            <line x1="24" y1="27.5" x2="24" y2="37"></line>
-                            <line x1="11" y1="24" x2="20.5" y2="24"></line>
-                            <line x1="27.5" y1="24" x2="37" y2="24"></line>
-                        </svg>
+                        <svg viewBox="0 0 48 48"><rect x="11" y="8" width="25" height="32" rx="3"/><path d="M18 17h12m-12 7h8m-8 7h6"/><circle cx="35" cy="34" r="8"/><path d="M35 29v5l3 2"/></svg>
                     </div>
                     <h3 class="csp-item-title">Clear transaction administration</h3>
                     <p class="csp-item-desc">
@@ -1545,13 +1520,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                 <!-- 3. Local expertise, global reach -->
                 <div class="csp-item">
                     <div class="csp-icon" aria-hidden="true">
-                        <svg viewBox="0 0 48 48">
-                            <path d="M8 14L18 10L30 15L40 11V35L30 39L18 34L8 38V14Z"></path>
-                            <line x1="18" y1="10" x2="18" y2="34"></line>
-                            <line x1="30" y1="15" x2="30" y2="39"></line>
-                            <path d="M24 27C24 27 19.5 21.5 19.5 18C19.5 15.5 21.5 13.5 24 13.5C26.5 13.5 28.5 15.5 28.5 18C28.5 21.5 24 27 24 27Z" fill="#ffffff"></path>
-                            <circle cx="24" cy="18" r="1.5"></circle>
-                        </svg>
+                        <svg viewBox="0 0 48 48"><path d="M8 12 19 8l11 5 10-4v27l-10 4-11-5-11 4V12Z"/><path d="M19 8v27m11-22v27"/><path d="M30 23s-6-7-6-11a6 6 0 1 1 12 0c0 4-6 11-6 11Z"/><circle cx="30" cy="12" r="2"/></svg>
                     </div>
                     <h3 class="csp-item-title">Local expertise, global reach</h3>
                     <p class="csp-item-desc">
@@ -1562,15 +1531,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                 <!-- 4. Support through each stage -->
                 <div class="csp-item">
                     <div class="csp-icon" aria-hidden="true">
-                        <svg viewBox="0 0 48 48">
-                            <rect x="8" y="10" width="32" height="28" rx="3"></rect>
-                            <line x1="8" y1="16" x2="40" y2="16"></line>
-                            <circle cx="13" cy="13" r="1" fill="currentColor"></circle>
-                            <circle cx="17" cy="13" r="1" fill="currentColor"></circle>
-                            <circle cx="21" cy="13" r="1" fill="currentColor"></circle>
-                            <circle cx="24" cy="23" r="3"></circle>
-                            <path d="M18.5 31C18.5 28.2 21 26.5 24 26.5C27 26.5 29.5 28.2 29.5 31"></path>
-                        </svg>
+                        <svg viewBox="0 0 48 48"><path d="M8 36h32M11 31l9-9 7 5 11-14"/><circle cx="11" cy="31" r="3"/><circle cx="20" cy="22" r="3"/><circle cx="27" cy="27" r="3"/><circle cx="38" cy="13" r="3"/><path d="m33 13 5-5 5 5"/></svg>
                     </div>
                     <h3 class="csp-item-title">Support through each stage</h3>
                     <p class="csp-item-desc">
@@ -1581,12 +1542,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                 <!-- 5. One point of accountability -->
                 <div class="csp-item">
                     <div class="csp-icon" aria-hidden="true">
-                        <svg viewBox="0 0 48 48">
-                            <ellipse cx="24" cy="24" rx="15" ry="6.5" transform="rotate(-35 24 24)"></ellipse>
-                            <ellipse cx="24" cy="24" rx="15" ry="6.5" transform="rotate(35 24 24)"></ellipse>
-                            <circle cx="24" cy="21.5" r="2.8"></circle>
-                            <path d="M19.5 28.5C19.5 26.3 21.5 24.8 24 24.8C26.5 24.8 28.5 26.3 28.5 28.5"></path>
-                        </svg>
+                        <svg viewBox="0 0 48 48"><circle cx="23" cy="15" r="7"/><path d="M9 39c1-9 6-14 14-14s13 5 14 14"/><circle cx="36" cy="34" r="9"/><path d="m32 34 3 3 5-6"/></svg>
                     </div>
                     <h3 class="csp-item-title">One point of accountability</h3>
                     <p class="csp-item-desc">
@@ -1594,18 +1550,12 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     </p>
                 </div>
 
-                <!-- 6. Flexible to transaction needs -->
+                <!-- 6. Flexible transaction support -->
                 <div class="csp-item">
                     <div class="csp-icon" aria-hidden="true">
-                        <svg viewBox="0 0 48 48">
-                            <path d="M9 12H31C32.7 12 34 13.3 34 15V25C34 26.7 32.7 28 31 28H17L11 33V28H9C7.3 28 6 26.7 6 25V15C6 13.3 7.3 12 9 12Z"></path>
-                            <path d="M17 20H39C40.7 20 42 21.3 42 23V33C42 34.7 40.7 36 39 36H37V41L31 36H17"></path>
-                            <circle cx="15" cy="20" r="1.2" fill="currentColor"></circle>
-                            <circle cx="20" cy="20" r="1.2" fill="currentColor"></circle>
-                            <circle cx="25" cy="20" r="1.2" fill="currentColor"></circle>
-                        </svg>
+                        <svg viewBox="0 0 48 48"><path d="M9 14h30M9 24h30M9 34h30"/><circle cx="20" cy="14" r="4" fill="#fff"/><circle cx="31" cy="24" r="4" fill="#fff"/><circle cx="17" cy="34" r="4" fill="#fff"/><path d="M24 10v8m3 2v8m-6 2v8"/></svg>
                     </div>
-                    <h3 class="csp-item-title">Flexible to transaction needs</h3>
+                    <h3 class="csp-item-title">Flexible transaction support</h3>
                     <p class="csp-item-desc">
                       Shape support around your deal structure, timetable, and jurisdictional footprint.
                     </p>
@@ -1613,6 +1563,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
             </div>
         </div>
     </section>
+
     
     <!-- 4. TRUST & KEY METRICS BELT SECTION (Gold Banner) -->
     <section class="sec-stats-belt" aria-labelledby="stats-title">
