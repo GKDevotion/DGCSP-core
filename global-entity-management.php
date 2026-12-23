@@ -1736,21 +1736,31 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
     <!-- 5. PROCESS WORKFLOW (Section AOS: fade-right) -->
     <section class="gem-process-section position-relative overflow-hidden py-5" id="how-it-works">
         <style>
-            .ec-card{position:relative;height:100%;max-width:300px;margin:auto;padding-top:14px;display:flex;flex-direction:column;transition:translate .3s}
+            /* soft colour glows behind the cards give the glass something to blur */
+            .ec-row{position:relative;isolation:isolate}
+            .ec-row::before{
+                content:"";position:absolute;inset:-30px 0;z-index:-1;pointer-events:none;
+                /* background:
+                radial-gradient(circle at 12% 35%,rgba(151,99,168,.3),transparent 14%),
+                radial-gradient(circle at 38% 75%,rgba(240,95,59,.3),transparent 14%),
+                radial-gradient(circle at 63% 30%,rgba(8,157,203,.3),transparent 14%),
+                radial-gradient(circle at 88% 70%,rgba(108,169,64,.3),transparent 14%) */
+            }
+            .ec-card{position:relative;height:100%;max-width:300px;margin:auto;display:flex;flex-direction:column;transition:translate .3s}
             .ec-card:hover{translate:0 -8px}
-            .ec-icon{position:relative;z-index:2;width:92px;height:92px;margin:0 auto -54px;border-radius:50%;background:var(--dark);color:#fff;
-            border:4px solid #fff;box-shadow:0 0 0 7px var(--dark);display:flex;align-items:center;justify-content:center;font-size:2.3rem}
+            .ec-icon{position:relative;z-index:2;width:88px;height:88px;margin:0 auto -48px;border-radius:50%;color:var(--main);
+            background:rgba(255,255,255,.85);border:2px solid #fff;box-shadow:0 8px 24px rgba(20,24,32,.1),0 0 0 6px rgba(255,255,255,.45);
+            display:flex;align-items:center;justify-content:center;font-size:2.2rem}
             .ec-icon i{transition:scale .3s}
             .ec-card:hover .ec-icon i{scale:1.18}
-            .ec-body{flex:1;display:flex;flex-direction:column;color:#fff;background:var(--main);border-radius:14px 14px 0 0;overflow:hidden;
-            clip-path:polygon(0 0,100% 0,100% calc(100% - 24px),50% 100%,0 calc(100% - 24px))}
-            .ec-body h3{min-height:126px;margin:0;padding:66px 16px 8px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:1.08rem;font-weight:700;line-height:1.3}
-            .ec-num{position:relative;height:64px;display:flex;align-items:center;padding-left:20px;font-size:1.25rem;font-weight:800}
-            .ec-num::before,.ec-num::after{content:"";position:absolute;inset:0}
-            .ec-num::before{background:var(--light);clip-path:polygon(0 0,100% 55%,0 100%)}
-            .ec-num::after{background:var(--light);clip-path:polygon(0 100%,100% 55%,100% 100%)}
-            .ec-num span{position:relative;z-index:1}
-            .ec-body p{flex:1;margin:0;padding:14px 18px 46px;background:var(--light);text-align:center;font-size:.9rem;line-height:1.55}
+            .ec-body{flex:1;display:flex;flex-direction:column;text-align:center;border-radius:18px 18px 0 0;border-top:4px solid var(--main);
+            background:linear-gradient(160deg,rgba(255,255,255,.75),rgba(255,255,255,.4));-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+            clip-path:polygon(0 0,100% 0,100% calc(100% - 50px),50% 100%,0 calc(100% - 50px))}
+            .ec-body h3{min-height:126px;margin:0;padding:62px 16px 8px;display:flex;align-items:center;justify-content:center;font-size:1.08rem;font-weight:700;line-height:1.3;color:#141820}
+            .ec-num{position:relative;height:56px;display:flex;align-items:center;padding-left:20px;font-size:1.25rem;font-weight:800;color:var(--main);text-align:left}
+            .ec-num::before{content:"";position:absolute;inset:0;background:var(--main);opacity:.14;clip-path:polygon(0 0,100% 55%,0 100%)}
+            .ec-num span{position:relative}
+            .ec-body p{flex:1;margin:0;padding:14px 18px 50px;font-size:.9rem;line-height:1.6;color:#4a5261}
 
             /* Animation: cards rise, then icons pop */
             .ec-row.js .ec-wrap{opacity:0;translate:0 50px;transition:.7s cubic-bezier(.22,1,.36,1) var(--d)}
@@ -1772,9 +1782,9 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
                     <div class="ec-card" style="--dark:#4f2d5c;--main:#70407f;--light:#9862a8">
                         <div class="ec-icon" aria-hidden="true"><i class="bi bi-search"></i></div>
                         <div class="ec-body">
-                            <h3 class="text-white">Discovery & Audit</h3>
+                            <h3>Discovery &amp; Audit</h3>
                             <div class="ec-num"><span>01</span></div>
-                            <p>We review your global entities, assessing current legal status, active filingsand compliance standing.</p>
+                            <p>We review your global entities, assessing current legal status, active filings, and compliance standing.</p>
                         </div>
                     </div>
                 </div>
@@ -1782,9 +1792,9 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
                     <div class="ec-card" style="--dark:#8c2108;--main:#d2330f;--light:#f05f3b">
                         <div class="ec-icon" aria-hidden="true"><i class="bi bi-database-check"></i></div>
                         <div class="ec-body">
-                            <h3 class="text-white">Centralized Onboarding</h3>
+                            <h3>Centralized Onboarding</h3>
                             <div class="ec-num"><span>02</span></div>
-                            <p>Migrate all legal records, key renewal datesand ownership structures into a single organized structure.</p>
+                            <p>Migrate all legal records, key renewal dates, and ownership structures into a single organized structure.</p>
                         </div>
                     </div>
                 </div>
@@ -1792,7 +1802,7 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
                     <div class="ec-card" style="--dark:#04506b;--main:#05769d;--light:#089dcb">
                         <div class="ec-icon" aria-hidden="true"><i class="bi bi-globe2"></i></div>
                         <div class="ec-body">
-                            <h3 class="text-white">Local Execution</h3>
+                            <h3>Local Execution</h3>
                             <div class="ec-num"><span>03</span></div>
                             <p>Deploy dedicated local corporate secretarial experts to manage filings and handle regulatory updates.</p>
                         </div>
@@ -1802,25 +1812,26 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
                     <div class="ec-card" style="--dark:#365222;--main:#507e32;--light:#6ca940">
                         <div class="ec-icon" aria-hidden="true"><i class="bi bi-shield-check"></i></div>
                         <div class="ec-body">
-                            <h3 class="text-white">Continuous Oversight</h3>
+                            <h3>Continuous Oversight</h3>
                             <div class="ec-num"><span>04</span></div>
-                            <p>Proactive renewal tracking, regular health checksand complete oversight across all active jurisdictions.</p>
+                            <p>Proactive renewal tracking, regular health checks, and complete oversight across all active jurisdictions.</p>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
         <script>
-            (() => {
-                const row = document.querySelector('.ec-row');
-                if (!row || !('IntersectionObserver' in window)) return;
-                row.classList.add('js');
-                new IntersectionObserver(([e], o) => {
-                    if (e.isIntersecting) { row.classList.add('in'); o.disconnect(); }
-                }, { threshold: .15 }).observe(row);
-            })();
+        (() => {
+            const row = document.querySelector('.ec-row');
+            if (!row || !('IntersectionObserver' in window)) return;
+            row.classList.add('js');
+            new IntersectionObserver(([e], o) => {
+                if (e.isIntersecting) { row.classList.add('in'); o.disconnect(); }
+            }, { threshold: .15 }).observe(row);
+        })();
         </script>
     </section>
+
 
 
 
