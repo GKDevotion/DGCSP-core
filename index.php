@@ -42,7 +42,7 @@ include ROOT_PATH . '/elements/map-animate.php';
                     <!-- Description Block -->
                     <div class="col-12 col-md-7 col-lg-6 text-center text-md-start ps-md-4">
                         <p class="services-strip-text mb-0 fw-normal">
-                            Our experts are here to help you explore options, answer questions, and guide you to the perfect solution for your business.
+                            Our experts are here to help you explore options, answer questionsand guide you to the perfect solution for your business.
                         </p>
                     </div>
 
@@ -339,7 +339,7 @@ include ROOT_PATH . '/elements/map-animate.php';
                     </h1>
                     
                     <p class="section-desc">
-                        We make registering a new company effortless and fast. Our Singapore & regional expert support team guides you through every step of incorporation, licensing, and compliance with top-rated efficiency.
+                        We make registering a new company effortless and fast. Our Singapore & regional expert support team guides you through every step of incorporation, licensingand compliance with top-rated efficiency.
                     </p>
                 </div>
                 
@@ -349,7 +349,7 @@ include ROOT_PATH . '/elements/map-animate.php';
                         <div class="tile-content max-w-md">
                             <h3 class="fw-semibold fs-3 mb-2">Global Entity Management</h3>
                             <p class="text-black-50 small mb-0 lh-sm w-75 mt-4">
-                                Our experts are here to help you explore options, answer questions, and guide you to the perfect solution for your business.
+                                Our experts are here to help you explore options, answer questionsand guide you to the perfect solution for your business.
                             </p>
                         </div>
                         <div class="tile-content pt-4">
@@ -749,7 +749,7 @@ include ROOT_PATH . '/elements/map-animate.php';
                             Jurisdictions
                         </h2>
                         <p class="jurisdiction-description mb-0">
-                            Navigate global business with confidence through trusted jurisdictions tailored to your goals. We help you choose the right location for company formation, licensing, taxation, compliance, and international expansion, ensuring a secure and efficient business setup.
+                            Navigate global business with confidence through trusted jurisdictions tailored to your goals. We help you choose the right location for company formation, licensing, taxation, complianceand international expansion, ensuring a secure and efficient business setup.
                         </p>
                     </div>
 
@@ -1021,7 +1021,7 @@ include ROOT_PATH . '/elements/map-animate.php';
             </div>
             <div class="col-lg-5 col-xl-4 ms-auto" data-aos="fade-up" data-aos-delay="100">
             <p class="section-desc mb-0">
-                A company is only useful if it can receive money, issue invoices, hold required licences, and meet filing deadlines. We establish these pillars before incorporation.
+                A company is only useful if it can receive money, issue invoices, hold required licencesand meet filing deadlines. We establish these pillars before incorporation.
             </p>
             </div>
         </div>
@@ -1044,7 +1044,7 @@ include ROOT_PATH . '/elements/map-animate.php';
                     <span class="tag-pill"><i class="fa-solid fa-shield-halved"></i> Independent KYC Decision</span>
                 </div>
                 <p class="card-text">
-                    We help prepare ownership, authority, source-of-funds, and business evidence. The banking or fintech provider renders its independent approval decision.
+                    We help prepare ownership, authority, source-of-fundsand business evidence. The banking or fintech provider renders its independent approval decision.
                 </p>
                 </div>
                 
@@ -1116,7 +1116,7 @@ include ROOT_PATH . '/elements/map-animate.php';
                     <span class="tag-pill"><i class="fa-solid fa-clock"></i> Recurring Annual Deadlines</span>
                 </div>
                 <p class="card-text">
-                    Your company maintains legal compliance even when revenue is minimal. Keep local infrastructure, records, regulatory filings, and renewals active.
+                    Your company maintains legal compliance even when revenue is minimal. Keep local infrastructure, records, regulatory filingsand renewals active.
                 </p>
                 </div>
 
@@ -1157,7 +1157,7 @@ include ROOT_PATH . '/elements/map-animate.php';
                         OffShore Jurisdictions
                     </h2>
                     <p class="offshore-subtitle text-secondary">
-                        Navigate global business with confidence through trusted jurisdictions tailored to your goals. We help you choose the right location for company formation, licensing, taxation, compliance, and international expansion, ensuring a secure and efficient business setup.
+                        Navigate global business with confidence through trusted jurisdictions tailored to your goals. We help you choose the right location for company formation, licensing, taxation, complianceand international expansion, ensuring a secure and efficient business setup.
                     </p>
                 </div>
             </div>
@@ -1595,7 +1595,7 @@ include ROOT_PATH . '/elements/map-animate.php';
                     </svg>
                 </div>
 
-                <!-- RIGHT COLUMN: Title, Subtitle, and Interactive Chevron Links -->
+                <!-- RIGHT COLUMN: Title, Subtitleand Interactive Chevron Links -->
                 <div class="col-12 col-lg-6 ps-lg-5">
                     
                     <h2 class="licensing-title">Licensing</h2>
@@ -1802,7 +1802,7 @@ include ROOT_PATH . '/elements/map-animate.php';
 
                         <div class="diff-card diff-card--due" data-aos="zoom-in" data-aos-delay="400">
                             <h3><span class="diff-count" data-to="99.99" data-dec="2" data-suffix="%">99,99%</span> Due diligence</h3>
-                            <p>Strict due diligence procedures to provide business standards that are legal, safe, and transparent</p>
+                            <p>Strict due diligence procedures to provide business standards that are legal, safeand transparent</p>
                         </div>
 
                         <div class="diff-card diff-card--conf" data-aos="zoom-in" data-aos-delay="550">
@@ -2453,7 +2453,7 @@ include ROOT_PATH . '/elements/map-animate.php';
                             <h6 class="fw-bold text-dark mb-0 fs-5">Moin Shaikh</h6>
                             <p class="text-secondary small mb-3">India</p>
                             <p class="text-muted small lh-base mb-4">
-                            Highly recommend global entity setup services. Their team is professional, knowledgeable, and cost-effective compared to other providers offering similar services.
+                            Highly recommend global entity setup services. Their team is professional, knowledgeableand cost-effective compared to other providers offering similar services.
                             </p>
                         </div>
                         <div class="stars text-warning d-flex gap-1 fs-6">
@@ -2497,7 +2497,7 @@ include ROOT_PATH . '/elements/map-animate.php';
                             <h6 class="fw-bold text-dark mb-0 fs-5">Moin Shaikh</h6>
                             <p class="text-secondary small mb-3">India</p>
                             <p class="text-muted small lh-base mb-4">
-                            Highly recommend global entity setup services. Their team is professional, knowledgeable, and cost-effective compared to other providers offering similar services.
+                            Highly recommend global entity setup services. Their team is professional, knowledgeableand cost-effective compared to other providers offering similar services.
                             </p>
                         </div>
                         <div class="stars text-warning d-flex gap-1 fs-6">
@@ -2647,7 +2647,7 @@ include ROOT_PATH . '/elements/map-animate.php';
                     </h1>
                     
                     <p class="section-desc">
-                        We make registering a new company effortless and fast. Our Singapore & regional expert support team guides you through every step of incorporation, licensing, and compliance with top-rated efficiency.
+                        We make registering a new company effortless and fast. Our Singapore & regional expert support team guides you through every step of incorporation, licensingand compliance with top-rated efficiency.
                     </p>
 
                     <!-- Ratings Row -->
@@ -2709,7 +2709,7 @@ include ROOT_PATH . '/elements/map-animate.php';
                                     <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                                     <span class="ms-2 text-success small fw-medium"><i class="fa-solid fa-circle-check"></i> Verified</span>
                                 </div>
-                                <p class="testimonial-text mb-3">"Our advisor was very helpful, super responsive, and got our business bank account setup issue resolved immediately."</p>
+                                <p class="testimonial-text mb-3">"Our advisor was very helpful, super responsiveand got our business bank account setup issue resolved immediately."</p>
                                 <div class="d-flex justify-content-between align-items-center">
                                     <span class="author-name">Rebecca S.</span>
                                     <span class="time-ago">6 hours ago</span>
@@ -2767,7 +2767,7 @@ include ROOT_PATH . '/elements/map-animate.php';
                             <h6 class="fw-bold text-dark mb-0 fs-5">Moin Shaikh</h6>
                             <p class="text-secondary small mb-3">India</p>
                             <p class="text-muted small lh-base mb-4">
-                            Highly recommend global entity setup services. Their team is professional, knowledgeable, and cost-effective compared to other providers offering similar services.
+                            Highly recommend global entity setup services. Their team is professional, knowledgeableand cost-effective compared to other providers offering similar services.
                             </p>
                         </div>
                         <div class="stars text-warning d-flex gap-1 fs-6">
@@ -2811,7 +2811,7 @@ include ROOT_PATH . '/elements/map-animate.php';
                             <h6 class="fw-bold text-dark mb-0 fs-5">Moin Shaikh</h6>
                             <p class="text-secondary small mb-3">India</p>
                             <p class="text-muted small lh-base mb-4">
-                            Highly recommend global entity setup services. Their team is professional, knowledgeable, and cost-effective compared to other providers offering similar services.
+                            Highly recommend global entity setup services. Their team is professional, knowledgeableand cost-effective compared to other providers offering similar services.
                             </p>
                         </div>
                         <div class="stars text-warning d-flex gap-1 fs-6">

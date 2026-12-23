@@ -699,7 +699,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                 <div class="col-lg-6 col-md-8">
                     <div class="gem-div-anim" data-aos="fade-right" data-aos-delay="0">
                         <h1>Your Global Presence,<br><span class="ip-gold">Our Expertise.</span></h1>
-                        <p>Centralize governance, accelerate cross-border expansion, and maintain strict jurisdictional compliance across your international corporate structures.</p>
+                        <p>Centralize governance, accelerate cross-border expansionand maintain strict jurisdictional compliance across your international corporate structures.</p>
                         <a href="#contact" class="ip-btn">Consult an Entity Expert</a>
                     </div>
                 </div>
@@ -754,7 +754,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
         </style>
         <div class="statement-belt-inner">
             <p>
-                Sound corporate decisions rely on clear structures, informed governance, and well-coordinated professional support. Devotion Global CSP helps businesses navigate corporate administration across jurisdictions, keeping key records, responsibilities, and requirements organized.
+                Sound corporate decisions rely on clear structures, informed governanceand well-coordinated professional support. Devotion Global CSP helps businesses navigate corporate administration across jurisdictions, keeping key records, responsibilitiesand requirements organized.
             </p>
         </div>
     </section>
@@ -813,7 +813,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                         <h2 class="ip-title">What Are Corporate Advisory Services?</h2>
                         <span class="ip-line"></span>
                         <p>
-                          Corporate advisory services help businesses manage the structures, governance processes, and administrative requirements that support effective operations and growth. Devotion Global CSP provides corporate administration and coordination, working alongside your appointed legal, tax, and financial advisers to help keep your entities organized and informed.
+                          Corporate advisory services help businesses manage the structures, governance processesand administrative requirements that support effective operations and growth. Devotion Global CSP provides corporate administration and coordination, working alongside your appointed legal, taxand financial advisers to help keep your entities organized and informed.
                         </p>
                     </div>
                 </div>
@@ -1532,7 +1532,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     </div>
                     <h3 class="csp-item-title">Practical, tailored support</h3>
                     <p class="csp-item-desc">
-                      Shape administrative support around your company structure, priorities, and growth plans.
+                      Shape administrative support around your company structure, prioritiesand growth plans.
                     </p>
                 </div>
 
@@ -1543,7 +1543,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     </div>
                     <h3 class="csp-item-title">Support as your business evolves</h3>
                     <p class="csp-item-desc">
-                      Coordinate corporate administration through expansion, restructuring, and ongoing operations.
+                      Coordinate corporate administration through expansion, restructuringand ongoing operations.
                     </p>
                 </div>
 
@@ -1554,7 +1554,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     </div>
                     <h3 class="csp-item-title">One connected service experience</h3>
                     <p class="csp-item-desc">
-                      Bring entity records, filing coordination, and governance administration into a consistent process.
+                      Bring entity records, filing coordinationand governance administration into a consistent process.
                     </p>
                 </div>
             </div>
@@ -1726,49 +1726,132 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
     </section>
 
     <!-- 5. PROCESS WORKFLOW (Section AOS: fade-right) -->
-    <section class="gem-process-section position-relative" id="how-it-works" data-aos="fade-left" data-aos-duration="700">
-        <canvas class="constellation-right-top"></canvas>
-        <div class="container">
-            <div class="section-header text-center" data-aos="fade-down" data-aos-delay="80">
-                <h2 class="ip-title">How We Streamline Your Corporate Advisory</h2>
-                <p class="ip-sub">A simple 4-step framework to consolidate multi-country entity operations and eliminate administrative friction.</p>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+<style>
+.gp-flow{display:grid;grid-template-columns:repeat(4,1fr);padding:0 5%}
+.gp-step{position:relative;display:flex;flex-direction:column;padding:70px 0 65px}
+.gp-bar{position:relative;z-index:3;height:54px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.15rem;color:#fff;background:var(--c);
+  clip-path:polygon(0 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,0 100%,16px 50%);margin-right:-8px}
+.gp-step:nth-child(1){--c:#e36c0a;--d:0s}
+.gp-step:nth-child(2){--c:#2f93b0;--d:1.4s}
+.gp-step:nth-child(3){--c:#8a6fa8;--d:2.8s}
+.gp-step:nth-child(4){--c:#4f8c33;--d:4.2s}
+.gp-step:first-child .gp-bar{margin-left:-22.22%}
+.gp-step:last-child .gp-bar{margin-right:-22.22%}
+.gp-body{padding:28px 18px 0;text-align:center}
+.gp-body h3{font-size:1.05rem;font-weight:700;color:var(--c)}
+.gp-body p{font-size:.9rem;line-height:1.6;color:#5d6574;margin:0}
+
+/* Connector line, behind the arrow belt */
+.gp-line{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:1}
+.gp-line path{fill:none;stroke:var(--c);stroke-width:3;stroke-linecap:round}
+.gp-line polygon{fill:var(--c)}
+
+.gp-hex{position:absolute;left:-36px;bottom:0;width:72px;height:82px;z-index:3;display:flex;align-items:center;justify-content:center;
+  color:#fff;font-size:1.9rem;background:var(--c);
+  clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.gp-step:hover .gp-hex i{transform:scale(1.2)}
+.gp-hex i{transition:transform .3s}
+
+/* Animation */
+.gp-flow.js .gp-bar{opacity:0;translate:-24px 0;transition:.5s ease var(--d)}
+.gp-flow.js .gp-hex{opacity:0;scale:.3;transition:.5s cubic-bezier(.3,1.6,.5,1) var(--d)}
+.gp-flow.js .gp-body{opacity:0;translate:0 16px;transition:.5s ease calc(var(--d) + .3s)}
+.gp-flow.js .gp-line path{stroke-dasharray:1 2;stroke-dashoffset:1.01;transition:stroke-dashoffset 1.4s linear var(--d)}
+.gp-flow.js .gp-line polygon{opacity:0;transition:opacity .3s ease 5.6s}
+.gp-flow.js.in :is(.gp-bar,.gp-body){opacity:1;translate:0 0}
+.gp-flow.js.in .gp-hex{opacity:1;scale:1}
+.gp-flow.js.in .gp-line path{stroke-dashoffset:0}
+.gp-flow.js.in .gp-line polygon{opacity:1}
+
+@media (max-width:991.98px){
+  .gp-flow{grid-template-columns:1fr;gap:32px;padding:0}
+  .gp-step{padding:0;align-items:center}
+  .gp-step .gp-bar{align-self:stretch;margin:0}
+  .gp-line{display:none}
+  .gp-body{padding:18px 8px}
+  .gp-hex{position:static}
+}
+@media (prefers-reduced-motion:reduce){.gp-flow *{transition:none!important}}
+</style>
+
+<section class="gem-process-section position-relative overflow-hidden py-5" id="how-it-works">
+    <canvas class="constellation-right-top"></canvas>
+    <div class="container">
+        <div class="section-header text-center mb-4">
+            <h2 class="ip-title">How We Streamline Your Corporate Advisory</h2>
+            <p class="ip-sub">A simple 4-step framework to consolidate multi-country entity operations and eliminate administrative friction.</p>
+        </div>
+
+        <div class="gp-flow">
+            <div class="gp-step">
+                <svg class="gp-line" aria-hidden="true"></svg>
+                <div class="gp-bar">Step 01</div>
+                <div class="gp-body">
+                    <h3>Understand Your Business</h3>
+                    <p>We learn about your entities, jurisdictions, governance needsand current administrative processes.</p>
+                </div>
+                <div class="gp-hex" aria-hidden="true"><i class="bi bi-people"></i></div>
             </div>
-
-            <div class="process-steps">
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="0">
-                    <div class="step-item">
-                        <div class="step-number">01</div>
-                        <h3>Understand Your Business</h3>
-                        <p>We learn about your entities, jurisdictions, governance needs, and current administrative processes.</p>
-                    </div>
+            <div class="gp-step">
+                <svg class="gp-line" aria-hidden="true"></svg>
+                <div class="gp-bar">Step 02</div>
+                <div class="gp-body">
+                    <h3>Organize the Corporate Framework</h3>
+                    <p>We map records, responsibilities, filing datesand points of contact across your structure.</p>
                 </div>
-
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="100">
-                    <div class="step-item">
-                        <div class="step-number">02</div>
-                        <h3>Organize the Corporate Framework</h3>
-                        <p>We map records, responsibilities, filing dates, and points of contact across your structure.</p>
-                    </div>
+                <div class="gp-hex" aria-hidden="true"><i class="bi bi-person-gear"></i></div>
+            </div>
+            <div class="gp-step">
+                <svg class="gp-line" aria-hidden="true"></svg>
+                <div class="gp-bar">Step 03</div>
+                <div class="gp-body">
+                    <h3>Coordinate Local Requirements</h3>
+                    <p>We work with your appointed advisers and local providers to coordinate agreed corporate actions and filings.</p>
                 </div>
-
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="200">
-                    <div class="step-item">
-                        <div class="step-number">03</div>
-                        <h3>Coordinate Local Requirements</h3>
-                        <p>We work with your appointed advisers and local providers to coordinate agreed corporate actions and filings.</p>
-                    </div>
+                <div class="gp-hex" aria-hidden="true"><i class="bi bi-arrow-left-right"></i></div>
+            </div>
+            <div class="gp-step">
+                <svg class="gp-line" aria-hidden="true"></svg>
+                <div class="gp-bar">Step 04</div>
+                <div class="gp-body">
+                    <h3>Maintain Ongoing Oversight</h3>
+                    <p>We help keep corporate information current and provide continued administrative coordination as your business evolves.</p>
                 </div>
-
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="300">
-                    <div class="step-item">
-                        <div class="step-number">04</div>
-                        <h3>Maintain Ongoing Oversight</h3>
-                        <p>We help keep corporate information current and provide continued administrative coordination as your business evolves.</p>
-                    </div>
-                </div>
+                <div class="gp-hex" aria-hidden="true"><i class="bi bi-bullseye"></i></div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
+
+<script>
+(() => {
+    const flow = document.querySelector('.gp-flow');
+    if (!flow) return;
+
+    // Build each connector segment to fit its column
+    const draw = () => flow.querySelectorAll('.gp-step').forEach((step, i) => {
+        const w = step.clientWidth, top = 21, mid = step.clientHeight - 41, r = 18;
+        let d = `M1 ${mid} H${w + 1}`, arrow = '';
+        if (i % 2 === 0) d = `M1 ${mid} V${top + r} Q1 ${top} ${1 + r} ${top} H${w + 1 - r} Q${w + 1} ${top} ${w + 1} ${top + r} V${mid}`;
+        if (i === 3) {
+            d = `M1 ${mid} H${w - r} Q${w} ${mid} ${w} ${mid - r} V${top + r} Q${w} ${top} ${w + r} ${top} H${w + 30}`;
+            arrow = `<polygon points="${w + 28},${top - 7} ${w + 40},${top} ${w + 28},${top + 7}"/>`;
+        }
+        step.querySelector('.gp-line').innerHTML = `<path pathLength="1" d="${d}"/>${arrow}`;
+    });
+    new ResizeObserver(draw).observe(flow);
+    draw();
+
+    if (!('IntersectionObserver' in window)) return;
+    flow.classList.add('js');
+    new IntersectionObserver(([e], o) => {
+        if (e.isIntersecting) { flow.classList.add('in'); o.disconnect(); }
+    }, { threshold: .2 }).observe(flow);
+})();
+</script>
+
 
     <!-- 6. GLOBAL REACH (Section AOS: fade-left) -->
     <section class="gem-reach-section position-relative" id="global-reach" data-aos="fade-right" data-aos-duration="700">
@@ -1832,7 +1915,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
 
                     <p class="gem-governance-panel__lead"
                       data-aos="fade-up" data-aos-duration="600" data-aos-delay="180">
-                        Corporate governance across jurisdictions requires accurate records, accountable oversight, and attention to local obligations. We help keep the administrative framework clear and coordinated.
+                        Corporate governance across jurisdictions requires accurate records, accountable oversightand attention to local obligations. We help keep the administrative framework clear and coordinated.
                     </p>
 
                     <div class="gem-governance-panel__action d-none"
@@ -1874,7 +1957,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                         <div class="gem-governance-panel__item-copy">
                             <h3>Governance obligations</h3>
                             <p>
-                              Track meetings, resolutions, filing dates, and agreed corporate responsibilities.
+                              Track meetings, resolutions, filing datesand agreed corporate responsibilities.
                             </p>
                         </div>
                         <svg class="gem-governance-panel__icon" viewBox="0 0 48 48" aria-hidden="true">
@@ -2322,7 +2405,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
             <div class="banner-content">
                 <h2 id="bottom-banner-heading">Our Corporate Advisory Services</h2>
                 <p class="mb-2">
-                  Bring corporate records, governance administration, and local coordination together through one connected service.
+                  Bring corporate records, governance administrationand local coordination together through one connected service.
                 </p>
                 <p>
                   Partner with Devotion Global CSP to support clear corporate structures and coordinated administration across your operational territories.

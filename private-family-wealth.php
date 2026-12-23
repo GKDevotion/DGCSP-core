@@ -181,7 +181,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
     --------------------------------------------------------- */
     .gem-page .ip-about {
         padding: 76px 0;
-        background: #fff;
+        background: #f1f2f6;
     }
     .gem-page .ip-about .row { align-items: center; }
     /* .gem-page .ip-about .ip-title { max-width: 570px; } */
@@ -687,7 +687,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
     <header class="ip-hero" data-aos="fade-down" data-aos-duration="700">
         <div class="gem-hero-background" aria-hidden="true">
             <img
-                src="<?= $img ?>/family-wealth-overview.svg?v=<?= FILE_VERSISON ?>"
+                src=""
                 alt=""
                 fetchpriority="high"
                 decoding="async"
@@ -753,8 +753,208 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
         </style>
         <div class="statement-belt-inner">
             <p>
-                Managing private wealth across generations calls for thoughtful coordination, trusted expertise and a clear view of the bigger picture. Devotion Global CSP helps families organize their affairs, support long-term plans and coordinate essential services across key jurisdictions.
+                Devotion Global CSP helps families coordinate their affairs across jurisdictions and support long-term plans.
             </p>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE GLOBAL CSP SECTION (Isolated CSS) -->
+    <section class="sec-why-csp position-relative" aria-labelledby="why-csp-heading">
+        <style>
+          .sec-why-csp {
+              display: block;
+              width: 100%;
+              position: relative;
+              clear: both;
+              isolation: isolate;
+              margin: 0;
+              padding: 90px 0;
+              background-color: #ffffff;
+              font-family: var(--font-family, 'Poppins', sans-serif);
+              color: var(--text-dark, #333333);
+          }
+
+          .sec-why-csp .csp-container {
+              max-width: 1180px;
+              margin: 0 auto;
+              padding: 0 24px;
+              width: 100%;
+          }
+
+          .sec-why-csp .csp-heading {
+              text-align: center;
+              font-size: 2.35rem;
+              font-weight: 500;
+              color: var(--text-dark, #333333);
+              margin-bottom: 64px;
+              letter-spacing: -0.3px;
+          }
+
+          .sec-why-csp .csp-grid {
+              display: grid;
+              grid-template-columns: repeat(3, 1fr);
+              column-gap: 48px;
+              row-gap: 56px;
+          }
+
+          .sec-why-csp .csp-item {
+              text-align: left;
+              transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+          }
+
+          .sec-why-csp .csp-item:hover {
+              transform: translateY(-4px);
+          }
+
+          .sec-why-csp .csp-icon {
+              width: 48px;
+              height: 48px;
+              margin-bottom: 18px;
+              color: #111111;
+              display: flex;
+              align-items: center;
+              justify-content: flex-start;
+              transition: color 0.3s ease, transform 0.3s ease;
+          }
+
+          .sec-why-csp .csp-item:hover .csp-icon {
+              color: var(--gold-primary, #b89655);
+              transform: scale(1.05);
+          }
+
+          .sec-why-csp .csp-icon svg {
+              width: 46px;
+              height: 46px;
+              stroke: currentColor;
+              fill: none;
+              stroke-width: 1.75;
+              stroke-linecap: round;
+              stroke-linejoin: round;
+          }
+
+          .sec-why-csp .csp-item-title {
+              font-size: 1.15rem;
+              font-weight: 500;
+              color: var(--text-dark, #333333);
+              margin-bottom: 12px;
+              line-height: 1.4;
+          }
+
+          .sec-why-csp .csp-item-desc {
+              font-size: 0.92rem;
+              font-weight: 400;
+              color: #777777;
+              line-height: 1.65;
+              margin: 0;
+          }
+
+          /* Tablet Responsive */
+          @media (max-width: 992px) {
+              .sec-why-csp {
+                  padding: 75px 0;
+              }
+              .sec-why-csp .csp-grid {
+                  grid-template-columns: repeat(2, 1fr);
+                  column-gap: 36px;
+                  row-gap: 44px;
+              }
+          }
+
+          /* Mobile Responsive */
+          @media (max-width: 576px) {
+              .sec-why-csp {
+                  padding: 60px 0;
+              }
+              .sec-why-csp .csp-heading {
+                  font-size: 1.85rem;
+                  margin-bottom: 44px;
+              }
+              .sec-why-csp .csp-grid {
+                  grid-template-columns: 1fr;
+                  row-gap: 36px;
+              }
+              .sec-why-csp .csp-item {
+                  text-align: center;
+              }
+              .sec-why-csp .csp-icon {
+                  justify-content: center;
+                  margin-left: auto;
+                  margin-right: auto;
+              }
+          }
+      </style>
+
+        <canvas class="constellation-right-top"></canvas>
+        <div class="csp-container">
+            <h2 id="why-csp-heading" class="csp-heading">Why Choose Devotion Global CSP?</h2>
+
+            <div class="csp-grid">
+                <!-- 1. A coordinated point of contact -->
+                <div class="csp-item">
+                    <div class="csp-icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="5"/><circle cx="24" cy="8" r="3"/><circle cx="38" cy="16" r="3"/><circle cx="38" cy="32" r="3"/><circle cx="24" cy="40" r="3"/><circle cx="10" cy="32" r="3"/><circle cx="10" cy="16" r="3"/><path d="M24 11v8m11.4-1-7 4m7 10-7-4m-4.4 9v-8m-11.4 3 7-4m-7-10 7 4"/></svg>
+                    </div>
+                    <h3 class="csp-item-title">A coordinated point of contact</h3>
+                    <p class="csp-item-desc">
+                      Bring administration and professional advisers together through a dedicated coordination partner.
+                    </p>
+                </div>
+
+                <!-- 2. Cross-border perspective -->
+                <div class="csp-item">
+                    <div class="csp-icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M7 24h34M24 7c5 5 7 11 7 17s-2 12-7 17m0-34c-5 5-7 11-7 17s2 12 7 17M11 14h26M11 34h26"/></svg>
+                    </div>
+                    <h3 class="csp-item-title">Cross-border perspective</h3>
+                    <p class="csp-item-desc">
+                      Support family structures and activities spanning India, the UK, Singapore, Mauritius, the UAEand Hong Kong.
+                    </p>
+                </div>
+
+                <!-- 3. Confidential, organized administration -->
+                <div class="csp-item">
+                    <div class="csp-icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48"><path d="M24 6 39 12v11c0 9-6 15-15 19C15 38 9 32 9 23V12L24 6Z"/><rect x="17" y="21" width="14" height="11" rx="2"/><path d="M20 21v-3a4 4 0 0 1 8 0v3"/></svg>
+                    </div>
+                    <h3 class="csp-item-title">Confidential, organized administration</h3>
+                    <p class="csp-item-desc">
+                      Keep important records and responsibilities organized with careful information handling.
+                    </p>
+                </div>
+
+                <!-- 4. Support shaped around your family -->
+                <div class="csp-item">
+                    <div class="csp-icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48"><path d="m6 22 18-15 18 15M11 20v20h26V20M20 40V28h8v12"/><circle cx="24" cy="17" r="3"/><path d="M18 25c1-3 3-4 6-4s5 1 6 4"/></svg>
+                    </div>
+                    <h3 class="csp-item-title">Support shaped around your family</h3>
+                    <p class="csp-item-desc">
+                      Choose services that reflect your family’s structures, prioritiesand preferred way of working.
+                    </p>
+                </div>
+
+                <!-- 5. Continuity across generations -->
+                <div class="csp-item">
+                    <div class="csp-icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48"><path d="M24 41V19m0 9-10-9m10 14 11-10M24 20l8-8M24 25l-8-8"/><circle cx="24" cy="12" r="5"/><circle cx="12" cy="17" r="4"/><circle cx="36" cy="22" r="4"/><circle cx="14" cy="32" r="4"/><path d="M17 42h14"/></svg>
+                    </div>
+                    <h3 class="csp-item-title">Continuity across generations</h3>
+                    <p class="csp-item-desc">
+                      Build consistent administrative processes that can support changing needs over time.
+                    </p>
+                </div>
+
+                <!-- 6. Connected professional coordination -->
+                <div class="csp-item">
+                    <div class="csp-icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48"><circle cx="13" cy="15" r="5"/><circle cx="35" cy="15" r="5"/><circle cx="24" cy="34" r="5"/><path d="M17 17.5 21 29m10-11.5L27 29M18 15h12M8 27c1-4 3-6 6-6m20 0c3 0 5 2 6 6M19 40c1-4 3-6 5-6s4 2 5 6"/></svg>
+                    </div>
+                    <h3 class="csp-item-title">Connected professional coordination</h3>
+                    <p class="csp-item-desc">
+                      Work more smoothly with your appointed legal, tax, investmentand other professional advisers.
+                    </p>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -830,7 +1030,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                 isolation: isolate;
                 overflow: hidden;
                 padding: clamp(64px, 7vw, 104px) 0;
-                background: #f1f2f6;
+                background: #fff;
             }
 
             #services.ip-suite .ip-constellation {
@@ -1219,7 +1419,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                         </div>
                         <span class="ip-card__divider"></span>
                         <p class="ip-card__desc" itemprop="description">
-                        Coordinate with your appointed legal, tax, and financial advisers to support appropriate ownership and holding structures.
+                        Coordinate with your appointed legal, taxand financial advisers to support appropriate ownership and holding structures.
                         </p>
                         <ul class="ip-card__list">
                             <li>Ownership structure coordination</li>
@@ -1237,7 +1437,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                         </div>
                         <span class="ip-card__divider"></span>
                         <p class="ip-card__desc" itemprop="description">
-                        Help families put clear processes in place to support continuity, communication, and long-term planning.
+                        Help families put clear processes in place to support continuity, communicationand long-term planning.
                         </p>
                         <ul class="ip-card__list">
                             <li>Family governance framework support</li>
@@ -1291,7 +1491,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                         </div>
                         <span class="ip-card__divider"></span>
                         <p class="ip-card__desc" itemprop="description">
-                        Support a clearer view of family structures, responsibilities, and key administrative matters.
+                        Support a clearer view of family structures, responsibilitiesand key administrative matters.
                         </p>
                         <ul class="ip-card__list">
                             <li>Entity and asset information coordination</li>
@@ -1327,7 +1527,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                         </div>
                         <span class="ip-card__divider"></span>
                         <p class="ip-card__desc" itemprop="description">
-                        Help prepare the next generation to understand family structures, responsibilities, and long-term priorities.
+                        Help prepare the next generation to understand family structures, responsibilitiesand long-term priorities.
                         </p>
                         <ul class="ip-card__list">
                             <li>Family education coordination</li>
@@ -1345,7 +1545,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                     <h3 class="ip-card__title" itemprop="name">Family Office Project Coordination</h3>
                 </div>
                 <p class="ip-card__desc" itemprop="description">
-                Keep important family initiatives organized through clear timelines, responsibilities, and communication.
+                Keep important family initiatives organized through clear timelines, responsibilitiesand communication.
                 </p>
                 <ul class="ip-card__list">
                     <li>Project planning and progress tracking</li>
@@ -1355,209 +1555,6 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
             </article>
         </div>
     </section>
-
-    <!-- =========================================
-      WHY CHOOSE GLOBAL CSP SECTION (Isolated CSS)
-      ========================================= -->
-    <section class="sec-why-csp position-relative" aria-labelledby="why-csp-heading">
-        <style>
-          .sec-why-csp {
-              display: block;
-              width: 100%;
-              position: relative;
-              clear: both;
-              isolation: isolate;
-              margin: 0;
-              padding: 90px 0;
-              background-color: #ffffff;
-              font-family: var(--font-family, 'Poppins', sans-serif);
-              color: var(--text-dark, #333333);
-          }
-
-          .sec-why-csp .csp-container {
-              max-width: 1180px;
-              margin: 0 auto;
-              padding: 0 24px;
-              width: 100%;
-          }
-
-          .sec-why-csp .csp-heading {
-              text-align: center;
-              font-size: 2.35rem;
-              font-weight: 500;
-              color: var(--text-dark, #333333);
-              margin-bottom: 64px;
-              letter-spacing: -0.3px;
-          }
-
-          .sec-why-csp .csp-grid {
-              display: grid;
-              grid-template-columns: repeat(3, 1fr);
-              column-gap: 48px;
-              row-gap: 56px;
-          }
-
-          .sec-why-csp .csp-item {
-              text-align: left;
-              transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-          }
-
-          .sec-why-csp .csp-item:hover {
-              transform: translateY(-4px);
-          }
-
-          .sec-why-csp .csp-icon {
-              width: 48px;
-              height: 48px;
-              margin-bottom: 18px;
-              color: #111111;
-              display: flex;
-              align-items: center;
-              justify-content: flex-start;
-              transition: color 0.3s ease, transform 0.3s ease;
-          }
-
-          .sec-why-csp .csp-item:hover .csp-icon {
-              color: var(--gold-primary, #b89655);
-              transform: scale(1.05);
-          }
-
-          .sec-why-csp .csp-icon svg {
-              width: 46px;
-              height: 46px;
-              stroke: currentColor;
-              fill: none;
-              stroke-width: 1.75;
-              stroke-linecap: round;
-              stroke-linejoin: round;
-          }
-
-          .sec-why-csp .csp-item-title {
-              font-size: 1.15rem;
-              font-weight: 500;
-              color: var(--text-dark, #333333);
-              margin-bottom: 12px;
-              line-height: 1.4;
-          }
-
-          .sec-why-csp .csp-item-desc {
-              font-size: 0.92rem;
-              font-weight: 400;
-              color: #777777;
-              line-height: 1.65;
-              margin: 0;
-          }
-
-          /* Tablet Responsive */
-          @media (max-width: 992px) {
-              .sec-why-csp {
-                  padding: 75px 0;
-              }
-              .sec-why-csp .csp-grid {
-                  grid-template-columns: repeat(2, 1fr);
-                  column-gap: 36px;
-                  row-gap: 44px;
-              }
-          }
-
-          /* Mobile Responsive */
-          @media (max-width: 576px) {
-              .sec-why-csp {
-                  padding: 60px 0;
-              }
-              .sec-why-csp .csp-heading {
-                  font-size: 1.85rem;
-                  margin-bottom: 44px;
-              }
-              .sec-why-csp .csp-grid {
-                  grid-template-columns: 1fr;
-                  row-gap: 36px;
-              }
-              .sec-why-csp .csp-item {
-                  text-align: center;
-              }
-              .sec-why-csp .csp-icon {
-                  justify-content: center;
-                  margin-left: auto;
-                  margin-right: auto;
-              }
-          }
-      </style>
-
-        <canvas class="constellation-right-top"></canvas>
-        <div class="csp-container">
-            <h2 id="why-csp-heading" class="csp-heading">Why Choose Devotion Global CSP?</h2>
-
-            <div class="csp-grid">
-                <!-- 1. A coordinated point of contact -->
-                <div class="csp-item">
-                    <div class="csp-icon" aria-hidden="true">
-                        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="5"/><circle cx="24" cy="8" r="3"/><circle cx="38" cy="16" r="3"/><circle cx="38" cy="32" r="3"/><circle cx="24" cy="40" r="3"/><circle cx="10" cy="32" r="3"/><circle cx="10" cy="16" r="3"/><path d="M24 11v8m11.4-1-7 4m7 10-7-4m-4.4 9v-8m-11.4 3 7-4m-7-10 7 4"/></svg>
-                    </div>
-                    <h3 class="csp-item-title">A coordinated point of contact</h3>
-                    <p class="csp-item-desc">
-                      Bring administration and professional advisers together through a dedicated coordination partner.
-                    </p>
-                </div>
-
-                <!-- 2. Cross-border perspective -->
-                <div class="csp-item">
-                    <div class="csp-icon" aria-hidden="true">
-                        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M7 24h34M24 7c5 5 7 11 7 17s-2 12-7 17m0-34c-5 5-7 11-7 17s2 12 7 17M11 14h26M11 34h26"/></svg>
-                    </div>
-                    <h3 class="csp-item-title">Cross-border perspective</h3>
-                    <p class="csp-item-desc">
-                      Support family structures and activities spanning India, the UK, Singapore, Mauritius, the UAE, and Hong Kong.
-                    </p>
-                </div>
-
-                <!-- 3. Confidential, organized administration -->
-                <div class="csp-item">
-                    <div class="csp-icon" aria-hidden="true">
-                        <svg viewBox="0 0 48 48"><path d="M24 6 39 12v11c0 9-6 15-15 19C15 38 9 32 9 23V12L24 6Z"/><rect x="17" y="21" width="14" height="11" rx="2"/><path d="M20 21v-3a4 4 0 0 1 8 0v3"/></svg>
-                    </div>
-                    <h3 class="csp-item-title">Confidential, organized administration</h3>
-                    <p class="csp-item-desc">
-                      Keep important records and responsibilities organized with careful information handling.
-                    </p>
-                </div>
-
-                <!-- 4. Support shaped around your family -->
-                <div class="csp-item">
-                    <div class="csp-icon" aria-hidden="true">
-                        <svg viewBox="0 0 48 48"><path d="m6 22 18-15 18 15M11 20v20h26V20M20 40V28h8v12"/><circle cx="24" cy="17" r="3"/><path d="M18 25c1-3 3-4 6-4s5 1 6 4"/></svg>
-                    </div>
-                    <h3 class="csp-item-title">Support shaped around your family</h3>
-                    <p class="csp-item-desc">
-                      Choose services that reflect your family’s structures, priorities, and preferred way of working.
-                    </p>
-                </div>
-
-                <!-- 5. Continuity across generations -->
-                <div class="csp-item">
-                    <div class="csp-icon" aria-hidden="true">
-                        <svg viewBox="0 0 48 48"><path d="M24 41V19m0 9-10-9m10 14 11-10M24 20l8-8M24 25l-8-8"/><circle cx="24" cy="12" r="5"/><circle cx="12" cy="17" r="4"/><circle cx="36" cy="22" r="4"/><circle cx="14" cy="32" r="4"/><path d="M17 42h14"/></svg>
-                    </div>
-                    <h3 class="csp-item-title">Continuity across generations</h3>
-                    <p class="csp-item-desc">
-                      Build consistent administrative processes that can support changing needs over time.
-                    </p>
-                </div>
-
-                <!-- 6. Connected professional coordination -->
-                <div class="csp-item">
-                    <div class="csp-icon" aria-hidden="true">
-                        <svg viewBox="0 0 48 48"><circle cx="13" cy="15" r="5"/><circle cx="35" cy="15" r="5"/><circle cx="24" cy="34" r="5"/><path d="M17 17.5 21 29m10-11.5L27 29M18 15h12M8 27c1-4 3-6 6-6m20 0c3 0 5 2 6 6M19 40c1-4 3-6 5-6s4 2 5 6"/></svg>
-                    </div>
-                    <h3 class="csp-item-title">Connected professional coordination</h3>
-                    <p class="csp-item-desc">
-                      Work more smoothly with your appointed legal, tax, investment, and other professional advisers.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
     
     <!-- 4. TRUST & KEY METRICS BELT SECTION (Gold Banner) -->
     <section class="sec-stats-belt" aria-labelledby="stats-title">
@@ -1669,7 +1666,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
             <div class="section-header text-center" data-aos="fade-up" data-aos-delay="80">
                 <h2 class="ip-title">Our Private Wealth & Family Office Capabilities</h2>
                 <p class="ip-sub">
-                  Coordinate the essential administration behind complex family affairs, with flexible support across structures, governance, documentation, and professional relationships.
+                  Coordinate the essential administration behind complex family affairs, with flexible support across structures, governance, documentationand professional relationships.
                 </p>
             </div>
 
@@ -1723,49 +1720,365 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
     </section>
 
     <!-- 5. PROCESS WORKFLOW (Section AOS: fade-right) -->
-    <section class="gem-process-section position-relative" id="how-it-works" data-aos="fade-left" data-aos-duration="700">
-        <canvas class="constellation-right-top"></canvas>
-        <div class="container">
-            <div class="section-header text-center" data-aos="fade-down" data-aos-delay="80">
-                <h2 class="ip-title">How We Streamline Your Family Office</h2>
-                <p class="ip-sub">A simple 4-step framework to consolidate multi-country entity operations and eliminate administrative friction.</p>
+    <section class="gem-process-section position-relative" id="how-it-works">
+    <style>
+        .gem-process-section {
+            --gold: var(--gold-primary, #ab8139);
+            --gold-soft: #c7a25e;
+            --ink: #161a22;
+            --muted: #5e6675;
+            --line: #d4d8df;
+            --surface: #f5f6f8;
+            position: relative;
+            background-color: var(--surface);
+            padding: 88px 0 96px;
+            overflow: hidden;
+        }
+
+        .gem-process-section .constellation-right-top {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 340px;
+            height: 220px;
+            pointer-events: none;
+            opacity: 0.55;
+            z-index: 0;
+        }
+
+        .gem-process-section .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .gem-process-section .section-header {
+            margin: 0 auto 50px;
+        }
+
+        .gem-process-section .ip-title {
+            font-size: clamp(1.85rem, 3vw, 2.45rem);
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            color: var(--ink);
+            margin-bottom: 12px;
+        }
+
+        .gem-process-section .ip-sub {
+            font-size: 1rem;
+            line-height: 1.65;
+            color: var(--muted);
+            margin-bottom: 0;
+        }
+
+        /* Alternating Top / Bottom Stage Track */
+        .gem-stage-track {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            align-items: center;
+            position: relative;
+            padding: 145px 0;
+        }
+
+        .gem-stage-node {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .gem-stage-circle {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            max-width: 200px;
+            border-radius: 50%;
+            background: #ffffff;
+            border: 2px solid var(--stage-accent, var(--gold));
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 12px 28px rgba(22, 26, 34, 0.05);
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .gem-stage-node:hover .gem-stage-circle {
+            transform: translateY(-4px);
+            box-shadow: 0 18px 36px rgba(22, 26, 34, 0.09);
+        }
+
+        .gem-stage-node--1 { --stage-accent: #a68943; }
+        .gem-stage-node--2 { --stage-accent: #8f7745; }
+        .gem-stage-node--3 { --stage-accent: #6c6f66; }
+        .gem-stage-node--4 { --stage-accent: #3d4959; }
+
+        .gem-stage-icon {
+            width: 58px;
+            height: 58px;
+            border-radius: 14px;
+            background: rgba(171, 129, 57, 0.08);
+            color: var(--stage-accent, var(--gold));
+            display: grid;
+            place-items: center;
+        }
+
+        .gem-stage-icon svg {
+            width: 30px;
+            height: 30px;
+        }
+
+        /* Chevron Ribbon Across Equator */
+        .gem-stage-ribbon {
+            position: relative;
+            width: calc(100% + 20px);
+            margin-top: 8px;
+            height: 35px;
+            background: #ffffff;
+            border-top: 2.5px solid var(--stage-accent, var(--gold));
+            border-bottom: 2.5px solid var(--stage-accent, var(--gold));
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 25px;
+            z-index: 3;
+            clip-path: polygon(
+                0 0,
+                calc(100% - 18px) 0,
+                100% 50%,
+                calc(100% - 18px) 100%,
+                0 100%,
+                18px 50%
+            );
+        }
+
+        .gem-stage-node--1 .gem-stage-ribbon {
+            clip-path: polygon(
+                0 0,
+                calc(100% - 18px) 0,
+                100% 50%,
+                calc(100% - 18px) 100%,
+                0 100%
+            );
+            padding-left: 20px;
+        }
+
+        .gem-stage-ribbon-label {
+            font-size: 0.92rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+            color: var(--ink);
+        }
+
+        .gem-stage-ribbon-num {
+            font-size: 1rem;
+            font-weight: 800;
+            color: var(--stage-accent, var(--gold));
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* Callout Copy Above / Below Circle */
+        .gem-stage-copy {
+            position: absolute;
+            left: 50%;
+            width: min(290px, 100%);
+            transform: translateX(-50%);
+            text-align: left;
+            padding: 14px 16px;
+        }
+
+        .gem-stage-node--top .gem-stage-copy {
+            bottom: calc(100% + 26px);
+            border-left: 1.5px solid var(--line);
+            border-top: 1.5px solid var(--line);
+            border-top-left-radius: 22px;
+        }
+
+        .gem-stage-node--top .gem-stage-copy::after {
+            content: "";
+            position: absolute;
+            top: -5px;
+            right: -4px;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--stage-accent, var(--gold));
+        }
+
+        .gem-stage-node--bottom .gem-stage-copy {
+            top: calc(100% + 26px);
+            border-left: 1.5px solid var(--line);
+            border-bottom: 1.5px solid var(--line);
+            border-bottom-left-radius: 22px;
+        }
+
+        .gem-stage-node--bottom .gem-stage-copy::after {
+            content: "";
+            position: absolute;
+            bottom: -5px;
+            right: -4px;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--stage-accent, var(--gold));
+        }
+
+        .gem-stage-copy h3 {
+            font-size: 1.02rem;
+            font-weight: 700;
+            color: var(--ink);
+            margin-bottom: 6px;
+        }
+
+        .gem-stage-copy p {
+            font-size: 0.88rem;
+            line-height: 1.55;
+            color: var(--muted);
+            margin-bottom: 0;
+        }
+
+        /* Responsive Stack */
+        @media (max-width: 991.98px) {
+            .gem-stage-track {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 44px 28px;
+                padding: 12px 0 0;
+            }
+
+            .gem-stage-circle {
+                max-width: 200px;
+            }
+
+            .gem-stage-copy {
+                position: static;
+                transform: none;
+                width: 100%;
+                margin-top: 18px;
+                border: none !important;
+                border-left: 2.5px solid var(--stage-accent, var(--gold)) !important;
+                border-radius: 0 !important;
+                padding: 4px 0 4px 14px;
+            }
+
+            .gem-stage-copy::after {
+                display: none;
+            }
+        }
+
+        @media (max-width: 575.98px) {
+            .gem-process-section {
+                padding: 68px 0 76px;
+            }
+
+            .gem-stage-track {
+                grid-template-columns: 1fr;
+                gap: 36px;
+            }
+
+            .gem-stage-ribbon {
+                width: 100%;
+                clip-path: none;
+                border-radius: 8px;
+                padding: 0 18px;
+            }
+        }
+    </style>
+
+    <canvas class="constellation-right-top" aria-hidden="true"></canvas>
+
+    <div class="container">
+        <div class="section-header text-center" data-aos="fade-up" data-aos-duration="650">
+            <h2 class="ip-title">How We Streamline Your Family Office</h2>
+            <p class="ip-sub">A simple 4-step framework to consolidate multi-country entity operations and eliminate administrative friction.</p>
+        </div>
+
+        <div class="gem-stage-track">
+            <!-- Stage 01 (Callout Above) -->
+            <div class="gem-stage-node gem-stage-node--1 gem-stage-node--top" data-aos="fade-up" data-aos-delay="50" data-aos-duration="650">
+                <div class="gem-stage-copy" data-aos="fade-down" data-aos-delay="140" data-aos-duration="600">
+                    <h3>Understand Your Priorities</h3>
+                    <p>We learn about your family's structures, jurisdictions, current providers and administrative needs.</p>
+                </div>
+
+                <div class="gem-stage-circle">
+                    <div class="gem-stage-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.9.6 1.5 1.5 1.5 2.6h4c0-1.1.6-2 1.5-2.6A6 6 0 0 0 12 3Z"/>
+                        </svg>
+                    </div>
+                    <div class="gem-stage-ribbon">
+                        <span class="gem-stage-ribbon-label">Stage</span>
+                        <span class="gem-stage-ribbon-num">01</span>
+                    </div>
+                </div>
             </div>
 
-            <div class="process-steps">
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="0">
-                    <div class="step-item">
-                        <div class="step-number">01</div>
-                        <h3>Understand Your Priorities</h3>
-                        <p>We learn about your family's structures, jurisdictions, current providers and administrative needs.</p>
+            <!-- Stage 02 (Callout Below) -->
+            <div class="gem-stage-node gem-stage-node--2 gem-stage-node--bottom" data-aos="fade-up" data-aos-delay="150" data-aos-duration="650">
+                <div class="gem-stage-circle">
+                    <div class="gem-stage-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <circle cx="12" cy="12" r="3"/>
+                            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/>
+                        </svg>
+                    </div>
+                    <div class="gem-stage-ribbon">
+                        <span class="gem-stage-ribbon-label">Stage</span>
+                        <span class="gem-stage-ribbon-num">02</span>
                     </div>
                 </div>
 
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="100">
-                    <div class="step-item">
-                        <div class="step-number">02</div>
-                        <h3>Organize the Framework</h3>
-                        <p>We map responsibilities, records, key dates, and points of contact into a clear working structure.</p>
+                <div class="gem-stage-copy" data-aos="fade-up" data-aos-delay="240" data-aos-duration="600">
+                    <h3>Organize the Framework</h3>
+                    <p>We map responsibilities, records, key datesand points of contact into a clear working structure.</p>
+                </div>
+            </div>
+
+            <!-- Stage 03 (Callout Above) -->
+            <div class="gem-stage-node gem-stage-node--3 gem-stage-node--top" data-aos="fade-up" data-aos-delay="250" data-aos-duration="650">
+                <div class="gem-stage-copy" data-aos="fade-down" data-aos-delay="340" data-aos-duration="600">
+                    <h3>Coordinate the Support</h3>
+                    <p>We work with your appointed advisers and service providers to keep agreed administrative tasks moving.</p>
+                </div>
+
+                <div class="gem-stage-circle">
+                    <div class="gem-stage-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <div class="gem-stage-ribbon">
+                        <span class="gem-stage-ribbon-label">Stage</span>
+                        <span class="gem-stage-ribbon-num">03</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stage 04 (Callout Below) -->
+            <div class="gem-stage-node gem-stage-node--4 gem-stage-node--bottom" data-aos="fade-up" data-aos-delay="350" data-aos-duration="650">
+                <div class="gem-stage-circle">
+                    <div class="gem-stage-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path d="M21 12a9 9 0 1 1-2.64-6.36"/>
+                            <path d="M21 3v6h-6"/>
+                            <circle cx="12" cy="12" r="2.5"/>
+                        </svg>
+                    </div>
+                    <div class="gem-stage-ribbon">
+                        <span class="gem-stage-ribbon-label">Stage</span>
+                        <span class="gem-stage-ribbon-num">04</span>
                     </div>
                 </div>
 
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="200">
-                    <div class="step-item">
-                        <div class="step-number">03</div>
-                        <h3>Coordinate the Support</h3>
-                        <p>We work with your appointed advisers and service providers to keep agreed administrative tasks moving.</p>
-                    </div>
-                </div>
-
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="300">
-                    <div class="step-item">
-                        <div class="step-number">04</div>
-                        <h3>Maintain Ongoing Oversight</h3>
-                        <p>We help keep records current, track upcoming requirements, and adapt coordination as your needs evolve.</p>
-                    </div>
+                <div class="gem-stage-copy" data-aos="fade-up" data-aos-delay="440" data-aos-duration="600">
+                    <h3>Maintain Ongoing Oversight</h3>
+                    <p>We help keep records current, track upcoming requirementsand adapt coordination as your needs evolve.</p>
                 </div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
     <!-- 6. GLOBAL REACH (Section AOS: fade-left) -->
     <section class="gem-reach-section position-relative" id="global-reach" data-aos="fade-right" data-aos-duration="700">
@@ -1829,7 +2142,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
 
                     <p class="gem-governance-panel__lead"
                       data-aos="fade-up" data-aos-duration="600" data-aos-delay="180">
-                        Managing family wealth across jurisdictions takes more than coordinating assets. It calls for clear records, thoughtful oversight, and consistent attention to family priorities and local obligations.
+                        Managing family wealth across jurisdictions takes more than coordinating assets. It calls for clear records, thoughtful oversightand consistent attention to family priorities and local obligations.
                     </p>
 
                     <div class="gem-governance-panel__action d-none"
@@ -1856,7 +2169,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                         <div class="gem-governance-panel__item-copy">
                             <h3>Family records</h3>
                             <p>
-                              Keep important family, entity, and governance documents organized and accessible to the right people.
+                              Keep important family, entityand governance documents organized and accessible to the right people.
                             </p>
                         </div>
                         <svg class="gem-governance-panel__icon" viewBox="0 0 48 48" aria-hidden="true">
@@ -1871,7 +2184,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                         <div class="gem-governance-panel__item-copy">
                             <h3>Key dates and responsibilities</h3>
                             <p>
-                              Track important reviews, meetings, reporting dates, and agreed responsibilities across family structures.
+                              Track important reviews, meetings, reporting datesand agreed responsibilities across family structures.
                             </p>
                         </div>
                         <svg class="gem-governance-panel__icon" viewBox="0 0 48 48" aria-hidden="true">
@@ -1886,7 +2199,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                         <div class="gem-governance-panel__item-copy">
                             <h3>Family governance</h3>
                             <p>
-                              Coordinate governance processes that support informed decisions, continuity, and alignment across generations.
+                              Coordinate governance processes that support informed decisions, continuityand alignment across generations.
                             </p>
                         </div>
                         <svg class="gem-governance-panel__icon" viewBox="0 0 48 48" aria-hidden="true">
@@ -2322,7 +2635,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                   Bring the moving parts of family office administration together with coordinated support shaped around your needs.
                 </p>
                 <p>
-                  Partner with Devotion Global CSP to organize family structures, coordinate trusted professional advisers, and support continuity across generations.
+                  Partner with Devotion Global CSP to organize family structures, coordinate trusted professional advisersand support continuity across generations.
                 </p>
                 <a href="#contact" class="btn-pill">Speak with a Private Wealth Advisor</a>
             </div>

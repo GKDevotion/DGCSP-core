@@ -14,7 +14,7 @@ include ROOT_PATH . '/elements/header.php';
           "name": "Healy Consultants Group DMCC",
           "url": "https://www.healyconsultants.com/",
           "logo": "https://placehold.co/300x100/ab8139/ffffff?text=Healy+Consultants",
-          "description": "Global corporate services firm specializing in Dubai company setup, trade licensing, UAE national sponsorship, banking solutions, and visa services.",
+          "description": "Global corporate services firm specializing in Dubai company setup, trade licensing, UAE national sponsorship, banking solutionsand visa services.",
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Dubai",
@@ -28,7 +28,7 @@ include ROOT_PATH . '/elements/header.php';
           "@id": "https://www.healyconsultants.com/dubai-company-setup/#webpage",
           "url": "https://www.healyconsultants.com/dubai-company-setup/",
           "name": "Dubai Company Setup & Business Incorporation Guide",
-          "description": "Complete breakdown of advantages, steps, free zones, mainland LLC, offshore entities, costs, and compliance for setting up a company in Dubai, UAE.",
+          "description": "Complete breakdown of advantages, steps, free zones, mainland LLC, offshore entities, costsand compliance for setting up a company in Dubai, UAE.",
           "isPartOf": {
             "@id": "https://www.healyconsultants.com/#website"
           }
@@ -41,7 +41,7 @@ include ROOT_PATH . '/elements/header.php';
               "name": "Can a foreign company have 100% foreign ownership in Dubai Mainland?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, 100% foreign-owned Dubai mainland LLCs can be registered without a local partner or registered agent for most commercial, trading, and industrial activities following recent UAE legal reforms."
+                "text": "Yes, 100% foreign-owned Dubai mainland LLCs can be registered without a local partner or registered agent for most commercial, tradingand industrial activities following recent UAE legal reforms."
               }
             },
             {
@@ -458,7 +458,7 @@ include ROOT_PATH . '/elements/header.php';
                     <span class="hero-badge"><i class="fa-solid fa-award me-1"></i> 10+ Years UAE Incorporation Expertise</span>
                     <h1 class="display-5 fw-bold mb-3 text-white">Doing Business in Dubai</h1>
                     <p class="lead mb-4 text-light">
-                        For over a decade, <strong>Healy Consultants Group</strong> has been providing established international companies with comprehensive <strong>i)</strong> company setup services in Dubai, <strong>ii)</strong> trade licensing services, <strong>iii)</strong> UAE national sponsorship (where required), <strong>iv)</strong> corporate bank account solutions, <strong>v)</strong> employment visa consultation, <strong>vi)</strong> payroll services, and <strong>vii)</strong> office space solutions.
+                        For over a decade, <strong>Healy Consultants Group</strong> has been providing established international companies with comprehensive <strong>i)</strong> company setup services in Dubai, <strong>ii)</strong> trade licensing services, <strong>iii)</strong> UAE national sponsorship (where required), <strong>iv)</strong> corporate bank account solutions, <strong>v)</strong> employment visa consultation, <strong>vi)</strong> payroll servicesand <strong>vii)</strong> office space solutions.
                     </p>
                     <div class="d-flex flex-wrap gap-3">
                         <a href="#calculator" class="btn btn-gold btn-lg"><i class="fa-solid fa-calculator me-2"></i>Estimate Setup Cost</a>
@@ -605,7 +605,7 @@ include ROOT_PATH . '/elements/header.php';
                                 <div class="badge bg-gold-light text-gold p-2 me-3 rounded-circle" style="width:36px; height:36px;"><i class="fa-solid fa-scale-balanced"></i></div>
                                 <div>
                                     <strong>Business-Friendly Ecosystem</strong>
-                                    <p class="text-muted small mb-0">Liberal business laws and instant access to Middle East, African, and Asian markets.</p>
+                                    <p class="text-muted small mb-0">Liberal business laws and instant access to Middle East, Africanand Asian markets.</p>
                                 </div>
                             </li>
                             <li class="d-flex mb-3">
@@ -647,13 +647,13 @@ include ROOT_PATH . '/elements/header.php';
                         </div>
                         <ul class="pro-list">
                             <li>
-                                <strong>Over 20 Specialized Free Zones:</strong> Tailored hubs for manufacturing, logistics, media, IT, healthcare, and commodities (e.g., DMCC).
+                                <strong>Over 20 Specialized Free Zones:</strong> Tailored hubs for manufacturing, logistics, media, IT, healthcareand commodities (e.g., DMCC).
                             </li>
                             <li>
                                 <strong>DIFC Financial Leadership:</strong> Premier financial hub in MEA; first in Middle East to launch tailored peer-to-peer and crowdfunding regulations.
                             </li>
                             <li>
-                                <strong>Global Logistics Hub:</strong> Unmatched freight and shipping infrastructure connecting Europe, Asia, and Africa.
+                                <strong>Global Logistics Hub:</strong> Unmatched freight and shipping infrastructure connecting Europe, Asiaand Africa.
                             </li>
                             <li>
                                 <strong>Thriving Trading Ecosystem:</strong> Favourable trade finance facilities and global trade agreements.
@@ -683,7 +683,7 @@ include ROOT_PATH . '/elements/header.php';
                                 <strong>Blocked Foreign Branch Guarantee:</strong> Foreign branches must deposit an AED 50,000 (US$13,650) bank guarantee blocked until entity liquidation.
                             </li>
                             <li>
-                                <strong>Strict Regulatory Compliance:</strong> Penalties apply for failing to meet Economic Substance Rules (ESR), AML, and VAT filing requirements.
+                                <strong>Strict Regulatory Compliance:</strong> Penalties apply for failing to meet Economic Substance Rules (ESR), AMLand VAT filing requirements.
                             </li>
                             <li>
                                 <strong>Free Zone Trading Restrictions:</strong> Restricted from directly trading in Mainland UAE without an agent or DED NOC.
@@ -744,7 +744,7 @@ include ROOT_PATH . '/elements/header.php';
                         <div class="step-item">
                             <div class="step-node">3</div>
                             <h5 class="fw-bold">Document Drafting & Verification</h5>
-                            <p class="text-muted small">Prepare Memorandum of Association (MOA), passport copies, business plan, and board resolutions.</p>
+                            <p class="text-muted small">Prepare Memorandum of Association (MOA), passport copies, business planand board resolutions.</p>
                         </div>
                         <div class="step-item">
                             <div class="step-node">4</div>
@@ -766,7 +766,7 @@ include ROOT_PATH . '/elements/header.php';
                         </p>
                         <ul class="list-unstyled">
                             <li class="mb-2"><i class="fa-solid fa-check-circle text-gold me-2"></i> <strong>Expert Legal Guidance:</strong> Tailored incorporation strategies.</li>
-                            <li class="mb-2"><i class="fa-solid fa-check-circle text-gold me-2"></i> <strong>End-to-End Processing:</strong> Complete handling of licensing, legal translation, and visas.</li>
+                            <li class="mb-2"><i class="fa-solid fa-check-circle text-gold me-2"></i> <strong>End-to-End Processing:</strong> Complete handling of licensing, legal translationand visas.</li>
                             <li class="mb-2"><i class="fa-solid fa-check-circle text-gold me-2"></i> <strong>Corporate Banking Assistance:</strong> Introduction to top UAE & international banks.</li>
                             <li class="mb-2"><i class="fa-solid fa-check-circle text-gold me-2"></i> <strong>Time & Cost Savings:</strong> Minimizing administrative delays and unbudgeted expenses.</li>
                         </ul>
@@ -782,7 +782,7 @@ include ROOT_PATH . '/elements/header.php';
         <div class="container">
             <div class="section-title-wrap" data-aos="fade-up">
                 <h2 class="section-title">Dubai Free Zones Comparison & Directory</h2>
-                <p class="section-subtitle">Compare tax benefits, foreign ownership, and sector specialization across top Dubai Free Zones</p>
+                <p class="section-subtitle">Compare tax benefits, foreign ownershipand sector specialization across top Dubai Free Zones</p>
             </div>
 
             <!-- Free Zone Filter Controls -->
@@ -853,7 +853,7 @@ include ROOT_PATH . '/elements/header.php';
                 <div class="col-lg-4">
                     <div class="custom-card">
                         <h5 class="fw-bold text-gold"><i class="fa-solid fa-gem me-2"></i>DMCC Spotlight</h5>
-                        <p class="small text-muted">Voted Global Free Zone of the Year multiple times. Ideal for trading companies, commodities, and modern tech firms.</p>
+                        <p class="small text-muted">Voted Global Free Zone of the Year multiple times. Ideal for trading companies, commoditiesand modern tech firms.</p>
                         <ul class="small text-muted ps-3 mb-0">
                             <li>Physical office / flexi-desk required</li>
                             <li>Annual audit required</li>
@@ -864,7 +864,7 @@ include ROOT_PATH . '/elements/header.php';
                 <div class="col-lg-4">
                     <div class="custom-card">
                         <h5 class="fw-bold text-gold"><i class="fa-solid fa-ship me-2"></i>JAFZA Spotlight</h5>
-                        <p class="small text-muted">Directly connected to Jebel Ali Port. Designed for large-scale manufacturing, international distribution, and warehousing.</p>
+                        <p class="small text-muted">Directly connected to Jebel Ali Port. Designed for large-scale manufacturing, international distributionand warehousing.</p>
                         <ul class="small text-muted ps-3 mb-0">
                             <li>Land plots & customized warehouses</li>
                             <li>Direct sea-air freight link</li>
@@ -875,7 +875,7 @@ include ROOT_PATH . '/elements/header.php';
                 <div class="col-lg-4">
                     <div class="custom-card">
                         <h5 class="fw-bold text-gold"><i class="fa-solid fa-plane-departure me-2"></i>DAFZA Spotlight</h5>
-                        <p class="small text-muted">Adjoins Dubai International Airport. Premium infrastructure for high-value cargo, pharma, and rapid air transport.</p>
+                        <p class="small text-muted">Adjoins Dubai International Airport. Premium infrastructure for high-value cargo, pharmaand rapid air transport.</p>
                         <ul class="small text-muted ps-3 mb-0">
                             <li>Rapid customs clearance</li>
                             <li>Dedicated cold storage facilities</li>
@@ -908,11 +908,11 @@ include ROOT_PATH . '/elements/header.php';
                         </div>
                         <div class="mb-3">
                             <h6><i class="fa-solid fa-check text-success me-2"></i> 100% Foreign Ownership</h6>
-                            <p class="small text-muted mb-0">Foreign corporations can maintain total ownership across commercial, trading, IT, and industrial categories.</p>
+                            <p class="small text-muted mb-0">Foreign corporations can maintain total ownership across commercial, trading, ITand industrial categories.</p>
                         </div>
                         <div>
                             <h6><i class="fa-solid fa-check text-success me-2"></i> Diverse License Types</h6>
-                            <p class="small text-muted mb-0">Options include Limited Liability Company (LLC), Branch Office of a Foreign Company, and Representative Office.</p>
+                            <p class="small text-muted mb-0">Options include Limited Liability Company (LLC), Branch Office of a Foreign Companyand Representative Office.</p>
                         </div>
                     </div>
                 </div>
@@ -967,12 +967,12 @@ include ROOT_PATH . '/elements/header.php';
                     <span class="text-gold fw-bold text-uppercase">Tax-Efficient International Holding</span>
                     <h2 class="mt-2 mb-3">Dubai Offshore Company Formation</h2>
                     <p class="text-muted">
-                        For corporations seeking to establish an offshore company in Dubai, the UAE offers a cost-efficient, tax-exempt structure designed for managing international business activities, holding assets, and managing global intellectual property.
+                        For corporations seeking to establish an offshore company in Dubai, the UAE offers a cost-efficient, tax-exempt structure designed for managing international business activities, holding assetsand managing global intellectual property.
                     </p>
                     <ul class="list-unstyled">
                         <li class="mb-2"><i class="fa-solid fa-shield text-gold me-2"></i> <strong>Asset Protection:</strong> Secure holding mechanism for real estate and corporate shares.</li>
                         <li class="mb-2"><i class="fa-solid fa-user-check text-gold me-2"></i> <strong>Flexible Structure:</strong> Minimum single director and shareholder allowed (any nationality).</li>
-                        <li class="mb-2"><i class="fa-solid fa-globe text-gold me-2"></i> <strong>Key Jurisdictions:</strong> Jebel Ali Free Zone (JAFZA Offshore), RAK ICC, and Ajman Free Zone (AFZ).</li>
+                        <li class="mb-2"><i class="fa-solid fa-globe text-gold me-2"></i> <strong>Key Jurisdictions:</strong> Jebel Ali Free Zone (JAFZA Offshore), RAK ICCand Ajman Free Zone (AFZ).</li>
                     </ul>
                 </div>
                 <div class="col-lg-6" data-aos="fade-left">

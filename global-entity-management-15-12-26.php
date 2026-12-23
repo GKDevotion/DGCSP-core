@@ -30,7 +30,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                 "@id": "https://www.devotioncsp.com/#organization"
             },
             "serviceType": "Corporate Services Provider",
-            "description": "Comprehensive global entity management, multi-jurisdictional incorporation, annual compliance filings, and statutory record governance.",
+            "description": "Comprehensive global entity management, multi-jurisdictional incorporation, annual compliance filingsand statutory record governance.",
             "areaServed": "Global",
             "hasOfferCatalog": {
                 "@type": "OfferCatalog",
@@ -69,7 +69,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                     "name": "What is Global Entity Management?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Global Entity Management is a centralized service provided by Corporate Service Providers (CSPs) to oversee, maintain, and ensure local legal compliance for a multinational enterprise's subsidiaries, branches, and affiliates across different jurisdictions."
+                        "text": "Global Entity Management is a centralized service provided by Corporate Service Providers (CSPs) to oversee, maintainand ensure local legal compliance for a multinational enterprise's subsidiaries, branchesand affiliates across different jurisdictions."
                     }
                 },
                 {
@@ -77,7 +77,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                     "name": "Why do expanding companies need centralized corporate secretarial services?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Centralizing corporate secretarial services prevents compliance blind spots, avoids legal penalties due to missed local deadlines, lowers administrative costs, and provides leadership with a transparent overview of all global subsidiaries."
+                        "text": "Centralizing corporate secretarial services prevents compliance blind spots, avoids legal penalties due to missed local deadlines, lowers administrative costsand provides leadership with a transparent overview of all global subsidiaries."
                     }
                 },
                 {
@@ -85,7 +85,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                     "name": "How does Devotion Global CSP handle multi-jurisdictional filings?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Devotion Global CSP combines local jurisdictional expertise with a single point of administrative control, ensuring every statutory return, tax filing, and license renewal adheres precisely to local legislation."
+                        "text": "Devotion Global CSP combines local jurisdictional expertise with a single point of administrative control, ensuring every statutory return, tax filingand license renewal adheres precisely to local legislation."
                     }
                 },
                 {
@@ -93,7 +93,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                     "name": "Can Devotion Global CSP set up a new entity in another jurisdiction?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Yes. We fast-track local and cross-border entity setup with complete legal incorporation across premier global financial hubs, including entity classification and structuring, statutory registration filings, and operational setup with local tax IDs."
+                        "text": "Yes. We fast-track local and cross-border entity setup with complete legal incorporation across premier global financial hubs, including entity classification and structuring, statutory registration filingsand operational setup with local tax IDs."
                     }
                 },
                 {
@@ -101,7 +101,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                     "name": "Do you provide a registered office address and mail handling?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Yes. Our registered office services fulfill statutory address obligations using official commercial addresses and local mail processing networks, with mail scanning, legal correspondence routing, and statutory representation support."
+                        "text": "Yes. Our registered office services fulfill statutory address obligations using official commercial addresses and local mail processing networks, with mail scanning, legal correspondence routingand statutory representation support."
                     }
                 },
                 {
@@ -109,7 +109,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                     "name": "How do you keep our entities compliant with annual filings and licenses?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "We guarantee on-time submission of mandatory annual returns, financial statements, and regulatory declarations with automated filing deadline alerts, and we acquire, track, and renew specialized business licenses and permits automatically."
+                        "text": "We guarantee on-time submission of mandatory annual returns, financial statementsand regulatory declarations with automated filing deadline alertsand we acquire, trackand renew specialized business licenses and permits automatically."
                     }
                 }
             ]
@@ -134,7 +134,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                         <p class="ip-eyebrow" style="text-transform: uppercase;">Global Entity Services</p>
                         <span class="ip-line ip-line--grow" style="margin: 1rem 0 1.5rem;"></span>
                         <h1>Your Global Presence,<br><span class="ip-gold">Our Expertise.</span></h1>
-                        <p>Centralize governance, accelerate cross-border expansion, and maintain strict jurisdictional compliance across your international corporate structures.</p>
+                        <p>Centralize governance, accelerate cross-border expansionand maintain strict jurisdictional compliance across your international corporate structures.</p>
                         <a href="#contact" class="ip-btn">Consult an Entity Expert</a>
                     </div>
                 </div>
@@ -161,7 +161,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                     <div class="gem-div-anim" data-aos="fade-left" data-aos-delay="160">
                         <h2 class="ip-title">What is Global Entity Management?</h2>
                         <span class="ip-line"></span>
-                        <p><strong>Global Entity Management (GEM)</strong> is a centralized corporate governance framework that ensures a multinational organization's subsidiaries, branches, and legal entities remain fully compliant with regional statutory regulations, annual filings, and corporate secretarial laws worldwide.</p>
+                        <p><strong>Global Entity Management (GEM)</strong> is a centralized corporate governance framework that ensures a multinational organization's subsidiaries, branchesand legal entities remain fully compliant with regional statutory regulations, annual filingsand corporate secretarial laws worldwide.</p>
                     </div>
                 </div>
             </div>
@@ -242,7 +242,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                                 <img src="<?= $img ?>/corporate-sacratrail.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy">
                             </div>
                             <span class="ip-card__divider"></span>
-                            <p class="ip-card__desc" itemprop="description">Maintain accurate statutory minute books, board resolutions, and officer appointment registries.</p>
+                            <p class="ip-card__desc" itemprop="description">Maintain accurate statutory minute books, board resolutionsand officer appointment registries.</p>
                             <ul class="ip-card__list">
                                 <li>Board resolution drafting</li>
                                 <li>Share register &amp; director changes</li>
@@ -260,7 +260,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                                 <img src="<?= $img ?>/annual-compliance.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy">
                             </div>
                             <span class="ip-card__divider"></span>
-                            <p class="ip-card__desc" itemprop="description">Guarantee on-time submission of mandatory annual returns, financial statements, and regulatory declarations.</p>
+                            <p class="ip-card__desc" itemprop="description">Guarantee on-time submission of mandatory annual returns, financial statementsand regulatory declarations.</p>
                             <ul class="ip-card__list">
                                 <li>Automated filing deadline alerts</li>
                                 <li>Annual return submissions</li>
@@ -296,7 +296,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                                 <img src="<?= $img ?>/record-management.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy">
                             </div>
                             <span class="ip-card__divider"></span>
-                            <p class="ip-card__desc" itemprop="description">Centralize ownership structures, certificates, and constitutional documents in secure, audit-ready vaults.</p>
+                            <p class="ip-card__desc" itemprop="description">Centralize ownership structures, certificatesand constitutional documents in secure, audit-ready vaults.</p>
                             <ul class="ip-card__list">
                                 <li>Encrypted document repository</li>
                                 <li>Real-time audit log tracking</li>
@@ -314,7 +314,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                                 <img src="<?= $img ?>/contract_1.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy">
                             </div>
                             <span class="ip-card__divider"></span>
-                            <p class="ip-card__desc" itemprop="description">Acquire, track, and renew specialized industry permits and municipal business licenses automatically.</p>
+                            <p class="ip-card__desc" itemprop="description">Acquire, trackand renew specialized industry permits and municipal business licenses automatically.</p>
                             <ul class="ip-card__list">
                                 <li>Permit acquisition &amp; renewal</li>
                                 <li>Local authority coordination</li>
@@ -351,7 +351,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
             <div class="section-header text-center" data-aos="fade-up" data-aos-delay="80">
                 <span class="ip-pill">Comprehensive Coverage</span>
                 <h2 class="ip-title">Our Global Entity Management Capabilities</h2>
-                <p class="ip-sub">Seamlessly manage corporate compliance, governance, and entity lifecycles across key international jurisdictions.</p>
+                <p class="ip-sub">Seamlessly manage corporate compliance, governanceand entity lifecycles across key international jurisdictions.</p>
             </div>
 
             <div class="solutions-grid">
@@ -361,7 +361,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 7v14M21 7v14M6 10h4M6 14h4M6 18h4M14 10h4M14 14h4M14 18h4M9 3l3-2 3 2"/></svg>
                         </div>
                         <h3>Global Incorporation & Setup</h3>
-                        <p>Rapid setup of subsidiaries, branch offices, and holding companies tailored to local regulatory frameworks.</p>
+                        <p>Rapid setup of subsidiaries, branch officesand holding companies tailored to local regulatory frameworks.</p>
                         <ul class="feature-list">
                             <li>Local entity registration</li>
                             <li>Tax ID & bank account setup support</li>
@@ -414,7 +414,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                     <div class="step-item">
                         <div class="step-number">01</div>
                         <h3>Discovery & Audit</h3>
-                        <p>We review your global entities, assessing current legal status, active filings, and compliance standing.</p>
+                        <p>We review your global entities, assessing current legal status, active filingsand compliance standing.</p>
                     </div>
                 </div>
 
@@ -422,7 +422,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                     <div class="step-item">
                         <div class="step-number">02</div>
                         <h3>Centralized Onboarding</h3>
-                        <p>Migrate all legal records, key renewal dates, and ownership structures into a single organized structure.</p>
+                        <p>Migrate all legal records, key renewal datesand ownership structures into a single organized structure.</p>
                     </div>
                 </div>
 
@@ -438,7 +438,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                     <div class="step-item">
                         <div class="step-number">04</div>
                         <h3>Continuous Oversight</h3>
-                        <p>Proactive renewal tracking, regular health checks, and complete oversight across all active jurisdictions.</p>
+                        <p>Proactive renewal tracking, regular health checksand complete oversight across all active jurisdictions.</p>
                     </div>
                 </div>
             </div>
@@ -459,7 +459,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                     <div class="reach-card">
                         <div class="reach-region">Americas</div>
                         <h3>North & Latin America</h3>
-                        <p>Full support for cross-border operations, entity formations, and ongoing governance compliance across key Western economies.</p>
+                        <p>Full support for cross-border operations, entity formationsand ongoing governance compliance across key Western economies.</p>
                         <ul class="reach-list">
                             <li>United States (Delaware & Multi-State)</li>
                             <li>Cayman Islands & BVI</li>
@@ -485,7 +485,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                     <div class="reach-card">
                         <div class="reach-region">APAC</div>
                         <h3>Asia-Pacific</h3>
-                        <p>Streamline corporate actions, directorship services, and local annual filings throughout rapidly expanding Asian commercial hubs.</p>
+                        <p>Streamline corporate actions, directorship servicesand local annual filings throughout rapidly expanding Asian commercial hubs.</p>
                         <ul class="reach-list">
                             <li>Singapore & Hong Kong</li>
                             <li>Australia & New Zealand</li>
@@ -519,7 +519,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                                 <button class="ip-acc-btn" type="button" aria-expanded="true" aria-controls="ipFaq0" id="ipFaqBtn0">
                                     <span>What is Global Entity Management?</span><span class="ip-acc-icon" aria-hidden="true"></span>
                                 </button>
-                                <div class="ip-acc-panel" id="ipFaq0" role="region" aria-labelledby="ipFaqBtn0"><div><p>Global Entity Management is a centralized service provided by Corporate Service Providers (CSPs) to oversee, maintain, and ensure local legal compliance for a multinational enterprise's subsidiaries, branches, and affiliates across different jurisdictions.</p></div></div>
+                                <div class="ip-acc-panel" id="ipFaq0" role="region" aria-labelledby="ipFaqBtn0"><div><p>Global Entity Management is a centralized service provided by Corporate Service Providers (CSPs) to oversee, maintainand ensure local legal compliance for a multinational enterprise's subsidiaries, branchesand affiliates across different jurisdictions.</p></div></div>
                             </div>
                         </div>
                         <div class="gem-div-anim" data-aos="fade-left" data-aos-delay="80">
@@ -527,7 +527,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                                 <button class="ip-acc-btn" type="button" aria-expanded="false" aria-controls="ipFaq1" id="ipFaqBtn1">
                                     <span>Why do expanding companies need centralized corporate secretarial services?</span><span class="ip-acc-icon" aria-hidden="true"></span>
                                 </button>
-                                <div class="ip-acc-panel" id="ipFaq1" role="region" aria-labelledby="ipFaqBtn1"><div><p>Centralizing corporate secretarial services prevents compliance blind spots, avoids legal penalties due to missed local deadlines, lowers administrative costs, and provides leadership with a transparent overview of all global subsidiaries.</p></div></div>
+                                <div class="ip-acc-panel" id="ipFaq1" role="region" aria-labelledby="ipFaqBtn1"><div><p>Centralizing corporate secretarial services prevents compliance blind spots, avoids legal penalties due to missed local deadlines, lowers administrative costsand provides leadership with a transparent overview of all global subsidiaries.</p></div></div>
                             </div>
                         </div>
                         <div class="gem-div-anim" data-aos="fade-left" data-aos-delay="160">
@@ -535,7 +535,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                                 <button class="ip-acc-btn" type="button" aria-expanded="false" aria-controls="ipFaq2" id="ipFaqBtn2">
                                     <span>How does Devotion Global CSP handle multi-jurisdictional filings?</span><span class="ip-acc-icon" aria-hidden="true"></span>
                                 </button>
-                                <div class="ip-acc-panel" id="ipFaq2" role="region" aria-labelledby="ipFaqBtn2"><div><p>Devotion Global CSP combines local jurisdictional expertise with a single point of administrative control, ensuring every statutory return, tax filing, and license renewal adheres precisely to local legislation.</p></div></div>
+                                <div class="ip-acc-panel" id="ipFaq2" role="region" aria-labelledby="ipFaqBtn2"><div><p>Devotion Global CSP combines local jurisdictional expertise with a single point of administrative control, ensuring every statutory return, tax filingand license renewal adheres precisely to local legislation.</p></div></div>
                             </div>
                         </div>
                         <div class="gem-div-anim" data-aos="fade-left" data-aos-delay="240">
@@ -543,7 +543,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                                 <button class="ip-acc-btn" type="button" aria-expanded="false" aria-controls="ipFaq3" id="ipFaqBtn3">
                                     <span>Can Devotion Global CSP set up a new entity in another jurisdiction?</span><span class="ip-acc-icon" aria-hidden="true"></span>
                                 </button>
-                                <div class="ip-acc-panel" id="ipFaq3" role="region" aria-labelledby="ipFaqBtn3"><div><p>Yes. We fast-track local and cross-border entity setup with complete legal incorporation across premier global financial hubs, including entity classification and structuring, statutory registration filings, and operational setup with local tax IDs.</p></div></div>
+                                <div class="ip-acc-panel" id="ipFaq3" role="region" aria-labelledby="ipFaqBtn3"><div><p>Yes. We fast-track local and cross-border entity setup with complete legal incorporation across premier global financial hubs, including entity classification and structuring, statutory registration filingsand operational setup with local tax IDs.</p></div></div>
                             </div>
                         </div>
                         <div class="gem-div-anim" data-aos="fade-left" data-aos-delay="320">
@@ -551,7 +551,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                                 <button class="ip-acc-btn" type="button" aria-expanded="false" aria-controls="ipFaq4" id="ipFaqBtn4">
                                     <span>Do you provide a registered office address and mail handling?</span><span class="ip-acc-icon" aria-hidden="true"></span>
                                 </button>
-                                <div class="ip-acc-panel" id="ipFaq4" role="region" aria-labelledby="ipFaqBtn4"><div><p>Yes. Our registered office services fulfill statutory address obligations using official commercial addresses and local mail processing networks, with mail scanning, legal correspondence routing, and statutory representation support.</p></div></div>
+                                <div class="ip-acc-panel" id="ipFaq4" role="region" aria-labelledby="ipFaqBtn4"><div><p>Yes. Our registered office services fulfill statutory address obligations using official commercial addresses and local mail processing networks, with mail scanning, legal correspondence routingand statutory representation support.</p></div></div>
                             </div>
                         </div>
                         <div class="gem-div-anim" data-aos="fade-left" data-aos-delay="400">
@@ -559,7 +559,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
                                 <button class="ip-acc-btn" type="button" aria-expanded="false" aria-controls="ipFaq5" id="ipFaqBtn5">
                                     <span>How do you keep our entities compliant with annual filings and licenses?</span><span class="ip-acc-icon" aria-hidden="true"></span>
                                 </button>
-                                <div class="ip-acc-panel" id="ipFaq5" role="region" aria-labelledby="ipFaqBtn5"><div><p>We guarantee on-time submission of mandatory annual returns, financial statements, and regulatory declarations with automated filing deadline alerts, and we acquire, track, and renew specialized business licenses and permits automatically.</p></div></div>
+                                <div class="ip-acc-panel" id="ipFaq5" role="region" aria-labelledby="ipFaqBtn5"><div><p>We guarantee on-time submission of mandatory annual returns, financial statementsand regulatory declarations with automated filing deadline alertsand we acquire, trackand renew specialized business licenses and permits automatically.</p></div></div>
                             </div>
                         </div>
                     </div>

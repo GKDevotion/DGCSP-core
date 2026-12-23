@@ -24,7 +24,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
       "name": "Devotion Global Customer Service Provider",
       "url": "https://www.devotionglobal.com",
       "logo": "https://www.devotionglobal.com/assets/logo.png",
-      "description": "Global BPO and specialized financial customer service provider offering 24/7 private wealth support, family office management, and UHNWI client desks.",
+      "description": "Global BPO and specialized financial customer service provider offering 24/7 private wealth support, family office managementand UHNWI client desks.",
       "contactPoint": {
         "@type": "ContactPoint",
         "contactType": "Private Wealth Concierge",
@@ -39,7 +39,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
       "provider": {
         "@id": "https://www.devotionglobal.com/#organization"
       },
-      "description": "White-glove family office administration, high-net-worth client support, consolidated asset reporting, and discrete transaction handling.",
+      "description": "White-glove family office administration, high-net-worth client support, consolidated asset reportingand discrete transaction handling.",
       "areaServed": "Global",
       "category": "Private Wealth & Family Office Management"
     },
@@ -52,7 +52,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
           "name": "What private wealth and family office services does Devotion Global provide?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Devotion Global provides 24/7 dedicated wealth client desks, consolidated multi-asset performance reporting, trust and estate administration support, cross-border KYC screening, and bespoke concierge services for UHNWIs."
+            "text": "Devotion Global provides 24/7 dedicated wealth client desks, consolidated multi-asset performance reporting, trust and estate administration support, cross-border KYC screeningand bespoke concierge services for UHNWIs."
           }
         },
         {
@@ -60,7 +60,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
           "name": "How does Devotion Global maintain discretion and privacy for Family Offices?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We strictly enforce zero-trust access protocols, SOC 1 & 2 Type II compliance, localized data residency, and dedicated non-disclosure frameworks tailored to high-profile families."
+            "text": "We strictly enforce zero-trust access protocols, SOC 1 & 2 Type II compliance, localized data residencyand dedicated non-disclosure frameworks tailored to high-profile families."
           }
         }
       ]
@@ -576,7 +576,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
         <p class="ip-eyebrow" style="text-transform: uppercase;" data-aos="fade-right">Bespoke Wealth Operations</p>
         <span class="ip-line ip-line--grow" style="margin: 1rem 0 1.5rem;"></span>
         <h1 data-aos="fade-right" data-aos-delay="150">Private Wealth &amp;<br><span class="ip-gold">Family Office Services</span></h1>
-        <p data-aos="fade-right" data-aos-delay="300">Delivering white-glove client support, consolidated asset reporting, and administrative infrastructure tailored exclusively for family offices, wealth managers, and Ultra-HNW families worldwide.</p>
+        <p data-aos="fade-right" data-aos-delay="300">Delivering white-glove client support, consolidated asset reportingand administrative infrastructure tailored exclusively for family offices, wealth managersand Ultra-HNW families worldwide.</p>
         <a href="#contact" class="ip-btn" data-aos="fade-up" data-aos-delay="450">Request Private Consultation</a>
       </div>
     </div>
@@ -632,7 +632,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
           </div>
           <div class="service-card-divider"></div>
           <p class="service-card-desc">
-            Aggregated operational reporting across multi-bank accounts, liquid investments, private equity holdings, real estate, and passion assets.
+            Aggregated operational reporting across multi-bank accounts, liquid investments, private equity holdings, real estateand passion assets.
           </p>
         </div>
       </div>
@@ -648,7 +648,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
           </div>
           <div class="service-card-divider"></div>
           <p class="service-card-desc">
-            Streamlined identity verification, source of wealth (SoW) documentation support, and international regulatory alignment.
+            Streamlined identity verification, source of wealth (SoW) documentation supportand international regulatory alignment.
           </p>
         </div>
       </div>
@@ -664,7 +664,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
           </div>
           <div class="service-card-divider"></div>
           <p class="service-card-desc">
-            Administrative coordination for fiduciary distributions, estate document maintenance, and multi-generational trust communication.
+            Administrative coordination for fiduciary distributions, estate document maintenanceand multi-generational trust communication.
           </p>
         </div>
       </div>
@@ -680,7 +680,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
           </div>
           <div class="service-card-divider"></div>
           <p class="service-card-desc">
-            Personalized technical onboarding and continuous support for private family portals, vault storage, and secure communications.
+            Personalized technical onboarding and continuous support for private family portals, vault storageand secure communications.
           </p>
         </div>
       </div>
@@ -696,7 +696,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
           </div>
           <div class="service-card-divider"></div>
           <p class="service-card-desc">
-            Specialized middle-office execution for capital wire authorizations, bill pay tracking, and discrete administrative requests.
+            Specialized middle-office execution for capital wire authorizations, bill pay trackingand discrete administrative requests.
           </p>
         </div>
       </div>
@@ -716,7 +716,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
           
           <img 
             src="<?= $img ?>/built-4-uncompromised.jpg?v=<?= FILE_VERSISON ?>" 
-            alt="Institutional Safeguards, Multi-Generational Continuity, and Absolute Confidentiality" 
+            alt="Institutional Safeguards, Multi-Generational Continuityand Absolute Confidentiality" 
             class="img-fluid w-100 d-block main-tree-img"
             loading="lazy"
           >
@@ -957,7 +957,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
               <span>How does Devotion Global work alongside our existing Family Office staff?</span><span class="ip-acc-icon" aria-hidden="true"></span>
             </button>
             <div class="ip-acc-panel" id="ipFaq0" role="region" aria-labelledby="ipFaqBtn0">
-              <div><p>We act as an extension of your team, handling 24/7 client desk coverage, routine reporting aggregation, and administrative tasks so your core advisors can focus on strategic wealth preservation.</p></div>
+              <div><p>We act as an extension of your team, handling 24/7 client desk coverage, routine reporting aggregationand administrative tasks so your core advisors can focus on strategic wealth preservation.</p></div>
             </div>
           </div>
           <div class="ip-acc-item" data-aos="fade-left" data-aos-delay="80">

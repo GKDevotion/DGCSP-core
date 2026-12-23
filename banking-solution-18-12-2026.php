@@ -22,7 +22,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           "name": "Devotion Global Banking Solutions",
           "url": "https://www.devotionglobal.com",
           "logo": "https://www.devotionglobal.com/assets/logo.png",
-          "description": "Global financial technology provider offering cloud-native core banking platforms, open banking APIs, and real-time payment solutions.",
+          "description": "Global financial technology provider offering cloud-native core banking platforms, open banking APIsand real-time payment solutions.",
           "contactPoint": {
             "@type": "ContactPoint",
             "contactType": "Banking Solutions Desk",
@@ -37,7 +37,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           "provider": {
             "@id": "https://www.devotionglobal.com/#organization"
           },
-          "description": "High-throughput cloud-native core banking engine with ISO 20022 payment integration, automated AML screening, and real-time ledger accounting.",
+          "description": "High-throughput cloud-native core banking engine with ISO 20022 payment integration, automated AML screeningand real-time ledger accounting.",
           "areaServed": "Global",
           "category": "Core Banking Technology & Financial Infrastructure"
         },
@@ -50,7 +50,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
               "name": "What deployment models are supported by Devotion Global Banking Solutions?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Our banking solutions support multi-cloud SaaS, isolated private cloud, hybrid cloud deployments, and fully managed on-premise infrastructure compliant with local data sovereignty laws."
+                "text": "Our banking solutions support multi-cloud SaaS, isolated private cloud, hybrid cloud deploymentsand fully managed on-premise infrastructure compliant with local data sovereignty laws."
               }
             },
             {
@@ -58,7 +58,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
               "name": "Is the platform compliant with international regulatory standards?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Our banking suite natively supports PCI-DSS Level 1, ISO 27001, SOC 2 Type II, GDPR, PSD2 Open Banking APIs, and ISO 20022 messaging standards."
+                "text": "Yes. Our banking suite natively supports PCI-DSS Level 1, ISO 27001, SOC 2 Type II, GDPR, PSD2 Open Banking APIsand ISO 20022 messaging standards."
               }
             }
           ]
@@ -81,7 +81,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                 <p class="ip-eyebrow" style="text-transform: uppercase;" data-aos="fade-right">Next-Gen FinTech Architecture</p>
                 <span class="ip-line ip-line--grow" style="margin: 1rem 0 1.5rem;"></span>
                 <h1 data-aos="fade-right" data-aos-delay="150">Cloud-Native<br><span class="ip-gold">Core Banking Solutions</span></h1>
-                <p data-aos="fade-right" data-aos-delay="300">Powering commercial banks, retail institutions, and neo-banks with real-time multi-currency ledgers, ISO 20022 payment rails, AI fraud prevention, and open banking APIs.</p>
+                <p data-aos="fade-right" data-aos-delay="300">Powering commercial banks, retail institutionsand neo-banks with real-time multi-currency ledgers, ISO 20022 payment rails, AI fraud preventionand open banking APIs.</p>
                 <a href="#contact" class="ip-btn" data-aos="fade-up" data-aos-delay="450">Book Architecture Consultation</a>
             </div>
         </div>
@@ -279,7 +279,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           </div>
           <div class="cb-card-divider"></div>
           <p class="cb-card-desc">
-            Web and mobile frontend application suites for retail and corporate banking with self-service onboarding, bio-authentication, and transfer hubs.
+            Web and mobile frontend application suites for retail and corporate banking with self-service onboarding, bio-authenticationand transfer hubs.
           </p>
         </div>
       </div>
@@ -295,7 +295,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           </div>
           <div class="cb-card-divider"></div>
           <p class="cb-card-desc">
-            Native integration with SWIFT GPI, FedNow, SEPA Instant, and local clearing houses using standardized, rich-data XML messaging protocols.
+            Native integration with SWIFT GPI, FedNow, SEPA Instantand local clearing houses using standardized, rich-data XML messaging protocols.
           </p>
         </div>
       </div>
@@ -311,7 +311,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           </div>
           <div class="cb-card-divider"></div>
           <p class="cb-card-desc">
-            Machine-learning-driven transaction monitoring, behavioral analytics, and real-time AML sanctions screening to intercept fraudulent activity.
+            Machine-learning-driven transaction monitoring, behavioral analyticsand real-time AML sanctions screening to intercept fraudulent activity.
           </p>
         </div>
       </div>
@@ -327,7 +327,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           </div>
           <div class="cb-card-divider"></div>
           <p class="cb-card-desc">
-            PSD2 and FDX compliant RESTful API platform enabling secure third-party integration, consent management, and Banking-as-a-Service (BaaS).
+            PSD2 and FDX compliant RESTful API platform enabling secure third-party integration, consent managementand Banking-as-a-Service (BaaS).
           </p>
         </div>
       </div>
@@ -343,7 +343,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           </div>
           <div class="cb-card-divider"></div>
           <p class="cb-card-desc">
-            End-to-end loan origination, automated credit scoring engines, collateral management, and real-time treasury liquidity management.
+            End-to-end loan origination, automated credit scoring engines, collateral managementand real-time treasury liquidity management.
           </p>
         </div>
       </div>
@@ -593,7 +593,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
               <span class="mdr-phase-num">01</span>
               <h3 class="mdr-phase-title">Architecture Audit</h3>
               <p class="mdr-phase-desc">
-                Assessment of legacy mainframe systems, data mapping, regulatory requirements, and co-existence planning.
+                Assessment of legacy mainframe systems, data mapping, regulatory requirementsand co-existence planning.
               </p>
             </div>
           </div>
@@ -615,7 +615,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
               <span class="mdr-phase-num">03</span>
               <h3 class="mdr-phase-title">Ledger Migration</h3>
               <p class="mdr-phase-desc">
-                Incremental parallel balance migration, real-time sync verification, and shadow ledger validation run.
+                Incremental parallel balance migration, real-time sync verificationand shadow ledger validation run.
               </p>
             </div>
           </div>
@@ -1190,7 +1190,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     <button class="ip-acc-btn" type="button" aria-expanded="false" aria-controls="ipFaq2" id="ipFaqBtn2">
                         <span>What tools are available for real-time fraud and AML prevention?</span><span class="ip-acc-icon" aria-hidden="true"></span>
                     </button>
-                    <div class="ip-acc-panel" id="ipFaq2" role="region" aria-labelledby="ipFaqBtn2"><div><p>Our core includes an embedded AI event-stream monitor that cross-references all transfers against global sanctions lists, PEP databases, and behavioral anomaly models within sub-15-millisecond execution windows.</p></div></div>
+                    <div class="ip-acc-panel" id="ipFaq2" role="region" aria-labelledby="ipFaqBtn2"><div><p>Our core includes an embedded AI event-stream monitor that cross-references all transfers against global sanctions lists, PEP databasesand behavioral anomaly models within sub-15-millisecond execution windows.</p></div></div>
                 </div>
                 </div>
             </div>

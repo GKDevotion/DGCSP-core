@@ -25,7 +25,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           "name": "Devotion Global Corporate Advisory",
           "url": "https://www.devotionglobal.com",
           "logo": "https://www.devotionglobal.com/assets/logo.png",
-          "description": "Global strategic consulting and business service provider offering executive corporate advisory, board governance, and enterprise transformation.",
+          "description": "Global strategic consulting and business service provider offering executive corporate advisory, board governanceand enterprise transformation.",
           "contactPoint": {
             "@type": "ContactPoint",
             "contactType": "Corporate Advisory Desk",
@@ -40,7 +40,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           "provider": {
             "@id": "https://www.devotionglobal.com/#organization"
           },
-          "description": "Strategic C-suite consulting, board advisory, corporate governance audit, capital optimization, and global market expansion strategy.",
+          "description": "Strategic C-suite consulting, board advisory, corporate governance audit, capital optimizationand global market expansion strategy.",
           "areaServed": "Global",
           "category": "Corporate Strategy & Management Consulting"
         },
@@ -53,7 +53,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
               "name": "What corporate advisory services does Devotion Global offer?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Devotion Global delivers strategic transformation consulting, board governance advising, capital structure optimization, ESG implementation, risk management framework design, and market entry strategies."
+                "text": "Devotion Global delivers strategic transformation consulting, board governance advising, capital structure optimization, ESG implementation, risk management framework designand market entry strategies."
               }
             },
             {
@@ -61,7 +61,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
               "name": "How does Devotion Global work with corporate boards and executive leadership?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We operate as an independent senior advisory partner, providing data-driven strategic insights, governance oversight, crisis management protocols, and executive decision support directly to Boards of Directors and C-suite leadership."
+                "text": "We operate as an independent senior advisory partner, providing data-driven strategic insights, governance oversight, crisis management protocolsand executive decision support directly to Boards of Directors and C-suite leadership."
               }
             }
           ]
@@ -84,7 +84,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                 <p class="ip-eyebrow" style="text-transform: uppercase;" data-aos="fade-right">Strategic Executive Consulting</p>
                 <span class="ip-line ip-line--grow" style="margin: 1rem 0 1.5rem;"></span>
                 <h1 data-aos="fade-right" data-aos-delay="150">Corporate<br><span class="ip-gold">Advisory Services</span></h1>
-                <p data-aos="fade-right" data-aos-delay="300">Empowering boards, executive leadership, and multinational enterprises with strategic transformation, corporate governance frameworks, capital optimization, and global expansion guidance.</p>
+                <p data-aos="fade-right" data-aos-delay="300">Empowering boards, executive leadershipand multinational enterprises with strategic transformation, corporate governance frameworks, capital optimizationand global expansion guidance.</p>
                 <a href="#contact" class="ip-btn" data-aos="fade-up" data-aos-delay="450">Schedule Executive Consultation</a>
             </div>
         </div>
@@ -266,7 +266,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           </div>
           <div class="ca-card-divider"></div>
           <p class="ca-card-desc">
-            Maximizing business valuation through confidential teaser preparation, confidential information memorandum (CIM) creation, and auction process management.
+            Maximizing business valuation through confidential teaser preparation, confidential information memorandum (CIM) creationand auction process management.
           </p>
         </div>
       </div>
@@ -282,7 +282,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           </div>
           <div class="ca-card-divider"></div>
           <p class="ca-card-desc">
-            Business model realignment, operational restructuring, digital transformation roadmaps, and value creation programs for complex organizations.
+            Business model realignment, operational restructuring, digital transformation roadmapsand value creation programs for complex organizations.
           </p>
         </div>
       </div>
@@ -298,7 +298,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           </div>
           <div class="ca-card-divider"></div>
           <p class="ca-card-desc">
-            Advising on optimal debt-to-equity ratios, treasury strategies, liquidity management, credit rating alignment, and corporate refinancing.
+            Advising on optimal debt-to-equity ratios, treasury strategies, liquidity management, credit rating alignmentand corporate refinancing.
           </p>
         </div>
       </div>
@@ -314,7 +314,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           </div>
           <div class="ca-card-divider"></div>
           <p class="ca-card-desc">
-            Designing environmental, social, and governance frameworks, sustainability reporting compliance, and decarbonization transition planning.
+            Designing environmental, socialand governance frameworks, sustainability reporting complianceand decarbonization transition planning.
           </p>
         </div>
       </div>
@@ -330,7 +330,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           </div>
           <div class="ca-card-divider"></div>
           <p class="ca-card-desc">
-            Cross-border market entry strategy, regulatory clearance support, international entity structuring, and foreign market risk assessment.
+            Cross-border market entry strategy, regulatory clearance support, international entity structuringand foreign market risk assessment.
           </p>
         </div>
       </div>
@@ -346,7 +346,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           </div>
           <div class="ca-card-divider"></div>
           <p class="ca-card-desc">
-            Turnaround management, operational crisis response, stakeholder alignment, and financial restructuring in distressed or high-volatility environments.
+            Turnaround management, operational crisis response, stakeholder alignmentand financial restructuring in distressed or high-volatility environments.
           </p>
         </div>
       </div>
@@ -590,7 +590,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
               <span class="sa-phase-num">01</span>
               <h3 class="sa-phase-title">Diagnostic &amp; Audit</h3>
               <p class="sa-phase-desc">
-                Operational audit, governance review, financial baseline benchmarking, and risk mapping.
+                Operational audit, governance review, financial baseline benchmarkingand risk mapping.
               </p>
             </div>
           </div>
@@ -601,7 +601,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
               <span class="sa-phase-num">02</span>
               <h3 class="sa-phase-title">Strategic Design</h3>
               <p class="sa-phase-desc">
-                C-suite strategy alignment, policy drafting, governance framework creation, and KPI setting.
+                C-suite strategy alignment, policy drafting, governance framework creationand KPI setting.
               </p>
             </div>
           </div>
@@ -612,7 +612,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
               <span class="sa-phase-num">03</span>
               <h3 class="sa-phase-title">Execution Guidance</h3>
               <p class="sa-phase-desc">
-                Change management oversight, PMO establishment, capital deployment, and stakeholder communication.
+                Change management oversight, PMO establishment, capital deploymentand stakeholder communication.
               </p>
             </div>
           </div>
@@ -623,7 +623,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
               <span class="sa-phase-num">04</span>
               <h3 class="sa-phase-title">Review &amp; Optimization</h3>
               <p class="sa-phase-desc">
-                Continuous governance monitoring, annual board assessments, and strategic pivot execution.
+                Continuous governance monitoring, annual board assessmentsand strategic pivot execution.
               </p>
             </div>
           </div>
@@ -1074,7 +1074,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
       class="ca-cta-bg-layer" 
       style="background-image: url('<?= $img ?>/corporate-advisory-desk.png?v=<?= FILE_VERSISON ?>');"
       role="img"
-      aria-label="Corporate Advisory Desk, Confidential Executive Consultation, Corporate Strategy, and Strategic Goals"
+      aria-label="Corporate Advisory Desk, Confidential Executive Consultation, Corporate Strategyand Strategic Goals"
     ></div>
 
     <div class="ca-cta-mobile-overlay d-lg-none"></div>
@@ -1185,7 +1185,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     <button class="ip-acc-btn" type="button" aria-expanded="false" aria-controls="ipFaq2" id="ipFaqBtn2">
                         <span>Can Devotion Global assist with corporate crisis response?</span><span class="ip-acc-icon" aria-hidden="true"></span>
                     </button>
-                    <div class="ip-acc-panel" id="ipFaq2" role="region" aria-labelledby="ipFaqBtn2"><div><p>Yes. Our turn-key crisis management team provides rapid-deployment advisory covering liquidity stabilization, regulatory escalation, stakeholder communication, and board-level risk mitigation.</p></div></div>
+                    <div class="ip-acc-panel" id="ipFaq2" role="region" aria-labelledby="ipFaqBtn2"><div><p>Yes. Our turn-key crisis management team provides rapid-deployment advisory covering liquidity stabilization, regulatory escalation, stakeholder communicationand board-level risk mitigation.</p></div></div>
                 </div>
                 </div>
             </div>

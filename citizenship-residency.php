@@ -702,7 +702,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                 <div class="col-lg-6 col-md-8">
                     <div class="gem-div-anim" data-aos="fade-right" data-aos-delay="0">
                         <h1>Your Global Presence,<br><span class="ip-gold">Our Expertise.</span></h1>
-                        <p>Centralize governance, accelerate cross-border expansion, and maintain strict jurisdictional compliance across your international corporate structures.</p>
+                        <p>Centralize governance, accelerate cross-border expansionand maintain strict jurisdictional compliance across your international corporate structures.</p>
                         <a href="#contact" class="ip-btn">Consult an Entity Expert</a>
                     </div>
                 </div>
@@ -757,7 +757,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
         </style>
         <div class="statement-belt-inner">
             <p>
-                Planning an international move or residency application involves personal circumstances, detailed documentation, and requirements that vary by destination. Devotion Global CSP helps coordinate application administration and connect clients with appropriately qualified immigration and tax advisers.
+                Planning an international move or residency application involves personal circumstances, detailed documentationand requirements that vary by destination. Devotion Global CSP helps coordinate application administration and connect clients with appropriately qualified immigration and tax advisers.
             </p>
         </div>
     </section>
@@ -816,7 +816,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                         <h2 class="ip-title">What Are Citizenship & Residency Services?</h2>
                         <span class="ip-line"></span>
                         <p>
-                          Citizenship and residency services help individuals and families understand and organize the administrative steps involved in relocation, residence, or citizenship applications. Devotion Global CSP can assist with document coordination and liaison with relevant professional advisers. Eligibility assessments, immigration advice, and application decisions rest with qualified advisers and the authorities responsible for each program.
+                          Citizenship and residency services help individuals and families understand and organize the administrative steps involved in relocation, residence, or citizenship applications. Devotion Global CSP can assist with document coordination and liaison with relevant professional advisers. Eligibility assessments, immigration adviceand application decisions rest with qualified advisers and the authorities responsible for each program.
                         </p>
                     </div>
                 </div>
@@ -1501,7 +1501,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                     </div>
                     <h3 class="csp-item-title">A coordinated process</h3>
                     <p class="csp-item-desc">
-                      Keep application documents, milestones, and communications organized in one workflow.
+                      Keep application documents, milestonesand communications organized in one workflow.
                     </p>
                 </div>
 
@@ -1512,7 +1512,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                     </div>
                     <h3 class="csp-item-title">Support shaped around your plans</h3>
                     <p class="csp-item-desc">
-                      Coordinate administrative support around your family’s destination, timing, and circumstances.
+                      Coordinate administrative support around your family’s destination, timingand circumstances.
                     </p>
                 </div>
 
@@ -1523,7 +1523,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                     </div>
                     <h3 class="csp-item-title">Professional adviser connections</h3>
                     <p class="csp-item-desc">
-                      Work alongside qualified immigration, legal, and tax advisers for specialist guidance.
+                      Work alongside qualified immigration, legaland tax advisers for specialist guidance.
                     </p>
                 </div>
 
@@ -1556,14 +1556,13 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                     </div>
                     <h3 class="csp-item-title">Clear visibility</h3>
                     <p class="csp-item-desc">
-                      Know which documents, actions, and follow-ups are outstanding at each stage.
+                      Know which documents, actionsand follow-ups are outstanding at each stage.
                     </p>
                 </div>
             </div>
         </div>
     </section>
 
-    
     <!-- 4. TRUST & KEY METRICS BELT SECTION (Gold Banner) -->
     <section class="sec-stats-belt" aria-labelledby="stats-title">
       <style>
@@ -1734,57 +1733,111 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
     </section>
 
     <!-- 5. PROCESS WORKFLOW (Section AOS: fade-right) -->
-    <section class="gem-process-section position-relative" id="how-it-works" data-aos="fade-left" data-aos-duration="700">
-        <canvas class="constellation-right-top"></canvas>
-        <div class="container">
-            <div class="section-header text-center" data-aos="fade-down" data-aos-delay="80">
-                <h2 class="ip-title">How We Streamline Your Citizenship & Residency Support</h2>
-                <p class="ip-sub">A simple 4-step framework to consolidate multi-country entity operations and eliminate administrative friction.</p>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+<style>
+.rs-grid{max-width:920px}
+.rs-item{position:relative;padding:20px 0;height:100%}
+.rs-petal{position:absolute;top:0;bottom:0;width:52%;background:var(--c);border-radius:44px 10px 10px 44px;right:0}
+.rs-card{position:relative;height:100%;margin-right:26px;padding:24px 28px;display:flex;align-items:center;gap:20px;
+  background:#fff;box-shadow:0 8px 30px rgba(20,24,32,.13);border-radius:6px 44px 6px 44px;text-align:right}
+.rs-card h3{font-size:1.05rem;font-weight:700;color:#141820;margin-bottom:6px}
+.rs-card p{font-size:.87rem;line-height:1.55;color:#5d6574;margin:0}
+.rs-card i{font-size:2.8rem;color:#141820;transition:color .3s,transform .3s}
+.rs-item:hover i{color:var(--c);transform:scale(1.12)}
+/* right column mirrors the left */
+.rs-r .rs-petal{right:auto;left:0;border-radius:10px 44px 44px 10px}
+.rs-r .rs-card{margin:0 0 0 26px;flex-direction:row-reverse;text-align:left;border-radius:44px 6px 44px 6px}
+/* bottom row flips the card corners */
+.rs-b.rs-l .rs-card{border-radius:44px 6px 44px 6px}
+.rs-b.rs-r .rs-card{border-radius:6px 44px 6px 44px}
+
+/* Animation: petals grow from the centre, then cards slide out */
+.rs-grid.js .rs-petal{opacity:0;scale:.4;transition:.6s cubic-bezier(.3,1.5,.5,1) var(--d)}
+.rs-grid.js .rs-card{opacity:0;translate:40px 0;transition:opacity .6s ease calc(var(--d) + .25s),translate .6s ease calc(var(--d) + .25s)}
+.rs-grid.js .rs-r .rs-card{translate:-40px 0}
+.rs-grid.js.in .rs-petal{opacity:1;scale:1}
+.rs-grid.js.in .rs-card{opacity:1;translate:0 0}
+
+@media (max-width:767.98px){
+  .rs-item{padding:10px 0}
+  .rs-item .rs-card{margin:0 16px;padding:22px;flex-direction:row-reverse;text-align:left}
+  .rs-item .rs-petal{left:0;right:auto;width:40%}
+}
+@media (prefers-reduced-motion:reduce){.rs-grid *{transition:none!important}}
+</style>
+
+<section class="gem-process-section position-relative overflow-hidden py-5" id="how-it-works">
+    <canvas class="constellation-right-top"></canvas>
+    <div class="container">
+        <div class="section-header text-center mb-4">
+            <h2 class="ip-title">How We Streamline Your Citizenship &amp; Residency Support</h2>
+            <p class="ip-sub">A simple 4-step framework to consolidate multi-country entity operations and eliminate administrative friction.</p>
+        </div>
+
+        <div class="row g-3 mx-auto rs-grid">
+            <div class="col-md-6">
+                <div class="rs-item rs-l" style="--c:#ff9933;--d:0s">
+                    <span class="rs-petal" aria-hidden="true"></span>
+                    <div class="rs-card">
+                        <div class="flex-grow-1">
+                            <h3>Understand Your Plans</h3>
+                            <p>We learn about your destination, timing, family circumstancesand the administrative support you need.</p>
+                        </div>
+                        <i class="bi bi-compass" aria-hidden="true"></i>
+                    </div>
+                </div>
             </div>
-
-            <div class="process-steps">
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="0">
-                    <div class="step-item">
-                        <div class="step-number">01</div>
-                        <h3>Understand Your Plans</h3>
-                        <p>
-                          We learn about your destination, timing, family circumstances, and the administrative support you need.
-                        </p>
+            <div class="col-md-6">
+                <div class="rs-item rs-r" style="--c:#bb7edb;--d:.3s">
+                    <span class="rs-petal" aria-hidden="true"></span>
+                    <div class="rs-card">
+                        <div class="flex-grow-1">
+                            <h3>Organize the Requirements</h3>
+                            <p>We coordinate a document and action checklist with your appointed immigration or legal adviser.</p>
+                        </div>
+                        <i class="bi bi-card-checklist" aria-hidden="true"></i>
                     </div>
                 </div>
-
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="100">
-                    <div class="step-item">
-                        <div class="step-number">02</div>
-                        <h3>Organize the Requirements</h3>
-                        <p>
-                          We coordinate a document and action checklist with your appointed immigration or legal adviser.
-                        </p>
+            </div>
+            <div class="col-md-6">
+                <div class="rs-item rs-l rs-b" style="--c:#ff5757;--d:.6s">
+                    <span class="rs-petal" aria-hidden="true"></span>
+                    <div class="rs-card">
+                        <div class="flex-grow-1">
+                            <h3>Coordinate the Process</h3>
+                            <p>We help manage document collation, communications, appointmentsand agreed follow-ups.</p>
+                        </div>
+                        <i class="bi bi-people" aria-hidden="true"></i>
                     </div>
                 </div>
-
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="200">
-                    <div class="step-item">
-                        <div class="step-number">03</div>
-                        <h3>Coordinate the Process</h3>
-                        <p>
-                          We help manage document collation, communications, appointments, and agreed follow-ups.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="300">
-                    <div class="step-item">
-                        <div class="step-number">04</div>
-                        <h3>Support What Comes Next</h3>
-                        <p>
-                          We help track relevant dates and organize ongoing administration after a decision or relocation.
-                        </p>
+            </div>
+            <div class="col-md-6">
+                <div class="rs-item rs-r rs-b" style="--c:#00c4b8;--d:.9s">
+                    <span class="rs-petal" aria-hidden="true"></span>
+                    <div class="rs-card">
+                        <div class="flex-grow-1">
+                            <h3>Support What Comes Next</h3>
+                            <p>We help track relevant dates and organize ongoing administration after a decision or relocation.</p>
+                        </div>
+                        <i class="bi bi-calendar2-check" aria-hidden="true"></i>
                     </div>
                 </div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
+
+<script>
+(() => {
+    const grid = document.querySelector('.rs-grid');
+    if (!grid || !('IntersectionObserver' in window)) return;
+    grid.classList.add('js');
+    new IntersectionObserver(([e], o) => {
+        if (e.isIntersecting) { grid.classList.add('in'); o.disconnect(); }
+    }, { threshold: .2 }).observe(grid);
+})();
+</script>
 
     <!-- 6. GLOBAL REACH (Section AOS: fade-left) -->
     <section class="gem-reach-section position-relative" id="global-reach" data-aos="fade-right" data-aos-duration="700">
@@ -1848,7 +1901,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
 
                     <p class="gem-governance-panel__lead"
                       data-aos="fade-up" data-aos-duration="600" data-aos-delay="180">
-                        Residency and citizenship processes can involve many records, deadlines, and professional contacts. We help keep application administration organized and follow-up visible.
+                        Residency and citizenship processes can involve many records, deadlinesand professional contacts. We help keep application administration organized and follow-up visible.
                     </p>
 
                     <div class="gem-governance-panel__action d-none"
@@ -1875,7 +1928,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                         <div class="gem-governance-panel__item-copy">
                             <h3>Personal records</h3>
                             <p>
-                              Keep identity, family, and supporting documents organized for adviser review.
+                              Keep identity, familyand supporting documents organized for adviser review.
                             </p>
                         </div>
                         <svg class="gem-governance-panel__icon" viewBox="0 0 48 48" aria-hidden="true">
@@ -1890,7 +1943,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                         <div class="gem-governance-panel__item-copy">
                             <h3>Key dates and requests</h3>
                             <p>
-                              Track appointments, document requests, milestones, and renewal dates.
+                              Track appointments, document requests, milestonesand renewal dates.
                             </p>
                         </div>
                         <svg class="gem-governance-panel__icon" viewBox="0 0 48 48" aria-hidden="true">
@@ -1905,7 +1958,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                         <div class="gem-governance-panel__item-copy">
                             <h3>Adviser coordination</h3>
                             <p>
-                              Coordinate administration with qualified immigration, legal, and tax professionals.
+                              Coordinate administration with qualified immigration, legaland tax professionals.
                             </p>
                         </div>
                         <svg class="gem-governance-panel__icon" viewBox="0 0 48 48" aria-hidden="true">
@@ -2338,7 +2391,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
             <div class="banner-content">
                 <h2 id="bottom-banner-heading">Our Citizenship & Residency Services</h2>
                 <p class="mb-2">
-                  Bring document coordination, application administration, and professional liaison together in a clear process.
+                  Bring document coordination, application administrationand professional liaison together in a clear process.
                 </p>
                 <p>
                   Partner with Devotion Global CSP to organize the administrative details of your international plans and coordinate support across relevant jurisdictions.

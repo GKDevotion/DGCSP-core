@@ -16,7 +16,7 @@ include ROOT_PATH . '/elements/header.php';
         "url": "https://www.healyconsultants.com/",
         "logo": "https://www.healyconsultants.com/wp-content/uploads/2021/04/healy-consultants-logo.png",
         "foundingDate": "2003",
-        "description": "Premier global corporate services firm providing luxury, turnkey company registration, private wealth, corporate banking, and visa solutions."
+        "description": "Premier global corporate services firm providing luxury, turnkey company registration, private wealth, corporate bankingand visa solutions."
       },
       {
         "@type": "Service",
@@ -352,7 +352,7 @@ include ROOT_PATH . '/elements/header.php';
             Incorporate Your <span class="text-gold">Singapore Company</span> With Complete Confidence
           </h1>
           <p class="text-muted fs-6 my-3">
-            Healy Consultants Group delivers high-touch, turnkey Singapore business registration, 100% foreign equity structuring, tier-1 corporate banking, and Employment Pass approvals without travel requirements.
+            Healy Consultants Group delivers high-touch, turnkey Singapore business registration, 100% foreign equity structuring, tier-1 corporate bankingand Employment Pass approvals without travel requirements.
           </p>
 
           <div class="d-flex flex-wrap gap-3 mt-4">
@@ -505,7 +505,7 @@ include ROOT_PATH . '/elements/header.php';
       <div class="text-center max-w-2xl mx-auto mb-4" data-aos="fade-up">
         <span class="badge bg-gold-light text-dark fw-bold px-3 py-2 rounded-pill border border-gold mb-2">Interactive Matrix</span>
         <h2 class="fw-bold">Singapore Entity Explorer 2026</h2>
-        <p class="text-muted">Select an entity type to view specific tax benefits, director requirements, and setup timelines</p>
+        <p class="text-muted">Select an entity type to view specific tax benefits, director requirementsand setup timelines</p>
       </div>
 
       <!-- Segmented Switcher Controls -->
@@ -528,7 +528,7 @@ include ROOT_PATH . '/elements/header.php';
             </div>
             <h3 class="fw-bold text-dark mb-3" id="entityTitle">Private Limited Company (Pte Ltd)</h3>
             <p class="text-muted" id="entityDesc">
-              The standard and most versatile corporate vehicle in Singapore. Offers limited personal liability, tax exemptions for startups, and seamless foreign equity ownership.
+              The standard and most versatile corporate vehicle in Singapore. Offers limited personal liability, tax exemptions for startupsand seamless foreign equity ownership.
             </p>
 
             <div class="row g-3 my-3">
@@ -557,7 +557,7 @@ include ROOT_PATH . '/elements/header.php';
             <div class="p-4 rounded-4" style="background: var(--bg-light); border: 1px dashed var(--gold-primary);">
               <i class="fa-solid fa-building-circle-check text-gold" style="font-size: 3.5rem;"></i>
               <h5 class="fw-bold mt-3 mb-1">Recommended Entity</h5>
-              <p class="small text-muted mb-3">Ideal for startups, SMEs, and foreign expansion holding companies.</p>
+              <p class="small text-muted mb-3">Ideal for startups, SMEsand foreign expansion holding companies.</p>
               <button class="btn btn-gold-luxury w-100" onclick="scrollToSection('estimator')">
                 Select This Entity
               </button>
@@ -623,7 +623,7 @@ include ROOT_PATH . '/elements/header.php';
                 <div>
                   <span class="text-white-50 small">Estimated Total Fee</span>
                   <div class="display-5 fw-bold text-gold my-2" id="estPriceDisplay">S$6,350</div>
-                  <p class="small text-white-50 mb-0">Includes all ACRA filing fees, corporate secretarial registration for year 1, and dedicated account officer.</p>
+                  <p class="small text-white-50 mb-0">Includes all ACRA filing fees, corporate secretarial registration for year 1and dedicated account officer.</p>
                 </div>
 
                 <div class="mt-4">
@@ -896,7 +896,7 @@ include ROOT_PATH . '/elements/header.php';
     const entityData = {
       pteltd: {
         title: "Private Limited Company (Pte Ltd)",
-        desc: "The standard and most versatile corporate vehicle in Singapore. Offers limited personal liability, tax exemptions for startups, and seamless foreign equity ownership.",
+        desc: "The standard and most versatile corporate vehicle in Singapore. Offers limited personal liability, tax exemptions for startupsand seamless foreign equity ownership.",
         capital: "S$1 Minimum",
         time: "1 - 2 Business Days",
         features: [

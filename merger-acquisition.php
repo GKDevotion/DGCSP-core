@@ -703,7 +703,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                 <div class="col-lg-6 col-md-8">
                     <div class="gem-div-anim" data-aos="fade-right" data-aos-delay="0">
                         <h1>Your Global Presence,<br><span class="ip-gold">Our Expertise.</span></h1>
-                        <p>Centralize governance, accelerate cross-border expansion, and maintain strict jurisdictional compliance across your international corporate structures.</p>
+                        <p>Centralize governance, accelerate cross-border expansionand maintain strict jurisdictional compliance across your international corporate structures.</p>
                         <a href="#contact" class="ip-btn">Consult an Entity Expert</a>
                     </div>
                 </div>
@@ -758,7 +758,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
         </style>
         <div class="statement-belt-inner">
             <p>
-                Mergers and acquisitions bring together important decisions, multiple stakeholders, and demanding timelines. Devotion Global CSP helps coordinate the corporate administration behind each transaction, from initial structuring through completion and post-deal integration.
+                Mergers and acquisitions bring together important decisions, multiple stakeholdersand demanding timelines. Devotion Global CSP helps coordinate the corporate administration behind each transaction, from initial structuring through completion and post-deal integration.
             </p>
         </div>
     </section>
@@ -817,7 +817,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                         <h2 class="ip-title">What Are Merger & Acquisition Services?</h2>
                         <span class="ip-line"></span>
                         <p>
-                          Merger and acquisition services support businesses through the administrative and corporate requirements involved in buying, selling, merging, or restructuring a business. Devotion Global CSP coordinates entity records, filings, governance actions, and local service providers across relevant jurisdictions, working alongside your legal, tax, financial, and transaction advisers.
+                          Merger and acquisition services support businesses through the administrative and corporate requirements involved in buying, selling, merging, or restructuring a business. Devotion Global CSP coordinates entity records, filings, governance actionsand local service providers across relevant jurisdictions, working alongside your legal, tax, financialand transaction advisers.
                         </p>
                     </div>
                 </div>
@@ -1513,7 +1513,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     </div>
                     <h3 class="csp-item-title">Clear transaction administration</h3>
                     <p class="csp-item-desc">
-                      Keep records, responsibilities, and key dates organized as the transaction progresses.
+                      Keep records, responsibilitiesand key dates organized as the transaction progresses.
                     </p>
                 </div>
 
@@ -1546,7 +1546,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     </div>
                     <h3 class="csp-item-title">One point of accountability</h3>
                     <p class="csp-item-desc">
-                      Simplify communication across entities, local providers, and your appointed advisers.
+                      Simplify communication across entities, local providersand your appointed advisers.
                     </p>
                 </div>
 
@@ -1557,7 +1557,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     </div>
                     <h3 class="csp-item-title">Flexible transaction support</h3>
                     <p class="csp-item-desc">
-                      Shape support around your deal structure, timetable, and jurisdictional footprint.
+                      Shape support around your deal structure, timetableand jurisdictional footprint.
                     </p>
                 </div>
             </div>
@@ -1675,7 +1675,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
             <div class="section-header text-center" data-aos="fade-up" data-aos-delay="80">
                 <h2 class="ip-title">Our Merger & Acquisition Capabilities</h2>
                 <p class="ip-sub">
-                  Coordinate the corporate administration that supports complex transactions, working alongside your appointed legal, tax, finance, and deal teams.
+                  Coordinate the corporate administration that supports complex transactions, working alongside your appointed legal, tax, financeand deal teams.
                 </p>
             </div>
 
@@ -1729,49 +1729,136 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
     </section>
 
     <!-- 5. PROCESS WORKFLOW (Section AOS: fade-right) -->
-    <section class="gem-process-section position-relative" id="how-it-works" data-aos="fade-left" data-aos-duration="700">
-        <canvas class="constellation-right-top"></canvas>
+    <section class="gem-ma-timeline" id="how-it-works">
+        <style>
+            .gem-ma-timeline{position:relative;overflow:hidden;padding:88px 0;background:radial-gradient(circle at 50% 55%,#fff,#f3f4f7 75%,#eaecf0);color:#141820}
+            .gem-ma-timeline .constellation-right-top{position:absolute;top:0;right:0;width:340px;height:220px;opacity:.45;pointer-events:none}
+            .gem-ma-timeline .container{position:relative;z-index:1}
+            .gem-ma-header{margin:0 auto 40px}
+            .gem-ma-title{font-size:clamp(1.85rem,3vw,2.45rem);font-weight:800;letter-spacing:-.025em}
+            .gem-ma-sub{color:#5d6574;line-height:1.65;margin:0}
+
+            .gem-ma-track{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+            .gem-ma-step{--c:#d9771e;display:grid;grid-template-rows:100px 280px;}
+            .gem-ma-step:nth-child(2){--c:#1f8fae}
+            .gem-ma-step:nth-child(3){--c:#7a5ca8}
+            .gem-ma-step:nth-child(4){--c:#3f8f4a}
+            .gem-ma-rail{grid-row:2;position:relative}
+            .gem-ma-line{position:absolute;top:calc(50% - 4px);height:8px;border-radius:8px;background:var(--c);left:calc(-50% + 50px);width:calc(100% - 112px);transform-origin:left}
+            .gem-ma-step:first-child .gem-ma-line{left:0;width:calc(50% - 62px)}
+            .gem-ma-elbow{position:absolute;left:calc(50% - 80px);top:0;width:160px;height:280px;overflow:visible}
+            .gem-ma-node{position:absolute;left:calc(50% - 52px);top:calc(50% - 52px);width:104px;height:104px;border-radius:50%;background:#fff;border:9px solid #fff;box-shadow:4px 8px 20px #14182033;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--c);transition:translate .3s}
+            .gem-ma-node svg{width:36px;height:36px}
+            .gem-ma-node b{font-size:.75rem;color:#141820}
+            .gem-ma-step:hover .gem-ma-node{translate:0 -6px}
+            .gem-ma-card{grid-row:1;align-self:end;margin:0 6px;text-align:center}
+            .gem-ma-step:nth-child(even) .gem-ma-card{grid-row:3;align-self:start}
+            .gem-ma-card span{font-size:.8rem;font-weight:700;font-style:italic;color:#5d6574}
+            .gem-ma-card h3{font-size:1.05rem;font-weight:700;color:var(--c);margin:4px 0 8px}
+            .gem-ma-card p{font-size:.87rem;line-height:1.6;color:#4b5261;margin:0}
+
+            /* Animations */
+            .gem-ma-timeline.js:not(.in) :is(.gem-ma-line,.gem-ma-elbow,.gem-ma-node,.gem-ma-card){opacity:0}
+            .gem-ma-timeline.in .gem-ma-line{animation:maLine .4s ease var(--d) both}
+            .gem-ma-timeline.in .gem-ma-elbow path{stroke-dasharray:1 2;animation:maDraw .6s ease calc(var(--d) + .35s) both}
+            .gem-ma-timeline.in .gem-ma-elbow circle{animation:maFade .3s calc(var(--d) + .9s) both}
+            .gem-ma-timeline.in .gem-ma-node{animation:maPop .5s cubic-bezier(.3,1.6,.5,1) calc(var(--d) + .35s) both}
+            .gem-ma-timeline.in .gem-ma-card{animation:maFade .6s ease calc(var(--d) + .85s) both}
+            @keyframes maLine{from{transform:scale(0,1)}}
+            @keyframes maDraw{from{stroke-dashoffset:1.01}to{stroke-dashoffset:0}}
+            @keyframes maPop{from{opacity:0;scale:.2}}
+            @keyframes maFade{from{opacity:0}}
+
+            /* Tablet and mobile: vertical timeline */
+            @media (max-width:991.98px){
+            .gem-ma-timeline{padding:56px 0}
+            .gem-ma-track{display:block;max-width:600px;margin:auto}
+            .gem-ma-step{grid-template-columns:72px 1fr;grid-template-rows:auto;column-gap:16px;padding-bottom:24px}
+            .gem-ma-rail{grid-area:1/1}
+            .gem-ma-elbow{display:none}
+            .gem-ma-node{left:0;top:0;width:72px;height:72px;border:3px solid var(--c)}
+            .gem-ma-node svg{width:26px;height:26px}
+            .gem-ma-step .gem-ma-line{left:33px!important;width:6px!important;top:72px;height:calc(100% - 48px);transform-origin:top}
+            .gem-ma-step:last-child .gem-ma-line{display:none}
+            .gem-ma-step .gem-ma-card{grid-area:1/2!important;align-self:start!important;margin:0;text-align:left;background:#fff;border-left:5px solid var(--c);border-radius:12px;padding:16px;box-shadow:0 8px 20px #14182014}
+            @keyframes maLine{from{transform:scale(1,0)}}
+            }
+            @media (prefers-reduced-motion:reduce){.gem-ma-timeline *{animation:none!important;transition:none!important}}
+        </style>
+
+        <canvas class="constellation-right-top" aria-hidden="true"></canvas>
         <div class="container">
-            <div class="section-header text-center" data-aos="fade-down" data-aos-delay="80">
-                <h2 class="ip-title">How We Streamline Your Merger & Acquisition</h2>
-                <p class="ip-sub">A simple 4-step framework to consolidate multi-country entity operations and eliminate administrative friction.</p>
+            <div class="gem-ma-header text-center">
+                <h2 class="gem-ma-title">How We Streamline Your Merger & Acquisition</h2>
+                <p class="gem-ma-sub">A simple 4-step framework to consolidate multi-country entity operations and eliminate administrative friction.</p>
             </div>
 
-            <div class="process-steps">
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="0">
-                    <div class="step-item">
-                        <div class="step-number">01</div>
-                        <h3>Understand the Transaction</h3>
-                        <p>We learn about the deal structure, entities involved, jurisdictions, timeline, and appointed advisers.</p>
+            <ol class="gem-ma-track">
+                <li class="gem-ma-step" style="--d:0s">
+                <div class="gem-ma-rail" aria-hidden="true">
+                    <div class="gem-ma-line"></div>
+                    <svg class="gem-ma-elbow" viewBox="-80 -140 160 280"><path pathLength="1" d="M-66 0C-66-37-37-66 0-66V-125" fill="none" stroke="var(--c)" stroke-width="8" stroke-linecap="round"/><circle cy="-125" r="11" fill="var(--c)"/></svg>
+                    <div class="gem-ma-node">
+                    <!-- Understand: document with magnifier -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 21H5V3h9l4 4v3M8 8h5M8 12h3"/><circle cx="15.5" cy="15.5" r="3.5"/><path d="m18 18 3 3"/></svg>
+                    <b>01</b>
                     </div>
                 </div>
+                <div class="gem-ma-card"><h3>Understand the Transaction</h3><p>We learn about the deal structure, entities involved, jurisdictions, timelineand appointed advisers.</p></div>
+                </li>
 
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="100">
-                    <div class="step-item">
-                        <div class="step-number">02</div>
-                        <h3>Map Requirements & Records</h3>
-                        <p>We organize the entity information, corporate records, key dates, and local administrative requirements relevant to the transaction.</p>
+                <li class="gem-ma-step" style="--d:.55s">
+                <div class="gem-ma-rail" aria-hidden="true">
+                    <div class="gem-ma-line"></div>
+                    <svg class="gem-ma-elbow" viewBox="-80 -140 160 280"><path pathLength="1" d="M-66 0C-66 37-37 66 0 66V125" fill="none" stroke="var(--c)" stroke-width="8" stroke-linecap="round"/><circle cy="125" r="11" fill="var(--c)"/></svg>
+                    <div class="gem-ma-node">
+                    <!-- Map requirements: folded map -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/></svg>
+                    <b>02</b>
                     </div>
                 </div>
+                <div class="gem-ma-card"><h3>Map Requirements &amp; Records</h3><p>We organize the entity information, corporate records, key datesand local administrative requirements relevant to the transaction.</p></div>
+                </li>
 
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="200">
-                    <div class="step-item">
-                        <div class="step-number">03</div>
-                        <h3>Coordinate Corporate Actions</h3>
-                        <p>We work with your appointed advisers and local providers to coordinate agreed approvals, updates, and filings.</p>
+                <li class="gem-ma-step" style="--d:1.1s">
+                <div class="gem-ma-rail" aria-hidden="true">
+                    <div class="gem-ma-line"></div>
+                    <svg class="gem-ma-elbow" viewBox="-80 -140 160 280"><path pathLength="1" d="M-66 0C-66-37-37-66 0-66V-125" fill="none" stroke="var(--c)" stroke-width="8" stroke-linecap="round"/><circle cy="-125" r="11" fill="var(--c)"/></svg>
+                    <div class="gem-ma-node">
+                    <!-- Coordinate: connected parties -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/><path d="M10.5 7.6 6.5 15.4M13.500 7.6l4 7.8M8 18h8"/></svg>
+                    <b>03</b>
                     </div>
                 </div>
+                <div class="gem-ma-card"><h3>Coordinate Corporate Actions</h3><p>We work with your appointed advisers and local providers to coordinate agreed approvals, updatesand filings.</p></div>
+                </li>
 
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="300">
-                    <div class="step-item">
-                        <div class="step-number">04</div>
-                        <h3>Support Post-Deal Continuity</h3>
-                        <p>We help bring the resulting entities into an organized governance and ongoing compliance framework.</p>
+                <li class="gem-ma-step" style="--d:1.65s">
+                <div class="gem-ma-rail" aria-hidden="true">
+                    <div class="gem-ma-line"></div>
+                    <svg class="gem-ma-elbow" viewBox="-80 -140 160 280"><path pathLength="1" d="M-66 0C-66 37-37 66 0 66V125" fill="none" stroke="var(--c)" stroke-width="8" stroke-linecap="round"/><circle cy="125" r="11" fill="var(--c)"/></svg>
+                    <div class="gem-ma-node">
+                    <!-- Continuity: repeating cycle -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14-4L4 9m0-5v5h5M4 13a8 8 0 0 0 14 4l2-2m0 5v-5h-5M9 12l2 2 4-4"/></svg>
+                    <b>04</b>
                     </div>
                 </div>
-            </div>
+                <div class="gem-ma-card"><h3>Support Post-Deal Continuity</h3><p>We help bring the resulting entities into an organized governance and ongoing compliance framework.</p></div>
+                </li>
+            </ol>
         </div>
     </section>
+
+    <script>
+        (() => {
+        const section = document.querySelector('.gem-ma-timeline');
+        if (!('IntersectionObserver' in window)) return;
+        section.classList.add('js');
+        new IntersectionObserver(([entry], observer) => {
+            if (entry.isIntersecting) { section.classList.add('in'); observer.disconnect(); }
+        }, {threshold: 0.15}).observe(section.querySelector('.gem-ma-track'));
+        })();
+    </script>
 
     <!-- 6. GLOBAL REACH (Section AOS: fade-left) -->
     <section class="gem-reach-section position-relative" id="global-reach" data-aos="fade-right" data-aos-duration="700">
@@ -1835,7 +1922,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
 
                     <p class="gem-governance-panel__lead"
                       data-aos="fade-up" data-aos-duration="600" data-aos-delay="180">
-                        A transaction can involve many entities, documents, and decision-makers. We help keep corporate records organized, coordinate agreed administrative actions, and maintain visibility across relevant jurisdictions.
+                        A transaction can involve many entities, documentsand decision-makers. We help keep corporate records organized, coordinate agreed administrative actionsand maintain visibility across relevant jurisdictions.
                     </p>
 
                     <div class="gem-governance-panel__action d-none"
@@ -1877,7 +1964,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                         <div class="gem-governance-panel__item-copy">
                             <h3>Approvals and key dates</h3>
                             <p>
-                              Track agreed governance actions, filing dates, and responsibilities across the transaction timeline.
+                              Track agreed governance actions, filing datesand responsibilities across the transaction timeline.
                             </p>
                         </div>
                         <svg class="gem-governance-panel__icon" viewBox="0 0 48 48" aria-hidden="true">
@@ -2328,7 +2415,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                   Keep the corporate administration behind your transaction coordinated from planning through integration.
                 </p>
                 <p>
-                  Partner with Devotion Global CSP to organize entity information, coordinate corporate actions, and support ongoing administration across your operational territories.
+                  Partner with Devotion Global CSP to organize entity information, coordinate corporate actionsand support ongoing administration across your operational territories.
                 </p>
                 <a href="#contact" class="btn-pill">Speak with a CSP Advisor</a>
             </div>

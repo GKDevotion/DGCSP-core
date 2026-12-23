@@ -181,7 +181,7 @@ include ROOT_PATH . '/elements/header.php';
     <section class="hero">
         <div class="container" data-aos="fade-up">
             <h1>How Can We Help?</h1>
-            <p>Find answers to common questions about our service offerings, luxury standards, and global operations.</p>
+            <p>Find answers to common questions about our service offerings, luxury standardsand global operations.</p>
         </div>
     </section>
 
@@ -226,7 +226,7 @@ include ROOT_PATH . '/elements/header.php';
                         <span class="accordion-icon">+</span>
                     </button>
                     <div class="accordion-body">
-                        <p>We serve international clients across North America, Europe, Asia-Pacific, and the Middle East, offering both remote digital consultations and localized in-person meetings.</p>
+                        <p>We serve international clients across North America, Europe, Asia-Pacificand the Middle East, offering both remote digital consultations and localized in-person meetings.</p>
                     </div>
                 </div>
 

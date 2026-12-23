@@ -1071,7 +1071,7 @@ $trophyImgFile = file_exists(ROOT_PATH . $imgDir . '/trophy-executive-desk.webp'
             <span>Success Partners</span>
           </h1>
           <p class="hero-subtitle">
-            Empowering global enterprise leaders, innovative startups, and visionary brands through bespoke digital engineering and strategic transformation.
+            Empowering global enterprise leaders, innovative startupsand visionary brands through bespoke digital engineering and strategic transformation.
           </p>
 
           <form class="hero-search-box" id="clientSearchForm" onsubmit="return false;">

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Turnkey technology integration</title>
+  <g stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="7" y="9" width="35" height="27" rx="3" />
+    <path d="M15 29V22l5-4 5 3 7-7" />
+    <path d="M20 36v7M13 47h21M23 43h2" />
+    <circle cx="47" cy="44" r="10" fill="white" />
+    <circle cx="47" cy="44" r="3" />
+    <path d="M47 34v4M47 50v4M37 44h4M53 44h4M40 37l3 3M51 48l3 3M54 37l-3 3M43 48l-3 3" />
+    <path d="M42 18h9a4 4 0 0 1 4 4v8" />
+  </g>
+</svg>

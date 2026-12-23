@@ -99,7 +99,7 @@
                                 </h2>
                                 <div id="acc1" class="accordion-collapse collapse" data-bs-parent="#footerAccordion">
                                     <div class="accordion-body text-muted small">
-                                    Financial reports, investor updates, shareholding pattern, and corporate announcements.
+                                    Financial reports, investor updates, shareholding patternand corporate announcements.
                                     </div>
                                 </div>
                             </div>
@@ -113,7 +113,7 @@
                                 </h2>
                                 <div id="acc2" class="accordion-collapse collapse" data-bs-parent="#footerAccordion">
                                     <div class="accordion-body text-muted small">
-                                    Learn about our ecosystem, digital payments history, mission, and leadership vision.
+                                    Learn about our ecosystem, digital payments history, missionand leadership vision.
                                     </div>
                                 </div>
                             </div>
@@ -127,7 +127,7 @@
                                 </h2>
                                 <div id="acc3" class="accordion-collapse collapse" data-bs-parent="#footerAccordion">
                                     <div class="accordion-body text-muted small">
-                                    Our culture, ethics, press releases, corporate governance, and sustainability initiatives.
+                                    Our culture, ethics, press releases, corporate governanceand sustainability initiatives.
                                     </div>
                                 </div>
                             </div>
@@ -141,7 +141,7 @@
                                 </h2>
                                 <div id="acc4" class="accordion-collapse collapse" data-bs-parent="#footerAccordion">
                                     <div class="accordion-body text-muted small">
-                                    Mobile recharge, electricity bills, DTH, water bills, gas booking, and broadband payments.
+                                    Mobile recharge, electricity bills, DTH, water bills, gas bookingand broadband payments.
                                     </div>
                                 </div>
                             </div>
@@ -155,7 +155,7 @@
                                 </h2>
                                 <div id="acc5" class="accordion-collapse collapse" data-bs-parent="#footerAccordion">
                                     <div class="accordion-body text-muted small">
-                                    Easy EMI payment solutions for personal, home, vehicle, and educational loans.
+                                    Easy EMI payment solutions for personal, home, vehicleand educational loans.
                                     </div>
                                 </div>
                             </div>
@@ -169,7 +169,7 @@
                                 </h2>
                                 <div id="acc6" class="accordion-collapse collapse" data-bs-parent="#footerAccordion">
                                     <div class="accordion-body text-muted small">
-                                    Explore mutual funds, stocks, digital gold, initial public offerings (IPOs), and ETFs.
+                                    Explore mutual funds, stocks, digital gold, initial public offerings (IPOs)and ETFs.
                                     </div>
                                 </div>
                             </div>
@@ -183,7 +183,7 @@
                                 </h2>
                                 <div id="acc7" class="accordion-collapse collapse" data-bs-parent="#footerAccordion">
                                     <div class="accordion-body text-muted small">
-                                    Instant personal loans, co-branded credit cards, credit score checks, and business loans.
+                                    Instant personal loans, co-branded credit cards, credit score checksand business loans.
                                     </div>
                                 </div>
                             </div>
@@ -197,7 +197,7 @@
                                 </h2>
                                 <div id="acc8" class="accordion-collapse collapse" data-bs-parent="#footerAccordion">
                                     <div class="accordion-body text-muted small">
-                                    EMI calculators, SIP planners, tax estimation tools, and currency converters.
+                                    EMI calculators, SIP planners, tax estimation toolsand currency converters.
                                     </div>
                                 </div>
                             </div>
@@ -211,7 +211,7 @@
                                 </h2>
                                 <div id="acc9" class="accordion-collapse collapse" data-bs-parent="#footerAccordion">
                                     <div class="accordion-body text-muted small">
-                                    Merchant QR codes, soundboxes, payment gateways, card machines, and business loans.
+                                    Merchant QR codes, soundboxes, payment gateways, card machinesand business loans.
                                     </div>
                                 </div>
                             </div>

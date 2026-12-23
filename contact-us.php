@@ -164,7 +164,7 @@ $img    = BASE_URL . BASE_FOLDER . $imgDir;
     class="ac-hero-bg" 
     style="background-image: url('<?= $img ?>/always-connected.png?v=<?= FILE_VERSISON ?>');"
     role="img"
-    aria-label="Global financial skyline featuring Big Ben, Burj Khalifa, Burj Al Arab, and Marina Bay Sands"
+    aria-label="Global financial skyline featuring Big Ben, Burj Khalifa, Burj Al Araband Marina Bay Sands"
   ></div>
 
   <!-- Responsive Readability Overlay -->

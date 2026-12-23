@@ -29,7 +29,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           "name": "Devotion Global M&A Advisory Provider",
           "url": "https://www.devotionglobal.com",
           "logo": "https://www.devotionglobal.com/assets/logo.png",
-          "description": "Global corporate advisory and business outsourcing provider delivering full-lifecycle Mergers & Acquisitions, valuation, and post-merger integration support.",
+          "description": "Global corporate advisory and business outsourcing provider delivering full-lifecycle Mergers & Acquisitions, valuationand post-merger integration support.",
           "contactPoint": {
             "@type": "ContactPoint",
             "contactType": "M&A Transaction Desk",
@@ -44,7 +44,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           "provider": {
             "@id": "https://www.devotionglobal.com/#organization"
           },
-          "description": "Buy-side and sell-side deal advisory, financial due diligence support, Virtual Data Room (VDR) administration, and post-close integration execution.",
+          "description": "Buy-side and sell-side deal advisory, financial due diligence support, Virtual Data Room (VDR) administrationand post-close integration execution.",
           "areaServed": "Global",
           "category": "Corporate Finance & M&A Advisory"
         },
@@ -57,7 +57,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
               "name": "What M&A advisory services does Devotion Global provide?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Devotion Global provides end-to-end M&A advisory including target identification, sell-side preparation, financial due diligence support, Virtual Data Room (VDR) operations, deal structuring assistance, and post-merger integration (PMI)."
+                "text": "Devotion Global provides end-to-end M&A advisory including target identification, sell-side preparation, financial due diligence support, Virtual Data Room (VDR) operations, deal structuring assistanceand post-merger integration (PMI)."
               }
             },
             {
@@ -65,7 +65,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
               "name": "How does Devotion Global protect confidential transaction data during M&A deals?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We enforce bank-grade Virtual Data Rooms (VDR), strict multi-layer NDAs, ISO 27001 data encryption standards, and zero-trust access control for all deal participants."
+                "text": "We enforce bank-grade Virtual Data Rooms (VDR), strict multi-layer NDAs, ISO 27001 data encryption standardsand zero-trust access control for all deal participants."
               }
             }
           ]
@@ -95,7 +95,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                 <p class="ip-eyebrow" style="text-transform: uppercase;" data-aos="fade-right">Strategic M&amp;A Execution</p>
                 <span class="ip-line ip-line--grow" style="margin: 1rem 0 1.5rem;"></span>
                 <h1 data-aos="fade-right" data-aos-delay="150">Mergers &amp; Acquisitions<br><span class="ip-gold">Advisory</span></h1>
-                <p data-aos="fade-right" data-aos-delay="300">Guiding corporations, private equity funds, and founder-led businesses through buy-side acquisitions, sell-side transactions, due diligence, and seamless post-merger integration.</p>
+                <p data-aos="fade-right" data-aos-delay="300">Guiding corporations, private equity fundsand founder-led businesses through buy-side acquisitions, sell-side transactions, due diligenceand seamless post-merger integration.</p>
                 <a href="#contact" class="ip-btn" data-aos="fade-up" data-aos-delay="450">Request Confidential M&amp;A Consultation</a>
             </div>
         </div>
@@ -263,7 +263,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           </div>
           <div class="ma-card-divider"></div>
           <p class="ma-card-desc">
-            Maximizing business valuation through confidential teaser preparation, confidential information memorandum (CIM) creation, and auction process management.
+            Maximizing business valuation through confidential teaser preparation, confidential information memorandum (CIM) creationand auction process management.
           </p>
         </div>
       </div>
@@ -279,7 +279,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           </div>
           <div class="ma-card-divider"></div>
           <p class="ma-card-desc">
-            Strategic target identification, proprietary deal pipeline sourcing, valuation modeling, and synergistic transaction structuring.
+            Strategic target identification, proprietary deal pipeline sourcing, valuation modelingand synergistic transaction structuring.
           </p>
         </div>
       </div>
@@ -295,7 +295,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           </div>
           <div class="ma-card-divider"></div>
           <p class="ma-card-desc">
-            Comprehensive due diligence support analyzing historical EBITDA quality, working capital pegs, and balance sheet exposure.
+            Comprehensive due diligence support analyzing historical EBITDA quality, working capital pegsand balance sheet exposure.
           </p>
         </div>
       </div>
@@ -311,7 +311,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           </div>
           <div class="ma-card-divider"></div>
           <p class="ma-card-desc">
-            Secure setup, index creation, permission governance, and real-time bidder access monitoring in bank-grade virtual environment.
+            Secure setup, index creation, permission governanceand real-time bidder access monitoring in bank-grade virtual environment.
           </p>
         </div>
       </div>
@@ -327,7 +327,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           </div>
           <div class="ma-card-divider"></div>
           <p class="ma-card-desc">
-            Operational day-one readiness planning, system migration, synergy capture execution, and organizational cultural alignment.
+            Operational day-one readiness planning, system migration, synergy capture executionand organizational cultural alignment.
           </p>
         </div>
       </div>
@@ -343,7 +343,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           </div>
           <div class="ma-card-divider"></div>
           <p class="ma-card-desc">
-            Structuring cross-border alliances, JV governance frameworks, regulatory filings support, and multi-currency deal escrow.
+            Structuring cross-border alliances, JV governance frameworks, regulatory filings supportand multi-currency deal escrow.
           </p>
         </div>
       </div>
@@ -583,7 +583,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
               <span class="phase-num">01</span>
               <h3 class="phase-title">Strategy &amp; Readiness</h3>
               <p class="phase-desc">
-                Valuation assessment, strategic alignment, CIM preparation, and target profiling.
+                Valuation assessment, strategic alignment, CIM preparationand target profiling.
               </p>
             </div>
           </div>
@@ -616,7 +616,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
               <span class="phase-num">04</span>
               <h3 class="phase-title">Closing &amp; PMI</h3>
               <p class="phase-desc">
-                Funds transfer oversight, regulatory sign-offs, and 100-day post-merger integration plan.
+                Funds transfer oversight, regulatory sign-offsand 100-day post-merger integration plan.
               </p>
             </div>
           </div>
@@ -1172,13 +1172,13 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     <button class="ip-acc-btn" type="button" aria-expanded="false" aria-controls="ipFaq1" id="ipFaqBtn1">
                         <span>What is included in Post-Merger Integration (PMI) support?</span><span class="ip-acc-icon" aria-hidden="true"></span>
                     </button>
-                    <div class="ip-acc-panel" id="ipFaq1" role="region" aria-labelledby="ipFaqBtn1"><div><p>Our integration desk manages 100-day post-close action plans, customer support consolidation, IT infrastructure migration, payroll handovers, and corporate culture alignment.</p></div></div>
+                    <div class="ip-acc-panel" id="ipFaq1" role="region" aria-labelledby="ipFaqBtn1"><div><p>Our integration desk manages 100-day post-close action plans, customer support consolidation, IT infrastructure migration, payroll handoversand corporate culture alignment.</p></div></div>
                 </div>
                 <div class="ip-acc-item" data-aos="fade-left" data-aos-delay="160">
                     <button class="ip-acc-btn" type="button" aria-expanded="false" aria-controls="ipFaq2" id="ipFaqBtn2">
                         <span>Do you assist with cross-border M&amp;A transactions?</span><span class="ip-acc-icon" aria-hidden="true"></span>
                     </button>
-                    <div class="ip-acc-panel" id="ipFaq2" role="region" aria-labelledby="ipFaqBtn2"><div><p>Yes. Our global transaction desk supports cross-border deals across North America, Europe, Asia-Pacific, and Latin America with multi-currency escrow support and localized regulatory compliance.</p></div></div>
+                    <div class="ip-acc-panel" id="ipFaq2" role="region" aria-labelledby="ipFaqBtn2"><div><p>Yes. Our global transaction desk supports cross-border deals across North America, Europe, Asia-Pacificand Latin America with multi-currency escrow support and localized regulatory compliance.</p></div></div>
                 </div>
                 </div>
             </div>

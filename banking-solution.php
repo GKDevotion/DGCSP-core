@@ -696,7 +696,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                 <div class="col-lg-6 col-md-8">
                     <div class="gem-div-anim" data-aos="fade-right" data-aos-delay="0">
                         <h1>Your Global Presence,<br><span class="ip-gold">Our Expertise.</span></h1>
-                        <p>Centralize governance, accelerate cross-border expansion, and maintain strict jurisdictional compliance across your international corporate structures.</p>
+                        <p>Centralize governance, accelerate cross-border expansionand maintain strict jurisdictional compliance across your international corporate structures.</p>
                         <a href="#contact" class="ip-btn">Consult an Entity Expert</a>
                     </div>
                 </div>
@@ -751,7 +751,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
         </style>
         <div class="statement-belt-inner">
             <p>
-                Managing banking relationships across borders calls for organized documentation, clear communication, and careful coordination. Devotion Global CSP helps businesses prepare for banking discussions and coordinate administrative requirements with financial institutions and appointed advisers.
+                Managing banking relationships across borders calls for organized documentation, clear communicationand careful coordination. Devotion Global CSP helps businesses prepare for banking discussions and coordinate administrative requirements with financial institutions and appointed advisers.
             </p>
         </div>
     </section>
@@ -810,7 +810,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                         <h2 class="ip-title">What Are Banking Solutions?</h2>
                         <span class="ip-line"></span>
                         <p>
-                          Banking solutions support businesses as they establish and maintain banking relationships for their corporate activities. Devotion Global CSP assists with administrative preparation, document coordination, and communication with banks and professional advisers. Account opening, banking decisions, and financial advice remain subject to the relevant institution’s requirements and the client’s circumstances.
+                          Banking solutions support businesses as they establish and maintain banking relationships for their corporate activities. Devotion Global CSP assists with administrative preparation, document coordinationand communication with banks and professional advisers. Account opening, banking decisionsand financial advice remain subject to the relevant institution’s requirements and the client’s circumstances.
                         </p>
                     </div>
                 </div>
@@ -1506,7 +1506,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     </div>
                     <h3 class="csp-item-title">Coordinated communication</h3>
                     <p class="csp-item-desc">
-                      Keep requests, responses, and follow-up actions visible across relevant contacts.
+                      Keep requests, responsesand follow-up actions visible across relevant contacts.
                     </p>
                 </div>
 
@@ -1528,7 +1528,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     </div>
                     <h3 class="csp-item-title">A single coordination partner</h3>
                     <p class="csp-item-desc">
-                      Connect your company, appointed advisers, and banking contacts through a clear administrative process.
+                      Connect your company, appointed advisersand banking contacts through a clear administrative process.
                     </p>
                 </div>
 
@@ -1550,7 +1550,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     </div>
                     <h3 class="csp-item-title">Service tailored to your structure</h3>
                     <p class="csp-item-desc">
-                      Coordinate support around your entities, operating markets, and the institution’s requirements.
+                      Coordinate support around your entities, operating marketsand the institution’s requirements.
                     </p>
                 </div>
             </div>
@@ -1722,49 +1722,109 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
     </section>
 
     <!-- 5. PROCESS WORKFLOW (Section AOS: fade-right) -->
-    <section class="gem-process-section position-relative" id="how-it-works" data-aos="fade-left" data-aos-duration="700">
-        <canvas class="constellation-right-top"></canvas>
-        <div class="container">
-            <div class="section-header text-center" data-aos="fade-down" data-aos-delay="80">
-                <h2 class="ip-title">How We Streamline Your Banking Support</h2>
-                <p class="ip-sub">A simple 4-step framework to consolidate multi-country entity operations and eliminate administrative friction.</p>
-            </div>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 
-            <div class="process-steps">
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="0">
-                    <div class="step-item">
-                        <div class="step-number">01</div>
+<style>
+.bs-stage{position:relative}
+.bs-stage svg{display:block;width:100%;height:auto}
+.bs-list{list-style:none;margin:0;padding:0}
+.bs-item i{position:absolute;translate:-50% -50%;color:#fff;font-size:clamp(1.6rem,3vw,2.4rem);pointer-events:none}
+.bs-text{position:absolute}
+.bs-text h3{font-size:1.05rem;font-weight:700;color:var(--c);margin-bottom:6px}
+.bs-text p{font-size:.85rem;line-height:1.55;color:#5d6574;margin:0}
+.bs-seg path{transform-origin:570px 520px;transition:scale .3s}
+.bs-seg:hover path{scale:1.05}
+.bs-center{font-size:36px;font-weight:800;fill:#141820;text-anchor:middle}
+
+/* Animation */
+.bs-stage.js .bs-seg{opacity:0}
+.bs-stage.js.in .bs-seg{animation:bs-in .8s ease var(--d) forwards}
+.bs-stage.js :is(.bs-item i,.bs-text){opacity:0}
+.bs-stage.js.in :is(.bs-item i,.bs-text){animation:bs-in .8s ease calc(var(--d) + .4s) forwards}
+@keyframes bs-in{to{opacity:1}}
+
+@media (min-width:992px) and (max-width:1199.98px){.bs-stage{margin-top:48px}}
+@media (min-width:1200px) and (max-width:1399.98px){.bs-stage{margin-top:24px}}
+
+@media (max-width:991.98px){
+  .bs-stage svg{display:none}
+  .bs-item{display:flex;gap:16px;margin-bottom:24px}
+  .bs-item i{position:static;translate:none;flex:0 0 56px;height:56px;border-radius:50%;background:var(--c);display:flex;align-items:center;justify-content:center;font-size:1.5rem}
+  .bs-text{position:static;width:auto!important;text-align:left!important}
+}
+@media (prefers-reduced-motion:reduce){.bs-stage *{animation-duration:.01s!important;animation-delay:0s!important;transition:none!important}}
+</style>
+
+<section class="gem-process-section position-relative overflow-hidden py-5" id="how-it-works">
+    <canvas class="constellation-right-top"></canvas>
+    <div class="container">
+        <div class="section-header text-center mb-4">
+            <h2 class="ip-title">How We Streamline Your Banking Support</h2>
+            <p class="ip-sub">A simple 5-step framework to consolidate multi-country entity operations and eliminate administrative friction.</p>
+        </div>
+
+        <div class="bs-stage">
+            <svg viewBox="0 120 1140 500" aria-hidden="true">
+<path d="M348.9,583.4 A230 230 0 1 1 791.1,583.4 L699.8,557.2 A135 135 0 1 0 440.2,557.2Z" fill="#c4c6c9"/>
+<g class="bs-seg" style="--c:#e36c0a;--d:0.00s"><path d="M281.6,602.7 A300 300 0 0 1 295.9,398.0 L446.7,465.1 A135 135 0 0 0 440.2,557.2Z" fill="var(--c)"/><path d="M339.3,586.2 A240 240 0 0 1 350.7,422.4 L446.7,465.1 A135 135 0 0 0 440.2,557.2Z" fill="#000" opacity=".12"/></g>
+<g class="bs-seg" style="--c:#2f93b0;--d:0.35s"><path d="M302.7,383.8 A300 300 0 0 1 452.8,243.8 L517.3,395.7 A135 135 0 0 0 449.7,458.7Z" fill="var(--c)"/><path d="M356.2,411.0 A240 240 0 0 1 476.2,299.1 L517.3,395.7 A135 135 0 0 0 449.7,458.7Z" fill="#000" opacity=".12"/></g>
+<g class="bs-seg" style="--c:#8a6fa8;--d:0.70s"><path d="M467.4,238.1 A300 300 0 0 1 672.6,238.1 L616.2,393.1 A135 135 0 0 0 523.8,393.1Z" fill="var(--c)"/><path d="M487.9,294.5 A240 240 0 0 1 652.1,294.5 L616.2,393.1 A135 135 0 0 0 523.8,393.1Z" fill="#000" opacity=".12"/></g>
+<g class="bs-seg" style="--c:#4f8c33;--d:1.05s"><path d="M687.2,243.8 A300 300 0 0 1 837.3,383.8 L690.3,458.7 A135 135 0 0 0 622.7,395.7Z" fill="var(--c)"/><path d="M663.8,299.1 A240 240 0 0 1 783.8,411.0 L690.3,458.7 A135 135 0 0 0 622.7,395.7Z" fill="#000" opacity=".12"/></g>
+<g class="bs-seg" style="--c:#cf4444;--d:1.40s"><path d="M844.1,398.0 A300 300 0 0 1 858.4,602.7 L699.8,557.2 A135 135 0 0 0 693.3,465.1Z" fill="var(--c)"/><path d="M789.3,422.4 A240 240 0 0 1 800.7,586.2 L699.8,557.2 A135 135 0 0 0 693.3,465.1Z" fill="#000" opacity=".12"/></g>
+<text class="bs-center" x="570" y="485">BANKING</text>
+<text class="bs-center" x="570" y="528">SUPPORT</text>
+            </svg>
+            <ol class="bs-list">
+                <li class="bs-item" style="--c:#e36c0a;--d:0.00s">
+                    <i class="bi bi-bank" style="left:31.19%;top:77.00%" aria-hidden="true"></i>
+                    <div class="bs-text" style="right:78%;top:65.3%;width:22%;text-align:right">
                         <h3>Understand Your Banking Needs</h3>
-                        <p>We learn about your business structure, operating jurisdictions, and the banking support you are seeking.</p>
+                        <p>We learn about your business structure, operating jurisdictionsand the banking support you are seeking.</p>
                     </div>
-                </div>
-
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="100">
-                    <div class="step-item">
-                        <div class="step-number">02</div>
-                        <h3>Map Requirements & Documents</h3>
-                        <p>We coordinate an information checklist based on the institution’s stated requirements and organize the relevant corporate records.</p>
+                </li>
+                <li class="bs-item" style="--c:#2f93b0;--d:0.35s">
+                    <i class="bi bi-file-earmark-text" style="left:37.14%;top:48.55%" aria-hidden="true"></i>
+                    <div class="bs-text" style="right:73.5%;top:14.4%;width:23%;text-align:right">
+                        <h3>Map Requirements &amp; Documents</h3>
+                        <p>We coordinate an information checklist based on the institution's stated requirements and organize the relevant corporate records.</p>
                     </div>
-                </div>
-
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="200">
-                    <div class="step-item">
-                        <div class="step-number">03</div>
+                </li>
+                <li class="bs-item" style="--c:#8a6fa8;--d:0.70s">
+                    <i class="bi bi-send-check" style="left:50.00%;top:37.00%" aria-hidden="true"></i>
+                    <div class="bs-text" style="left:35%;bottom:83.1%;width:30%;text-align:center">
                         <h3>Coordinate the Application</h3>
                         <p>We support document submission and help track follow-up questions with your company and appointed advisers.</p>
                     </div>
-                </div>
-
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="300">
-                    <div class="step-item">
-                        <div class="step-number">04</div>
+                </li>
+                <li class="bs-item" style="--c:#4f8c33;--d:1.05s">
+                    <i class="bi bi-gear" style="left:62.86%;top:48.55%" aria-hidden="true"></i>
+                    <div class="bs-text" style="left:73.5%;top:14.4%;width:23%">
                         <h3>Support Ongoing Administration</h3>
-                        <p>We help coordinate subsequent information requests, contact updates, and document refreshes.</p>
+                        <p>We help coordinate subsequent information requests, contact updatesand document refreshes.</p>
                     </div>
-                </div>
-            </div>
+                </li>
+                <li class="bs-item" style="--c:#cf4444;--d:1.40s">
+                    <i class="bi bi-arrow-repeat" style="left:68.81%;top:77.00%" aria-hidden="true"></i>
+                    <div class="bs-text" style="left:78%;top:65.3%;width:22%">
+                        <h3>Review &amp; Optimize</h3>
+                        <p>We periodically review your banking support needs and help coordinate updates as your business, jurisdictions or banking requirements change.</p>
+                    </div>
+                </li>
+            </ol>
         </div>
-    </section>
+    </div>
+</section>
+
+<script>
+(() => {
+    const stage = document.querySelector('.bs-stage');
+    if (!stage || !('IntersectionObserver' in window)) return;
+    stage.classList.add('js');
+    new IntersectionObserver(([e], o) => {
+        if (e.isIntersecting) { stage.classList.add('in'); o.disconnect(); }
+    }, { threshold: .2 }).observe(stage);
+})();
+</script>
 
     <!-- 6. GLOBAL REACH (Section AOS: fade-left) -->
     <section class="gem-reach-section position-relative" id="global-reach" data-aos="fade-right" data-aos-duration="700">
@@ -1828,7 +1888,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
 
                     <p class="gem-governance-panel__lead"
                       data-aos="fade-up" data-aos-duration="600" data-aos-delay="180">
-                        Banking reviews often involve detailed corporate information and ongoing requests. We help keep documents organized, responsibilities visible, and follow-up coordinated.
+                        Banking reviews often involve detailed corporate information and ongoing requests. We help keep documents organized, responsibilities visibleand follow-up coordinated.
                     </p>
 
                     <div class="gem-governance-panel__action d-none"
@@ -1855,7 +1915,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                         <div class="gem-governance-panel__item-copy">
                             <h3>Banking records</h3>
                             <p>
-                              Keep corporate, ownership, and signatory information organized for institutional requests.
+                              Keep corporate, ownershipand signatory information organized for institutional requests.
                             </p>
                         </div>
                         <svg class="gem-governance-panel__icon" viewBox="0 0 48 48" aria-hidden="true">
@@ -1870,7 +1930,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                         <div class="gem-governance-panel__item-copy">
                             <h3>Review requirements</h3>
                             <p>
-                              Track document requests, refresh dates, and follow-up actions from the relevant institution.
+                              Track document requests, refresh datesand follow-up actions from the relevant institution.
                             </p>
                         </div>
                         <svg class="gem-governance-panel__icon" viewBox="0 0 48 48" aria-hidden="true">
@@ -1885,7 +1945,7 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                         <div class="gem-governance-panel__item-copy">
                             <h3>Clear coordination</h3>
                             <p>
-                              Coordinate communication between your business, appointed advisers, and banking contacts.
+                              Coordinate communication between your business, appointed advisersand banking contacts.
                             </p>
                         </div>
                         <svg class="gem-governance-panel__icon" viewBox="0 0 48 48" aria-hidden="true">

@@ -25,7 +25,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
         "name": "Devotion Global Customer Service Provider",
         "url": "https://www.devotionglobal.com",
         "logo": "https://www.devotionglobal.com/assets/logo.png",
-        "description": "Global BPO and specialized financial customer service provider offering 24/7 fund support, compliance, and administration solutions.",
+        "description": "Global BPO and specialized financial customer service provider offering 24/7 fund support, complianceand administration solutions.",
         "contactPoint": {
         "@type": "ContactPoint",
         "contactType": "Customer Support",
@@ -40,7 +40,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
         "provider": {
         "@id": "https://www.devotionglobal.com/#organization"
         },
-        "description": "End-to-end fund administration, investor support, capital call execution, and regulatory KYC/AML verification.",
+        "description": "End-to-end fund administration, investor support, capital call executionand regulatory KYC/AML verification.",
         "areaServed": "Global",
         "category": "Fund Administration & Investor Support"
     },
@@ -53,7 +53,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
             "name": "What fund services does Devotion Global provide?",
             "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Devotion Global offers end-to-end fund administration, 24/7 investor relations support, NAV calculation support, KYC/AML compliance screening, capital call assistance, and escrow transaction handling."
+            "text": "Devotion Global offers end-to-end fund administration, 24/7 investor relations support, NAV calculation support, KYC/AML compliance screening, capital call assistanceand escrow transaction handling."
             }
         },
         {
@@ -61,7 +61,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
             "name": "How does Devotion Global ensure data security for financial funds?",
             "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Devotion Global adheres to SOC 1 Type II, SOC 2 Type II, and ISO 27001 standards, utilizing end-to-end encryption for all investor portal access and transaction data."
+            "text": "Devotion Global adheres to SOC 1 Type II, SOC 2 Type IIand ISO 27001 standards, utilizing end-to-end encryption for all investor portal access and transaction data."
             }
         }
         ]
@@ -84,7 +84,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     <p class="ip-eyebrow" style="text-transform: uppercase;" data-aos="fade-right">Institutional Grade Support</p>
                     <span class="ip-line ip-line--grow" style="margin: 1rem 0 1.5rem;"></span>
                     <h1 data-aos="fade-right" data-aos-delay="150">Devotion Global<br><span class="ip-gold">Fund Services</span></h1>
-                    <p data-aos="fade-right" data-aos-delay="300">Empowering investment managers, private equity funds, and venture firms with seamless global customer service, investor administration, and regulatory compliance solutions.</p>
+                    <p data-aos="fade-right" data-aos-delay="300">Empowering investment managers, private equity fundsand venture firms with seamless global customer service, investor administrationand regulatory compliance solutions.</p>
                     <a href="#contact" class="ip-btn" data-aos="fade-up" data-aos-delay="450">Request a Consultation</a>
                 </div>
             </div>
@@ -481,7 +481,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
 
                         <p class="ip-card__desc" itemprop="description">
                             Automated and manual Identity Verification (IDV),
-                            Anti-Money Laundering screening, and continuous
+                            Anti-Money Laundering screeningand continuous
                             investor compliance checkups.
                         </p>
 
@@ -515,7 +515,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
 
                         <p class="ip-card__desc" itemprop="description">
                             Precision management of capital call notifications,
-                            wire confirmation follow-ups, and dividend payout
+                            wire confirmation follow-upsand dividend payout
                             communication.
                         </p>
 
@@ -550,7 +550,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                         <p class="ip-card__desc" itemprop="description">
                             Dedicated technical assistance guiding fund clients
                             through reporting portal access, multi-factor
-                            authentication, and statement retrieval.
+                            authenticationand statement retrieval.
                         </p>
 
                     </article>
@@ -583,7 +583,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
 
                         <p class="ip-card__desc" itemprop="description">
                             Direct assistance with transaction reconciliation,
-                            subscription tracking, and escrow confirmation
+                            subscription trackingand escrow confirmation
                             workflows.
                         </p>
 
@@ -897,7 +897,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                                 <p>
                                     Full operational readiness tailored for
                                     funds domiciled in the US, Cayman Islands,
-                                    Luxembourg, Singapore, and Europe.
+                                    Luxembourg, Singaporeand Europe.
                                 </p>
                             </div>
 

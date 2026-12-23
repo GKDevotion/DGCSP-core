@@ -16,7 +16,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
     "name": "Devotion Global Customer Service Provider",
     "url": "https://www.devotionglobal.com",
     "logo": "https://www.devotionglobal.com/assets/logo.png",
-    "description": "Devotion Global specializes in corporate service provisioning, turnkey forex broker licensing, offshore registration, corporate banking setup, and compliance.",
+    "description": "Devotion Global specializes in corporate service provisioning, turnkey forex broker licensing, offshore registration, corporate banking setupand compliance.",
     "areaServed": "Global",
     "serviceType": "Forex Broker Licensing & Corporate Setup",
     "hasOfferCatalog": {
@@ -159,7 +159,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
         </h1>
 
         <p class="hero-v2-desc" data-aos="fade-up" data-aos-duration="750" data-aos-delay="120">
-          Devotion Global Customer Service Provider offers turnkey corporate structuring, offshore and onshore licensing, and regulatory support for international financial brokerages.
+          Devotion Global Customer Service Provider offers turnkey corporate structuring, offshore and onshore licensingand regulatory support for international financial brokerages.
         </p>
 
         <div data-aos="fade-up" data-aos-duration="750" data-aos-delay="220">
@@ -267,9 +267,9 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
     transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), filter 0.38s ease;
   }
 
-  .eco-node:hover .eco-3d-img {
+  /* .eco-node:hover .eco-3d-img {
     filter: drop-shadow(0 12px 18px rgba(179, 135, 54, 0.25));
-  }
+  } */
 
   /* Node Labels */
   .eco-label {
@@ -401,36 +401,36 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
           <!-- 1. Company Formation -->
           <div class="eco-node node-company" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="50">
             <span class="eco-label eco-label-gold">company formation</span>
-            <img src="<?= $img; ?>/company-information.png" alt="Company Formation" class="eco-3d-img">
+            <img src="<?= $img; ?>/company-information.svg" alt="Company Formation" class="eco-3d-img">
           </div>
 
           <!-- 2. Bank Account Opening -->
           <div class="eco-node node-banking" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="150">
-            <img src="<?= $img; ?>/bank-account-opening.png" alt="Bank Account Opening" class="eco-3d-img">
+            <img src="<?= $img; ?>/bank-account-opening.svg" alt="Bank Account Opening" class="eco-3d-img">
             <span class="eco-label">Bank account opening</span>
           </div>
 
           <!-- 3. Financial Compliance -->
           <div class="eco-node node-compliance" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="250">
-            <img src="<?= $img; ?>/finanical-compience.png" alt="Financial Compliance" class="eco-3d-img">
+            <img src="<?= $img; ?>/financial-compliance.svg" alt="Financial Compliance" class="eco-3d-img">
             <span class="eco-label">financial compliance</span>
           </div>
 
           <!-- 4. Securing Offshore Licenses -->
           <div class="eco-node node-offshore" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="350">
-            <img src="<?= $img; ?>/security-ofshore.png" alt="Securing Offshore Licenses" class="eco-3d-img">
+            <img src="<?= $img; ?>/securing-offshore-licenses.svg" alt="Securing Offshore Licenses" class="eco-3d-img">
             <span class="eco-label eco-label-gold">Securing Offshore Licenses</span>
           </div>
 
           <!-- 5. Forex Broker Licensing -->
           <div class="eco-node node-license" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="450">
-            <img src="<?= $img; ?>/forex-broker-licencing.png" alt="Forex Broker Licensing" class="eco-3d-img">
+            <img src="<?= $img; ?>/forex-broker-licensing.svg" alt="Forex Broker Licensing" class="eco-3d-img">
             <span class="eco-label eco-label-main">Forex Broker Licensing</span>
           </div>
 
           <!-- 6. Trading Platform Setup -->
           <div class="eco-node node-platform" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="550">
-            <img src="<?= $img; ?>/trading-platform-setup.png" alt="Trading Platform Setup" class="eco-3d-img">
+            <img src="<?= $img; ?>/trading-platform-setup.svg" alt="Trading Platform Setup" class="eco-3d-img">
             <span class="eco-label">trading platform setup</span>
           </div>
 
@@ -444,7 +444,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
             What is Forex Broker Licensing<br>by Devotion Global?
           </h2>
           <p class="overview-v2-desc">
-            Devotion Global provides an end-to-end Forex Broker Licensing framework that includes company formation, corporate bank account opening, CRM and trading platform setup, and financial compliance management. We assist clients in securing offshore licenses (Vanuatu VFSC, Mauritius FSC, Seychelles FSA) and onshore regulatory approvals (UK FCA, Cyprus CySEC, Labuan LFSA).
+            Devotion Global provides an end-to-end Forex Broker Licensing framework that includes company formation, corporate bank account opening, CRM and trading platform setupand financial compliance management. We assist clients in securing offshore licenses (Vanuatu VFSC, Mauritius FSC, Seychelles FSA) and onshore regulatory approvals (UK FCA, Cyprus CySEC, Labuan LFSA).
           </p>
         </div>
       </div>
@@ -575,136 +575,492 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
   </div>
 </section>
 
+<section id="jurisdiction-matrix-v2" class="matrix-v2-section">
+  <style>
+    .matrix-v2-section {
+      --gold: var(--gold-primary, #c49a45);
+      --gold-deep: var(--gold-hover, #a67d2e);
+      background-color: #ffffff;
+      padding: 90px 0 100px;
+    }
+
+    .matrix-v2-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 52px;
+    }
+
+    .matrix-v2-title {
+      font-size: clamp(1.75rem, 3vw, 2.35rem);
+      font-weight: 700;
+      color: #0b0d10;
+      margin-bottom: 12px;
+      letter-spacing: -0.3px;
+    }
+
+    .matrix-v2-subtitle {
+      font-size: 0.96rem;
+      line-height: 1.65;
+      color: #6b7280;
+      margin: 0;
+    }
+
+    /* Jurisdiction Block Card */
+    .matrix-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      background-color: #f9f9fb;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 26px 24px 30px;
+      overflow: hidden;
+      transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.36s ease,
+                  border-color 0.36s ease,
+                  background-color 0.36s ease;
+    }
+
+    .matrix-card:hover {
+      background-color: #ffffff;
+      transform: translateY(-8px);
+      border-color: #d4b475;
+      box-shadow: 0 18px 36px rgba(15, 23, 42, 0.08);
+    }
+
+    .matrix-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .matrix-tag {
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: #374151;
+      background-color: #eceae4;
+      padding: 5px 10px;
+      border-radius: 999px;
+      line-height: 1.2;
+    }
+
+    .matrix-cap-pill {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--gold-deep);
+      background-color: rgba(196, 154, 69, 0.14);
+      border: 1px solid rgba(196, 154, 69, 0.32);
+      padding: 5px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+      line-height: 1.2;
+    }
+
+    .matrix-jur-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #0b0d10;
+      margin: 0 0 18px;
+      line-height: 1.3;
+    }
+
+    .matrix-specs {
+      display: grid;
+      gap: 12px;
+      padding: 16px 0;
+      border-top: 1px solid #e5e7eb;
+      border-bottom: 1px solid #e5e7eb;
+      margin-bottom: 18px;
+    }
+
+    .matrix-spec-item {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .matrix-spec-label {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #6b7280;
+      font-weight: 600;
+    }
+
+    .matrix-spec-value {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #111827;
+    }
+
+    /* Visual Capital Meter */
+    .matrix-meter-wrap {
+      margin-top: auto;
+    }
+
+    .matrix-meter-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+      color: #6b7280;
+      margin-bottom: 7px;
+    }
+
+    .matrix-meter-head strong {
+      color: var(--gold-deep);
+      font-weight: 700;
+    }
+
+    .matrix-meter-track {
+      width: 100%;
+      height: 6px;
+      background-color: #e5e7eb;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .matrix-meter-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #d4b475, var(--gold));
+      transition: width 0.45s ease;
+    }
+
+    .meter-low { width: 28%; }
+    .meter-moderate { width: 62%; }
+    .meter-high { width: 94%; }
+
+    /* Bottom Line: Centered Default -> Full Width on Hover */
+    .matrix-card-bar {
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      transform: translateX(-50%);
+      width: 72px;
+      height: 3px;
+      border-radius: 999px 999px 0 0;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      transition: width 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+                  background 0.35s ease;
+    }
+
+    .matrix-card:hover .matrix-card-bar {
+      width: 100%;
+      border-radius: 0;
+      background: var(--gold);
+    }
+
+    @media (max-width: 575.98px) {
+      .matrix-v2-section {
+        padding: 65px 0 75px;
+      }
+      .matrix-v2-header {
+        margin-bottom: 36px;
+      }
+      .matrix-card {
+        padding: 22px 20px 28px;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <!-- Section Header -->
+    <div class="matrix-v2-header" data-aos="fade-up" data-aos-duration="750">
+      <h2 class="matrix-v2-title">Jurisdiction Comparison Matrix</h2>
+      <p class="matrix-v2-subtitle">
+        Select the jurisdiction that aligns with your capital requirements and operating timeline.
+      </p>
+    </div>
+
+    <!-- 4 Jurisdiction Blocks -->
+    <div class="row g-4">
+
+      <!-- 1. Vanuatu -->
+      <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-duration="650" data-aos-delay="100">
+        <div class="matrix-card">
+          <div class="matrix-card-top">
+            <span class="matrix-tag">Offshore / Emerging</span>
+            <span class="matrix-cap-pill">Low Capital</span>
+          </div>
+          <h3 class="matrix-jur-title">Vanuatu (VFSC)</h3>
+          <div class="matrix-specs">
+            <div class="matrix-spec-item">
+              <span class="matrix-spec-label">License Type</span>
+              <span class="matrix-spec-value">Financial Dealers License</span>
+            </div>
+            <div class="matrix-spec-item">
+              <span class="matrix-spec-label">Est. Timeline</span>
+              <span class="matrix-spec-value">2 – 3 Months</span>
+            </div>
+          </div>
+          <div class="matrix-meter-wrap">
+            <div class="matrix-meter-head">
+              <span>Capital Requirement</span>
+              <strong>Low</strong>
+            </div>
+            <div class="matrix-meter-track">
+              <div class="matrix-meter-fill meter-low"></div>
+            </div>
+          </div>
+          <div class="matrix-card-bar" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- 2. Mauritius -->
+      <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-duration="650" data-aos-delay="180">
+        <div class="matrix-card">
+          <div class="matrix-card-top">
+            <span class="matrix-tag">Mid-Shore Preferred</span>
+            <span class="matrix-cap-pill">Moderate</span>
+          </div>
+          <h3 class="matrix-jur-title">Mauritius (FSC)</h3>
+          <div class="matrix-specs">
+            <div class="matrix-spec-item">
+              <span class="matrix-spec-label">License Type</span>
+              <span class="matrix-spec-value">SEC / Investment Dealer</span>
+            </div>
+            <div class="matrix-spec-item">
+              <span class="matrix-spec-label">Est. Timeline</span>
+              <span class="matrix-spec-value">3 – 5 Months</span>
+            </div>
+          </div>
+          <div class="matrix-meter-wrap">
+            <div class="matrix-meter-head">
+              <span>Capital Requirement</span>
+              <strong>Moderate</strong>
+            </div>
+            <div class="matrix-meter-track">
+              <div class="matrix-meter-fill meter-moderate"></div>
+            </div>
+          </div>
+          <div class="matrix-card-bar" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- 3. Labuan, Malaysia -->
+      <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-duration="650" data-aos-delay="260">
+        <div class="matrix-card">
+          <div class="matrix-card-top">
+            <span class="matrix-tag">Asian Financial Hub</span>
+            <span class="matrix-cap-pill">Moderate</span>
+          </div>
+          <h3 class="matrix-jur-title">Labuan, Malaysia (LFSA)</h3>
+          <div class="matrix-specs">
+            <div class="matrix-spec-item">
+              <span class="matrix-spec-label">License Type</span>
+              <span class="matrix-spec-value">Money Broking License</span>
+            </div>
+            <div class="matrix-spec-item">
+              <span class="matrix-spec-label">Est. Timeline</span>
+              <span class="matrix-spec-value">4 – 6 Months</span>
+            </div>
+          </div>
+          <div class="matrix-meter-wrap">
+            <div class="matrix-meter-head">
+              <span>Capital Requirement</span>
+              <strong>Moderate</strong>
+            </div>
+            <div class="matrix-meter-track">
+              <div class="matrix-meter-fill meter-moderate"></div>
+            </div>
+          </div>
+          <div class="matrix-card-bar" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- 4. Cyprus -->
+      <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-duration="650" data-aos-delay="340">
+        <div class="matrix-card">
+          <div class="matrix-card-top">
+            <span class="matrix-tag">Tier-1 Onshore</span>
+            <span class="matrix-cap-pill">High Capital</span>
+          </div>
+          <h3 class="matrix-jur-title">Cyprus (CySEC)</h3>
+          <div class="matrix-specs">
+            <div class="matrix-spec-item">
+              <span class="matrix-spec-label">License Type</span>
+              <span class="matrix-spec-value">CIF (EU Passporting)</span>
+            </div>
+            <div class="matrix-spec-item">
+              <span class="matrix-spec-label">Est. Timeline</span>
+              <span class="matrix-spec-value">6 – 9 Months</span>
+            </div>
+          </div>
+          <div class="matrix-meter-wrap">
+            <div class="matrix-meter-head">
+              <span>Capital Requirement</span>
+              <strong>High</strong>
+            </div>
+            <div class="matrix-meter-track">
+              <div class="matrix-meter-fill meter-high"></div>
+            </div>
+          </div>
+          <div class="matrix-card-bar" aria-hidden="true"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 <!-- =========================================
      THEME 2 - SECTION 4: OUR LICENSING & CORPORATE SERVICES (ADD TO YOUR EXISTING CSS)
 ========================================= -->
-<style>
-  .licensing-services-v2 {
-    background-color: #ececf0;
-    padding: 90px 0 100px;
-  }
-
-  /* Header */
-  .services-v2-header {
-    text-align: center;
-    max-width: 540px;
-    margin: 0 auto 88px;
-  }
-
-  .services-v2-title {
-    font-size: clamp(1.75rem, 3vw, 2.35rem);
-    font-weight: 700;
-    color: #0b0d10;
-    margin-bottom: 14px;
-    letter-spacing: -0.3px;
-  }
-
-  .services-v2-subtitle {
-    font-size: 0.96rem;
-    line-height: 1.65;
-    color: #6b7280;
-    margin: 0;
-  }
-
-  /* Service Card with Overlapping 3D Top Icon */
-  .service-v2-card {
-    position: relative;
-    background-color: #ffffff;
-    border: 1px solid #e2e4ea;
-    border-radius: 16px;
-    padding: 78px 30px 50px;
-    height: 100%;
-    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
-    transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
-                box-shadow 0.38s ease,
-                border-color 0.38s ease;
-  }
-
-  .service-v2-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 18px 36px rgba(15, 23, 42, 0.09);
-    border-color: #d4b475;
-  }
-
-  /* Top Overlapping 3D Illustration */
-  .service-v2-icon-wrap {
-    position: absolute;
-    top: -58px;
-    left: 24px;
-    width: 112px;
-    height: 104px;
-    display: flex;
-    align-items: flex-end;
-    justify-content: flex-start;
-    pointer-events: none;
-    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
-  }
-
-  .service-v2-icon-wrap img {
-    max-width: 100%;
-    max-height: 100%;
-    object-fit: contain;
-    mix-blend-mode: multiply;
-    filter: drop-shadow(0 8px 14px rgba(15, 30, 54, 0.14));
-  }
-
-  .service-v2-card:hover .service-v2-icon-wrap {
-    transform: translateY(-7px) scale(1.06);
-  }
-
-  .service-v2-card-title {
-    font-size: 1.25rem;
-    font-weight: 700;
-    color: #0b0d10;
-    line-height: 1.3;
-    margin-bottom: 16px;
-  }
-
-  .service-v2-divider {
-    width: 72px;
-    height: 2px;
-    background-color: var(--gold-primary);
-    margin-bottom: 18px;
-    transition: width 0.35s ease;
-  }
-
-  .service-v2-card:hover .service-v2-divider {
-    width: 105px;
-  }
-
-  .service-v2-desc {
-    font-size: 0.88rem;
-    line-height: 1.72;
-    color: #4b5563;
-    margin: 0;
-  }
-
-  /* Tablet & Mobile Spacing for Top Overlapping Icons */
-  @media (max-width: 1199.98px) {
-    .services-v2-cards-row {
-      row-gap: 72px;
-    }
-  }
-
-  @media (max-width: 575.98px) {
-    .licensing-services-v2 {
-      padding: 65px 0 75px;
-    }
-    .services-v2-header {
-      margin-bottom: 76px;
-    }
-    .service-v2-card {
-      padding: 62px 22px 28px;
-    }
-  }
-</style>
-
-<!-- =========================================
-     THEME 2 - SECTION 4: HTML CONTENT
-========================================= -->
 <section id="corporate-services" class="licensing-services-v2">
-  <div class="container">
+  <style>
+    .licensing-services-v2 {
+      --gold: var(--gold-primary, #c49a45);
+      background-color: #ececf0;
+      padding: 90px 0 100px;
+    }
 
+    /* Header */
+    .services-v2-header {
+      text-align: center;
+      /* max-width: 560px; */
+      margin: 0 auto 50px;
+    }
+
+    .services-v2-title {
+      font-size: clamp(1.75rem, 3vw, 2.35rem);
+      font-weight: 700;
+      color: #0b0d10;
+      margin-bottom: 14px;
+      letter-spacing: -0.3px;
+    }
+
+    .services-v2-subtitle {
+      font-size: 0.96rem;
+      line-height: 1.65;
+      color: #6b7280;
+      margin: 0;
+    }
+
+    /* Service Card */
+    .service-v2-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background-color: #ffffff;
+      border: 1px solid #e2e4ea;
+      border-radius: 16px;
+      padding: 28px 26px 34px;
+      height: 100%;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+      transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.38s ease,
+                  border-color 0.38s ease;
+    }
+
+    .service-v2-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 18px 36px rgba(15, 23, 42, 0.09);
+      border-color: #d4b475;
+    }
+
+    /* Top Row: Title Left, SVG Icon Right */
+    .service-v2-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .service-v2-card-title {
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: #0b0d10;
+      line-height: 1.3;
+      margin: 0;
+      flex: 1 1 auto;
+    }
+
+    .service-v2-icon-wrap {
+      flex: 0 0 58px;
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      /* background-color: #f7f4ec; */
+      border: 1px solid rgba(196, 154, 69, 0.22);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      /* padding: 10px; */
+      pointer-events: none;
+      transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+                  background-color 0.35s ease,
+                  border-color 0.35s ease;
+    }
+
+    .service-v2-icon-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: drop-shadow(0 4px 8px rgba(15, 30, 54, 0.08));
+    }
+
+    .service-v2-card:hover .service-v2-icon-wrap {
+      transform: translateY(-3px) scale(1.06);
+      background-color: #efe7d4;
+      border-color: rgba(196, 154, 69, 0.5);
+    }
+
+    /* Description */
+    .service-v2-desc {
+      font-size: 1rem;
+      line-height: 1.7;
+      color: #4b5563;
+      margin: 0;
+      flex: 1 1 auto;
+    }
+
+    /* Bottom Line: Centered by Default -> Full Card Width on Hover */
+    .service-v2-divider {
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      transform: translateX(-50%);
+      width: 72px;
+      height: 3px;
+      border-radius: 999px 999px 0 0;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      transition: width 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+                  background 0.35s ease;
+    }
+
+    .service-v2-card:hover .service-v2-divider {
+      width: 100%;
+      border-radius: 0;
+      background: var(--gold);
+    }
+
+    @media (max-width: 575.98px) {
+      .licensing-services-v2 {
+        padding: 65px 0 75px;
+      }
+      .services-v2-header {
+        margin-bottom: 40px;
+      }
+      .service-v2-card {
+        padding: 24px 20px 30px;
+      }
+      .service-v2-icon-wrap {
+        flex-basis: 50px;
+        width: 50px;
+        height: 50px;
+        padding: 8px;
+      }
+    }
+  </style>
+
+  <div class="container">
     <!-- Header -->
     <div class="services-v2-header" data-aos="fade-up" data-aos-duration="750">
       <h2 class="services-v2-title">Our Licensing &amp; Corporate Services</h2>
@@ -719,61 +1075,68 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
       <!-- Card 1: Offshore Licensing -->
       <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-duration="750" data-aos-delay="100">
         <div class="service-v2-card">
-          <div class="service-v2-icon-wrap">
-            <img src="<?= $img; ?>/offshore-licensing.png" alt="Offshore Licensing">
+          <div class="service-v2-top">
+            <h3 class="service-v2-card-title">Offshore<br>Licensing</h3>
+            <div class="service-v2-icon-wrap">
+              <img src="<?= $img; ?>/OffshoreLicensing.svg" alt="Offshore Licensing">
+            </div>
           </div>
-          <h3 class="service-v2-card-title">Offshore<br>Licensing</h3>
-          <div class="service-v2-divider"></div>
           <p class="service-v2-desc">
             Rapid registration in Vanuatu (VFSC), Mauritius (FSC), or Seychelles (FSA). Ideal for emerging brokers seeking minimal capital requirements and speedy setup.
           </p>
+          <div class="service-v2-divider" aria-hidden="true"></div>
         </div>
       </div>
 
       <!-- Card 2: Tier-1 Onshore Setup -->
       <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-duration="750" data-aos-delay="200">
         <div class="service-v2-card">
-          <div class="service-v2-icon-wrap">
-            <img src="<?= $img; ?>/tier-1-onshore.png" alt="Tier-1 Onshore Setup">
+          <div class="service-v2-top">
+            <h3 class="service-v2-card-title">Tier-1<br>Onshore Setup</h3>
+            <div class="service-v2-icon-wrap">
+              <img src="<?= $img; ?>/Tier-1-Onshore-Setup.svg" alt="Tier-1 Onshore Setup">
+            </div>
           </div>
-          <h3 class="service-v2-card-title">Tier-1<br>Onshore Setup</h3>
-          <div class="service-v2-divider"></div>
           <p class="service-v2-desc">
             Establish high credibility in regulated environments such as Cyprus (CySEC), the UK (FCA), or Australia (ASIC) with full passporting rights.
           </p>
+          <div class="service-v2-divider" aria-hidden="true"></div>
         </div>
       </div>
 
       <!-- Card 3: Corporate Banking & PSPs -->
       <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-duration="750" data-aos-delay="300">
         <div class="service-v2-card">
-          <div class="service-v2-icon-wrap">
-            <img src="<?= $img; ?>/corporate-banking.png" alt="Corporate Banking & PSPs">
+          <div class="service-v2-top">
+            <h3 class="service-v2-card-title">Corporate<br>Banking &amp; PSPs</h3>
+            <div class="service-v2-icon-wrap">
+              <img src="<?= $img; ?>/Corporate-Banking-PSPs.svg" alt="Corporate Banking & PSPs">
+            </div>
           </div>
-          <h3 class="service-v2-card-title">Corporate<br>Banking &amp; PSPs</h3>
-          <div class="service-v2-divider"></div>
           <p class="service-v2-desc">
-            Secure multi-currency corporate accounts, client segregated bank accounts, and integrated Payment Service Providers (PSPs) for smooth processing.
+            Secure multi-currency corporate accounts, client segregated bank accountsand integrated Payment Service Providers (PSPs) for smooth processing.
           </p>
+          <div class="service-v2-divider" aria-hidden="true"></div>
         </div>
       </div>
 
       <!-- Card 4: Turnkey Tech Integration -->
       <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-duration="750" data-aos-delay="400">
         <div class="service-v2-card">
-          <div class="service-v2-icon-wrap">
-            <img src="<?= $img; ?>/turn-key-tech.png" alt="Turnkey Tech Integration">
+          <div class="service-v2-top">
+            <h3 class="service-v2-card-title">Turnkey Tech<br>Integration</h3>
+            <div class="service-v2-icon-wrap">
+              <img src="<?= $img; ?>/Turnkey-Tech-Integration.svg" alt="Turnkey Tech Integration">
+            </div>
           </div>
-          <h3 class="service-v2-card-title">Turnkey Tech<br>Integration</h3>
-          <div class="service-v2-divider"></div>
           <p class="service-v2-desc">
-            Deploy custom FX CRM systems, client portals, Liquidity Provider (LP) bridge connectivity, and trading platforms ready for client onboarding.
+            Deploy custom FX CRM systems, client portals, Liquidity Provider (LP) bridge connectivityand trading platforms ready for client onboarding.
           </p>
+          <div class="service-v2-divider" aria-hidden="true"></div>
         </div>
       </div>
 
     </div>
-
   </div>
 </section>
 
@@ -1136,184 +1499,6 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
   }
 </style>
 
-<!-- =========================================
-     THEME 2 - SECTION 6: JURISDICTION COMPARISON MATRIX (NO VERTICAL SCROLL - FULL HEIGHT)
-========================================= -->
-<style>
-  .matrix-v2-section {
-    background-color: #ececf0;
-    padding: 90px 0 100px;
-  }
-
-  .matrix-v2-header {
-    text-align: center;
-    margin-bottom: 42px;
-  }
-
-  .matrix-v2-title {
-    font-size: clamp(1.75rem, 3vw, 2.35rem);
-    font-weight: 700;
-    color: #0b0d10;
-    margin-bottom: 12px;
-    letter-spacing: -0.3px;
-  }
-
-  .matrix-v2-subtitle {
-    font-size: 0.94rem;
-    color: #6b7280;
-    margin: 0;
-  }
-
-  .matrix-v2-wrapper {
-    max-width: 1140px;
-    margin: 0 auto;
-    height: auto;
-    max-height: none;
-    overflow: visible;
-  }
-
-  /* Ensure no internal vertical scrollbar is ever created */
-  .matrix-v2-wrapper .table-responsive {
-    height: auto !important;
-    max-height: none !important;
-    overflow-y: visible !important;
-    overflow-x: auto;
-  }
-
-  .matrix-v2-table {
-    width: 100%;
-    height: auto;
-    border-collapse: collapse;
-    margin-bottom: 0;
-  }
-
-  /* Header Bar matching warm stone tint in screenshot */
-  .matrix-v2-table thead th {
-    background-color: #dedbd4;
-    color: #111827;
-    font-size: 0.9rem;
-    font-weight: 700;
-    padding: 15px 18px;
-    border: none;
-    white-space: nowrap;
-  }
-
-  .matrix-v2-table thead th:last-child {
-    text-align: right;
-  }
-
-  /* Body Rows with clean bottom hairline dividers */
-  .matrix-v2-table tbody tr {
-    border-bottom: 1px solid #d5d7dc;
-    transition: background-color 0.28s ease, transform 0.28s ease;
-  }
-
-  .matrix-v2-table tbody tr:hover {
-    background-color: rgba(255, 255, 255, 0.65);
-  }
-
-  .matrix-v2-table tbody td {
-    padding: 18px 18px;
-    font-size: 0.9rem;
-    color: #374151;
-    vertical-align: middle;
-    border: none;
-    white-space: nowrap;
-  }
-
-  .matrix-v2-jur {
-    font-weight: 600;
-    color: #111827 !important;
-  }
-
-  .matrix-v2-cap {
-    text-align: right !important;
-    font-weight: 700;
-    color: var(--gold-primary) !important;
-    transition: transform 0.25s ease, color 0.25s ease;
-  }
-
-  .matrix-v2-table tbody tr:hover .matrix-v2-cap {
-    transform: translateX(-3px);
-    color: var(--gold-hover) !important;
-  }
-
-  @media (max-width: 767.98px) {
-    .matrix-v2-section {
-      padding: 65px 0 75px;
-    }
-    .matrix-v2-table thead th,
-    .matrix-v2-table tbody td {
-      padding: 14px 12px;
-      font-size: 0.84rem;
-    }
-  }
-</style>
-
-<!-- =========================================
-     THEME 2 - SECTION 6: HTML CONTENT
-========================================= -->
-<section id="jurisdiction-matrix-v2" class="matrix-v2-section">
-  <div class="container">
-
-    <!-- Section Header -->
-    <div class="matrix-v2-header" data-aos="fade-up" data-aos-duration="750">
-      <h2 class="matrix-v2-title">Jurisdiction Comparison Matrix</h2>
-      <p class="matrix-v2-subtitle">
-        Select the jurisdiction that aligns with your capital requirements and operating timeline.
-      </p>
-    </div>
-
-    <!-- Full-Height Comparison Table (All Rows Visible Without Vertical Scroll) -->
-    <div class="matrix-v2-wrapper" data-aos="fade-up" data-aos-duration="800" data-aos-delay="120">
-      <div class="table-responsive">
-        <table class="table matrix-v2-table">
-          <thead>
-            <tr>
-              <th>Jurisdiction</th>
-              <th>License Type</th>
-              <th>Est. Timeline</th>
-              <th>Reputation Level</th>
-              <th>Min. Capital</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr data-aos="fade-up" data-aos-duration="600" data-aos-delay="150">
-              <td class="matrix-v2-jur">Vanuatu (VFSC)</td>
-              <td>Financial Dealers License</td>
-              <td>2 - 3 Months</td>
-              <td>Offshore / Emerging</td>
-              <td class="matrix-v2-cap">Low</td>
-            </tr>
-            <tr data-aos="fade-up" data-aos-duration="600" data-aos-delay="220">
-              <td class="matrix-v2-jur">Mauritius (FSC)</td>
-              <td>SEC / Investment Dealer</td>
-              <td>3 - 5 Months</td>
-              <td>Mid-Shore Preferred</td>
-              <td class="matrix-v2-cap">Moderate</td>
-            </tr>
-            <tr data-aos="fade-up" data-aos-duration="600" data-aos-delay="290">
-              <td class="matrix-v2-jur">Labuan, Malaysia (LFSA)</td>
-              <td>Money Broking License</td>
-              <td>4 - 6 Months</td>
-              <td>Asian Financial Hub</td>
-              <td class="matrix-v2-cap">Moderate</td>
-            </tr>
-            <tr data-aos="fade-up" data-aos-duration="600" data-aos-delay="360">
-              <td class="matrix-v2-jur">Cyprus (CySEC)</td>
-              <td>CIF (EU Passporting)</td>
-              <td>6 - 9 Months</td>
-              <td>Tier-1 Onshore</td>
-              <td class="matrix-v2-cap">High</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-  </div>
-</section>
-
 
 <!-- =========================================
      THEME 2 - SECTION 7: LAUNCH YOUR BROKERAGE CTA (ADD TO YOUR EXISTING CSS)
@@ -1413,7 +1598,7 @@ $faqArt = BASE_URL . BASE_FOLDER . '/assets/images/faq-art.webp';
             With Devotion Global
           </h2>
           <p class="launch-cta-v2-desc">
-            Speak with our corporate licensing specialists to discuss your business model, timeline, and jurisdiction selection.
+            Speak with our corporate licensing specialists to discuss your business model, timelineand jurisdiction selection.
           </p>
           <a href="#contact" class="btn-v2-expert-pill">
             Consult an Expert Today

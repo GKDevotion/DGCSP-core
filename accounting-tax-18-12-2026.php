@@ -26,7 +26,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                 "@id": "https://www.devotioncsp.com/#organization"
             },
             "serviceType": "Financial & Tax Advisory Services",
-            "description": "Full-spectrum accounting, bookkeeping, VAT filing, corporate tax compliance, transfer pricing, and fractional CFO advisory services for global enterprises.",
+            "description": "Full-spectrum accounting, bookkeeping, VAT filing, corporate tax compliance, transfer pricingand fractional CFO advisory services for global enterprises.",
             "areaServed": "Global",
             "hasOfferCatalog": {
                 "@type": "OfferCatalog",
@@ -114,7 +114,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                     "name": "How does Devotion Global CSP handle multi-jurisdictional tax filings?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Devotion Global CSP leverages localized tax experts across major financial hubs to ensure all statutory income tax returns, VAT/GST filings, and financial reports strictly comply with regional tax authority mandates."
+                        "text": "Devotion Global CSP leverages localized tax experts across major financial hubs to ensure all statutory income tax returns, VAT/GST filingsand financial reports strictly comply with regional tax authority mandates."
                     }
                 },
                 {
@@ -130,7 +130,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                     "name": "How does cross-border tax advisory benefit multinational entities?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Cross-border tax planning optimizes double-taxation treaties, ensures BEPS and transfer pricing compliance, minimizes tax exposure, and harmonizes financial reporting across regional subsidiaries."
+                        "text": "Cross-border tax planning optimizes double-taxation treaties, ensures BEPS and transfer pricing compliance, minimizes tax exposureand harmonizes financial reporting across regional subsidiaries."
                     }
                 },
                 {
@@ -138,7 +138,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                     "name": "What comprehensive tax and accounting services does Devotion Global CSP offer?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Devotion Global CSP provides ten core financial service modules: Bookkeeping Services, Financial Reporting, Payroll Processing, VAT/GST Filings, Corporate Tax Compliance, Tax Advisory, International Tax Planning, Transfer Pricing, Audit Support, and Strategic CFO Services."
+                        "text": "Devotion Global CSP provides ten core financial service modules: Bookkeeping Services, Financial Reporting, Payroll Processing, VAT/GST Filings, Corporate Tax Compliance, Tax Advisory, International Tax Planning, Transfer Pricing, Audit Supportand Strategic CFO Services."
                     }
                 },
                 {
@@ -146,7 +146,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                     "name": "Can you manage VAT / GST registration and returns in several countries?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Yes. Devotion Global CSP handles cross-border VAT / GST registration, periodical return preparation, input tax credit optimization, and tax authority query resolution for multinational entities."
+                        "text": "Yes. Devotion Global CSP handles cross-border VAT / GST registration, periodical return preparation, input tax credit optimizationand tax authority query resolution for multinational entities."
                     }
                 },
                 {
@@ -154,7 +154,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                     "name": "Do you support statutory audits and external auditor requests?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Yes. Our audit support covers audit file preparation, documentation aggregation, liaison with external statutory auditors, internal control evaluations, and remediation of audit findings."
+                        "text": "Yes. Our audit support covers audit file preparation, documentation aggregation, liaison with external statutory auditors, internal control evaluationsand remediation of audit findings."
                     }
                 }
             ]
@@ -177,7 +177,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                     <p class="ip-eyebrow" data-aos="fade-right">Devotion Global CSP Solutions</p>
                     <span class="ip-line ip-line--grow" style="margin: 1rem 0 1.5rem;"></span>
                     <h1 data-aos="fade-right" data-aos-delay="150">Global Accounting &amp;<br><span class="ip-gold">Tax Advisory</span></h1>
-                    <p data-aos="fade-right" data-aos-delay="300">Streamline global financial reporting, ensure multi-jurisdictional tax compliance, and optimize international enterprise operations under one unified platform.</p>
+                    <p data-aos="fade-right" data-aos-delay="300">Streamline global financial reporting, ensure multi-jurisdictional tax complianceand optimize international enterprise operations under one unified platform.</p>
                     <a href="#contact" class="ip-btn" data-aos="fade-up" data-aos-delay="450">Request Consultation</a>
                 </div>
             </div>
@@ -322,7 +322,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                 <div class="col-lg-6" data-aos="fade-left" data-aos-delay="150">
                     <h2 class="ip-title">What are Global Accounting &amp; Corporate Tax Services?</h2>
                     <span class="ip-line"></span>
-                    <p><strong>Global Accounting &amp; Tax Advisory</strong> encompasses multi-currency bookkeeping, statutory financial reporting, international payroll processing, corporate tax compliance, transfer pricing, and fractional CFO advisory, ensuring international entities remain legally compliant across every operational jurisdiction.</p>
+                    <p><strong>Global Accounting &amp; Tax Advisory</strong> encompasses multi-currency bookkeeping, statutory financial reporting, international payroll processing, corporate tax compliance, transfer pricingand fractional CFO advisory, ensuring international entities remain legally compliant across every operational jurisdiction.</p>
                 </div>
             </div>
         </div>
@@ -364,7 +364,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                             <img src="<?= $img ?>/financial-report.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy">
                         </div>
                         <span class="ip-card__divider"></span>
-                        <p class="ip-card__desc" itemprop="description">Consolidated balance sheets, income statements, and management accounts optimized for stakeholders and audits.</p>
+                        <p class="ip-card__desc" itemprop="description">Consolidated balance sheets, income statementsand management accounts optimized for stakeholders and audits.</p>
                         <ul class="ip-card__list">
                             <li>IFRS / GAAP financial statements</li>
                             <li>Profit &amp; Loss statement generation</li>
@@ -380,7 +380,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                             <img src="<?= $img ?>/payroll-procesing.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy">
                         </div>
                         <span class="ip-card__divider"></span>
-                        <p class="ip-card__desc" itemprop="description">Compliant multi-country payroll calculations, statutory social security deductions, and direct employee disbursements.</p>
+                        <p class="ip-card__desc" itemprop="description">Compliant multi-country payroll calculations, statutory social security deductionsand direct employee disbursements.</p>
                         <ul class="ip-card__list">
                             <li>Gross-to-net pay calculations</li>
                             <li>Statutory withholding &amp; tax filings</li>
@@ -396,7 +396,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                             <img src="<?= $img ?>/vat-gst.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy">
                         </div>
                         <span class="ip-card__divider"></span>
-                        <p class="ip-card__desc" itemprop="description">End-to-end indirect tax registration, return preparations, and cross-border value-added tax compliance.</p>
+                        <p class="ip-card__desc" itemprop="description">End-to-end indirect tax registration, return preparationsand cross-border value-added tax compliance.</p>
                         <ul class="ip-card__list">
                             <li>Cross-border VAT / GST registration</li>
                             <li>Periodical return preparations</li>
@@ -412,7 +412,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                             <img src="<?= $img ?>/corporate-tax.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy">
                         </div>
                         <span class="ip-card__divider"></span>
-                        <p class="ip-card__desc" itemprop="description">Annual corporate income tax calculations, filing submissions, and proactive local tax liability management.</p>
+                        <p class="ip-card__desc" itemprop="description">Annual corporate income tax calculations, filing submissionsand proactive local tax liability management.</p>
                         <ul class="ip-card__list">
                             <li>Annual corporate tax returns</li>
                             <li>Tax provision calculations</li>
@@ -460,7 +460,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                             <img src="<?= $img ?>/transfer-pricing.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy">
                         </div>
                         <span class="ip-card__divider"></span>
-                        <p class="ip-card__desc" itemprop="description">Arm's-length documentation, intercompany pricing policies, and compliance with OECD guidelines.</p>
+                        <p class="ip-card__desc" itemprop="description">Arm's-length documentation, intercompany pricing policiesand compliance with OECD guidelines.</p>
                         <ul class="ip-card__list">
                             <li>Transfer pricing documentation</li>
                             <li>Intercompany agreement review</li>
@@ -476,7 +476,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                             <img src="<?= $img ?>/audit-support.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy">
                         </div>
                         <span class="ip-card__divider"></span>
-                        <p class="ip-card__desc" itemprop="description">Audit readiness preparation, documentation aggregation, and liaison with external statutory auditors.</p>
+                        <p class="ip-card__desc" itemprop="description">Audit readiness preparation, documentation aggregationand liaison with external statutory auditors.</p>
                         <ul class="ip-card__list">
                             <li>Audit file preparation</li>
                             <li>Auditor liaison management</li>
@@ -530,7 +530,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                         <button class="ip-acc-btn" type="button" aria-expanded="true" aria-controls="ipFaq0" id="ipFaqBtn0">
                             <span>How does Devotion Global CSP handle multi-jurisdictional tax filings?</span><span class="ip-acc-icon" aria-hidden="true"></span>
                         </button>
-                        <div class="ip-acc-panel" id="ipFaq0" role="region" aria-labelledby="ipFaqBtn0"><div><p>Devotion Global CSP leverages localized tax experts across major financial hubs to ensure all statutory income tax returns, VAT/GST filings, and financial reports strictly comply with regional tax authority mandates.</p></div></div>
+                        <div class="ip-acc-panel" id="ipFaq0" role="region" aria-labelledby="ipFaqBtn0"><div><p>Devotion Global CSP leverages localized tax experts across major financial hubs to ensure all statutory income tax returns, VAT/GST filingsand financial reports strictly comply with regional tax authority mandates.</p></div></div>
                     </div>
                     <div class="ip-acc-item" data-aos="fade-left" data-aos-delay="80">
                         <button class="ip-acc-btn" type="button" aria-expanded="false" aria-controls="ipFaq1" id="ipFaqBtn1">
@@ -542,25 +542,25 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                         <button class="ip-acc-btn" type="button" aria-expanded="false" aria-controls="ipFaq2" id="ipFaqBtn2">
                             <span>How does cross-border tax advisory benefit multinational entities?</span><span class="ip-acc-icon" aria-hidden="true"></span>
                         </button>
-                        <div class="ip-acc-panel" id="ipFaq2" role="region" aria-labelledby="ipFaqBtn2"><div><p>Cross-border tax planning optimizes double-taxation treaties, ensures BEPS and transfer pricing compliance, minimizes tax exposure, and harmonizes financial reporting across regional subsidiaries.</p></div></div>
+                        <div class="ip-acc-panel" id="ipFaq2" role="region" aria-labelledby="ipFaqBtn2"><div><p>Cross-border tax planning optimizes double-taxation treaties, ensures BEPS and transfer pricing compliance, minimizes tax exposureand harmonizes financial reporting across regional subsidiaries.</p></div></div>
                     </div>
                     <div class="ip-acc-item" data-aos="fade-left" data-aos-delay="240">
                         <button class="ip-acc-btn" type="button" aria-expanded="false" aria-controls="ipFaq3" id="ipFaqBtn3">
                             <span>What comprehensive tax and accounting services does Devotion Global CSP offer?</span><span class="ip-acc-icon" aria-hidden="true"></span>
                         </button>
-                        <div class="ip-acc-panel" id="ipFaq3" role="region" aria-labelledby="ipFaqBtn3"><div><p>Devotion Global CSP provides ten core financial service modules: Bookkeeping Services, Financial Reporting, Payroll Processing, VAT/GST Filings, Corporate Tax Compliance, Tax Advisory, International Tax Planning, Transfer Pricing, Audit Support, and Strategic CFO Services.</p></div></div>
+                        <div class="ip-acc-panel" id="ipFaq3" role="region" aria-labelledby="ipFaqBtn3"><div><p>Devotion Global CSP provides ten core financial service modules: Bookkeeping Services, Financial Reporting, Payroll Processing, VAT/GST Filings, Corporate Tax Compliance, Tax Advisory, International Tax Planning, Transfer Pricing, Audit Supportand Strategic CFO Services.</p></div></div>
                     </div>
                     <div class="ip-acc-item" data-aos="fade-left" data-aos-delay="320">
                         <button class="ip-acc-btn" type="button" aria-expanded="false" aria-controls="ipFaq4" id="ipFaqBtn4">
                             <span>Can you manage VAT / GST registration and returns in several countries?</span><span class="ip-acc-icon" aria-hidden="true"></span>
                         </button>
-                        <div class="ip-acc-panel" id="ipFaq4" role="region" aria-labelledby="ipFaqBtn4"><div><p>Yes. Devotion Global CSP handles cross-border VAT / GST registration, periodical return preparation, input tax credit optimization, and tax authority query resolution for multinational entities.</p></div></div>
+                        <div class="ip-acc-panel" id="ipFaq4" role="region" aria-labelledby="ipFaqBtn4"><div><p>Yes. Devotion Global CSP handles cross-border VAT / GST registration, periodical return preparation, input tax credit optimizationand tax authority query resolution for multinational entities.</p></div></div>
                     </div>
                     <div class="ip-acc-item" data-aos="fade-left" data-aos-delay="400">
                         <button class="ip-acc-btn" type="button" aria-expanded="false" aria-controls="ipFaq5" id="ipFaqBtn5">
                             <span>Do you support statutory audits and external auditor requests?</span><span class="ip-acc-icon" aria-hidden="true"></span>
                         </button>
-                        <div class="ip-acc-panel" id="ipFaq5" role="region" aria-labelledby="ipFaqBtn5"><div><p>Yes. Our audit support covers audit file preparation, documentation aggregation, liaison with external statutory auditors, internal control evaluations, and remediation of audit findings.</p></div></div>
+                        <div class="ip-acc-panel" id="ipFaq5" role="region" aria-labelledby="ipFaqBtn5"><div><p>Yes. Our audit support covers audit file preparation, documentation aggregation, liaison with external statutory auditors, internal control evaluationsand remediation of audit findings.</p></div></div>
                     </div>
                     </div>
                 </div>

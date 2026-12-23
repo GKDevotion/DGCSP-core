@@ -51,20 +51,7 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
         margin: 20px 0 20px auto;
     }
     .gem-page .ip-line--grow { width: 48px; }
-    .gem-page .ip-pill {
-        display: inline-flex;
-        align-items: center;
-        border: 1px solid rgba(179,143,81,.28);
-        border-radius: 30px;
-        background: rgba(179,143,81,.08);
-        color: var(--gem-gold-dark);
-        padding: 7px 13px;
-        font-size: 10px;
-        font-weight: 600;
-        line-height: 1.4;
-        letter-spacing: 1.15px;
-        text-transform: uppercase;
-    }
+    
     .gem-page .ip-sub {
         max-width: 700px;
         margin: 13px auto 0;
@@ -373,7 +360,6 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
         transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
     }
     .gem-page .reach-card:hover { transform: translateY(-5px); border-color: rgba(179,143,81,.55); box-shadow: 0 14px 30px rgba(24,28,38,.07); }
-    .gem-page .reach-region { display: inline-flex; margin-bottom: 13px; padding: 6px 11px; border: 1px solid rgba(179,143,81,.25); border-radius: 30px; background: #f8f5ef; color: var(--gem-gold-dark); font-size: 10px; font-weight: 600; letter-spacing: 1px; }
     .gem-page .reach-card h3 { margin: 0 0 12px; font-size: 18px; font-weight: 600; line-height: 1.45; }
     .gem-page .reach-card p { margin: 0 0 18px; color: #747780; font-size: 13px; line-height: 1.8; }
     .gem-page .reach-list { list-style: none; margin: 0; padding: 14px 0 0; border-top: 1px solid #ececf0; }
@@ -690,7 +676,7 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
                 <div class="col-lg-6 col-md-8">
                     <div class="gem-div-anim" data-aos="fade-right" data-aos-delay="0">
                         <h1>Your Global Presence,<br><span class="ip-gold">Our Expertise.</span></h1>
-                        <p>Centralize governance, accelerate cross-border expansion, and maintain strict jurisdictional compliance across your international corporate structures.</p>
+                        <p>Centralize governance, accelerate cross-border expansionand maintain strict jurisdictional compliance across your international corporate structures.</p>
                         <a href="#contact" class="ip-btn">Consult an Entity Expert</a>
                     </div>
                 </div>
@@ -745,590 +731,8 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
         </style>
         <div class="statement-belt-inner">
             <p>
-                We understand the challenges of managing corporate structures, the importance of complying with local requirements and the increasing demand for governance and transparency. Our global entity management services remove the administrative burden and support you throughout your entities’ lifecycle.
+                We simplify global entity management, helping you meet local requirements and strengthen governance throughout each entity's lifecycle.
             </p>
-        </div>
-    </section>
-
-    <!-- 2. WHAT IS GLOBAL ENTITY MANAGEMENT (Section AOS: zoom-in) -->
-    <section class="ip-about position-relative" data-aos="fade-up" data-aos-duration="700">
-        <canvas class="constellation-right-top"></canvas>
-        <div class="container position-relative" style="z-index: 2;">
-            <div class="row align-items-center g-5">
-                <div class="col-lg-7">
-                    <div class="gem-div-anim" data-aos="zoom-in" data-aos-delay="80">
-                        <div class="gem-illustration gem-illustration--overview gem-overview-motion" role="img" aria-label="Global entity management infographic connecting company formation, fund services, private wealth, corporate advisory and regulatory compliance across a world map">
-                            <!-- Faint base keeps the world map visible while each infographic node reveals. -->
-                            <img
-                                src="<?= $img ?>/entity-overview.webp"
-                                alt=""
-                                class="gem-overview-image gem-overview-image--base"
-                                width="1579"
-                                height="1011"
-                                loading="lazy"
-                                decoding="async"
-                                aria-hidden="true"
-                            >
-                            <span class="gem-overview-reveal gem-overview-reveal--company" aria-hidden="true">
-                                <img src="<?= $img ?>/entity-overview.webp" alt="" width="1579" height="1011" loading="lazy" decoding="async">
-                            </span>
-                            <span class="gem-overview-reveal gem-overview-reveal--fund" aria-hidden="true">
-                                <img src="<?= $img ?>/entity-overview.webp" alt="" width="1579" height="1011" loading="lazy" decoding="async">
-                            </span>
-                            <span class="gem-overview-reveal gem-overview-reveal--private" aria-hidden="true">
-                                <img src="<?= $img ?>/entity-overview.webp" alt="" width="1579" height="1011" loading="lazy" decoding="async">
-                            </span>
-                            <span class="gem-overview-reveal gem-overview-reveal--hub" aria-hidden="true">
-                                <img src="<?= $img ?>/entity-overview.webp" alt="" width="1579" height="1011" loading="lazy" decoding="async">
-                            </span>
-                            <span class="gem-overview-reveal gem-overview-reveal--advisory" aria-hidden="true">
-                                <img src="<?= $img ?>/entity-overview.webp" alt="" width="1579" height="1011" loading="lazy" decoding="async">
-                            </span>
-                            <span class="gem-overview-reveal gem-overview-reveal--compliance" aria-hidden="true">
-                                <img src="<?= $img ?>/entity-overview.webp" alt="" width="1579" height="1011" loading="lazy" decoding="async">
-                            </span>
-                            <span class="gem-overview-reveal gem-overview-reveal--left-icon" aria-hidden="true">
-                                <img src="<?= $img ?>/entity-overview.webp" alt="" width="1579" height="1011" loading="lazy" decoding="async">
-                            </span>
-                            <span class="gem-overview-reveal gem-overview-reveal--right-icon" aria-hidden="true">
-                                <img src="<?= $img ?>/entity-overview.webp" alt="" width="1579" height="1011" loading="lazy" decoding="async">
-                            </span>
-                            <span class="gem-overview-reveal gem-overview-reveal--gavel" aria-hidden="true">
-                                <img src="<?= $img ?>/entity-overview.webp" alt="" width="1579" height="1011" loading="lazy" decoding="async">
-                            </span>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-5 text-end">
-                    <div class="gem-div-anim" data-aos="fade-left" data-aos-delay="160">
-                        <h2 class="ip-title">What is Global Entity Management?</h2>
-                        <span class="ip-line"></span>
-                        <p><strong>Global Entity Management (GEM)</strong> is a centralized corporate governance framework that ensures a multinational organization's subsidiaries, branches, and legal entities remain fully compliant with regional statutory regulations, annual filings, and corporate secretarial laws worldwide.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 3. CORE SERVICES (Section AOS: fade-up) -->
-    <style>
-        #services.ip-suite {
-            --gem-gold: #b38f51;
-            --gem-ink: #202124;
-            --gem-muted: #686b72;
-            --gem-line: #e4e5e9;
-            position: relative;
-            isolation: isolate;
-            overflow: hidden;
-            padding: clamp(64px, 7vw, 104px) 0;
-            background: #f1f2f6;
-        }
-
-        #services.ip-suite .ip-constellation {
-            position: absolute;
-            inset: 0;
-            z-index: -1;
-            width: 100%;
-            height: 100%;
-            pointer-events: none;
-            opacity: .16;
-        }
-
-        #services.ip-suite .ip-suite__head {
-            max-width: 760px;
-            margin: 0 auto clamp(34px, 4vw, 54px);
-        }
-
-        #services.ip-suite .ip-pill {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 15px;
-            padding: 7px 14px;
-            border: 1px solid rgba(179, 143, 81, .35);
-            border-radius: 30px;
-            background: rgba(255, 255, 255, .72);
-            color: var(--gem-gold);
-            font-size: 11px;
-            font-weight: 600;
-            letter-spacing: 1.5px;
-            line-height: 1.4;
-            text-transform: uppercase;
-        }
-
-        #services.ip-suite .ip-suite__head .ip-title {
-            margin: 0 0 14px;
-            color: var(--gem-ink);
-            font-family: inherit;
-            font-size: clamp(28px, 3vw, 40px);
-            font-weight: 600;
-            letter-spacing: -.7px;
-            line-height: 1.2;
-        }
-
-        #services.ip-suite .ip-suite__head .ip-sub {
-            max-width: 680px;
-            margin: 0 auto;
-            color: var(--gem-muted);
-            font-size: 15px;
-            font-weight: 400;
-            line-height: 1.8;
-        }
-
-        /* Deliberate editorial grid: boxed cards, one tall centre card. */
-        #services.ip-suite .ip-services-grid {
-            display: grid;
-            grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr) minmax(0, 1fr);
-            grid-template-areas:
-                "company registered secretary"
-                "annual expansion governance"
-                "records expansion licensing";
-            grid-template-rows: repeat(3, minmax(205px, auto));
-            gap: 20px;
-            align-items: stretch;
-        }
-
-        #services.ip-suite .ip-service-item { min-width: 0; min-height: 0; }
-        #services.ip-suite .ip-service-item--company { grid-area: company; }
-        #services.ip-suite .ip-service-item--expansion { grid-area: expansion; }
-        #services.ip-suite .ip-service-item--registered { grid-area: registered; }
-        #services.ip-suite .ip-service-item--secretary { grid-area: secretary; }
-        #services.ip-suite .ip-service-item--annual { grid-area: annual; }
-        #services.ip-suite .ip-service-item--governance { grid-area: governance; }
-        #services.ip-suite .ip-service-item--records { grid-area: records; }
-        #services.ip-suite .ip-service-item--licensing { grid-area: licensing; }
-
-        #services.ip-suite .ip-card {
-            position: relative;
-            display: flex;
-            width: 100%;
-            height: 100%;
-            min-height: 205px;
-            flex-direction: column;
-            padding: clamp(21px, 2.1vw, 29px);
-            overflow: hidden;
-            border: 1px solid rgba(32, 33, 36, .09);
-            border-radius: 5px;
-            background: #fff;
-            box-shadow: 0 8px 24px rgba(28, 31, 38, .045);
-            transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
-        }
-
-        #services.ip-suite .ip-card::before {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 0;
-            height: 3px;
-            background: var(--gem-gold);
-            content: "";
-            transition: width .3s ease;
-        }
-
-        #services.ip-suite .ip-card:hover {
-            transform: translateY(-6px);
-            border-color: rgba(179, 143, 81, .42);
-            box-shadow: 0 17px 38px rgba(28, 31, 38, .10);
-        }
-        #services.ip-suite .ip-card:hover::before { width: 100%; }
-
-        #services.ip-suite .ip-card__head {
-            display: flex;
-            min-height: 57px;
-            align-items: flex-start;
-            justify-content: space-between;
-            gap: 12px;
-        }
-
-        #services.ip-suite .ip-card__title {
-            margin: 0;
-            color: var(--gem-ink);
-            font-family: inherit;
-            font-size: clamp(16px, 1.25vw, 19px);
-            font-weight: 600;
-            letter-spacing: -.2px;
-            line-height: 1.4;
-        }
-
-        #services.ip-suite .ip-card__icon {
-            display: block;
-            width: 45px;
-            height: 45px;
-            flex: 0 0 45px;
-            object-fit: contain;
-            object-position: center;
-            opacity: .9;
-            transition: transform .3s ease;
-        }
-        #services.ip-suite .ip-card:hover .ip-card__icon { transform: translateY(-3px) scale(1.06); }
-
-        #services.ip-suite .ip-card__desc {
-            margin: 0 0 15px;
-            color: var(--gem-muted);
-            font-size: 15px;
-            font-weight: 400;
-            line-height: 1.7;
-        }
-
-        #services.ip-suite .ip-card__list {
-            display: grid;
-            gap: 7px;
-            margin: auto 0 0;
-            padding: 0;
-            list-style: none;
-        }
-
-        #services.ip-suite .ip-card__list li {
-            position: relative;
-            padding-left: 15px;
-            color: #555961;
-            font-size: 13px;
-            font-weight: 400;
-            line-height: 1.5;
-        }
-        #services.ip-suite .ip-card__list li::before {
-            position: absolute;
-            top: .58em;
-            left: 0;
-            width: 5px;
-            height: 5px;
-            border-radius: 50%;
-            background: var(--gem-gold);
-            content: "";
-        }
-
-        /* Tall centre feature card — still a box, not a circular/AI-style tile. */
-        #services.ip-suite .ip-service-item--expansion .ip-card {
-            justify-content: center;
-            min-height: 100%;
-            padding: clamp(28px, 3vw, 42px);
-            border-color: rgba(179, 143, 81, .34);
-            background: #fff;
-            text-align: center;
-        }
-        #services.ip-suite .ip-service-item--expansion .ip-card__head {
-            min-height: 0;
-            flex-direction: column-reverse;
-            align-items: center;
-            gap: 18px;
-        }
-        #services.ip-suite .ip-service-item--expansion .ip-card__icon {
-            width: 76px;
-            height: 76px;
-            flex-basis: 76px;
-        }
-        #services.ip-suite .ip-service-item--expansion .ip-card__title {
-            max-width: 270px;
-            font-size: clamp(21px, 1.8vw, 27px);
-            line-height: 1.3;
-        }
-        #services.ip-suite .ip-service-item--expansion .ip-card__divider { margin: 20px auto 16px; }
-        #services.ip-suite .ip-service-item--expansion .ip-card__desc {
-            /* max-width: 340px; */
-            margin: 0 auto 20px;
-            font-size: 15px;
-            line-height: 1.8;
-            text-align: start;
-        }
-        #services.ip-suite .ip-service-item--expansion .ip-card__list {
-            width: 100%;
-            /* max-width: 290px; */
-            margin: 0 auto;
-            text-align: left;
-        }
-
-        /* Last service is intentionally a horizontal belt-style panel. */
-        #services.ip-suite .ip-service-belt {
-            display: grid;
-            grid-template-columns: minmax(210px, .9fr) minmax(250px, 1.2fr) minmax(260px, 1.2fr);
-            align-items: center;
-            gap: 26px;
-            margin-top: 22px;
-            padding: 25px clamp(22px, 3vw, 38px);
-            border: 1px solid rgba(179, 143, 81, .3);
-            border-radius: 5px;
-            background: #fff;
-            box-shadow: 0 8px 24px rgba(28, 31, 38, .045);
-            transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
-        }
-        #services.ip-suite .ip-service-belt:hover {
-            transform: translateY(-6px);
-            border-color: rgba(179, 143, 81, .6);
-            box-shadow: 0 14px 30px rgba(28, 31, 38, .08);
-        }
-        #services.ip-suite .ip-service-belt__identity {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-        }
-        #services.ip-suite .ip-service-belt__identity .ip-card__icon {
-            width: 52px;
-            height: 52px;
-            flex-basis: 52px;
-        }
-        #services.ip-suite .ip-service-belt__identity .ip-card__title {
-            margin: 0;
-            color: var(--gem-ink);
-            font-size: 18px;
-            font-weight: 600;
-            line-height: 1.4;
-        }
-        #services.ip-suite .ip-service-belt .ip-card__desc {
-            margin: 0;
-            padding-left: 24px;
-            border-left: 1px solid var(--gem-line);
-            font-size: 13px;
-            line-height: 1.75;
-        }
-        #services.ip-suite .ip-service-belt .ip-card__list {
-            display: grid;
-            /* grid-template-columns: repeat(2, minmax(0, 1fr)); */
-            gap: 8px 18px;
-            margin: 0;
-        }
-
-        @media (max-width: 1199.98px) {
-            #services.ip-suite .ip-services-grid { gap: 16px; grid-template-rows: repeat(3, minmax(220px, auto)); }
-            #services.ip-suite .ip-card { padding: 21px; }
-            #services.ip-suite .ip-card__icon { width: 39px; height: 39px; flex-basis: 39px; }
-            #services.ip-suite .ip-service-belt { gap: 20px; }
-        }
-
-        @media (max-width: 991.98px) {
-            #services.ip-suite .ip-services-grid {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-                grid-template-areas:
-                    "company registered"
-                    "secretary annual"
-                    "expansion expansion"
-                    "governance records"
-                    "licensing licensing";
-                grid-template-rows: auto;
-            }
-            #services.ip-suite .ip-card { min-height: 220px; }
-            #services.ip-suite .ip-service-item--expansion .ip-card {
-                min-height: 280px;
-                text-align: left;
-            }
-            #services.ip-suite .ip-service-item--expansion .ip-card__head {
-                flex-direction: row;
-                align-items: center;
-            }
-            #services.ip-suite .ip-service-item--expansion .ip-card__divider { margin-left: 0; }
-            #services.ip-suite .ip-service-item--expansion .ip-card__desc,
-            #services.ip-suite .ip-service-item--expansion .ip-card__list { margin-left: 0; }
-            #services.ip-suite .ip-service-belt {
-                grid-template-columns: 1fr 1.2fr;
-            }
-            #services.ip-suite .ip-service-belt .ip-card__list {
-                grid-column: 1 / -1;
-                grid-template-columns: repeat(3, minmax(0, 1fr));
-            }
-        }
-
-        @media (max-width: 575.98px) {
-            #services.ip-suite { padding: 58px 0; }
-            #services.ip-suite .ip-suite__head { margin-bottom: 28px; }
-            #services.ip-suite .ip-suite__head .ip-title { font-size: 27px; letter-spacing: -.4px; }
-            #services.ip-suite .ip-suite__head .ip-sub { font-size: 13px; line-height: 1.75; }
-            #services.ip-suite .ip-services-grid {
-                grid-template-columns: minmax(0, 1fr);
-                grid-template-areas:
-                    "company"
-                    "registered"
-                    "secretary"
-                    "annual"
-                    "expansion"
-                    "governance"
-                    "records"
-                    "licensing";
-                gap: 13px;
-            }
-            #services.ip-suite .ip-card { min-height: 0; padding: 22px; }
-            #services.ip-suite .ip-card__head { min-height: 0; }
-            #services.ip-suite .ip-service-item--expansion .ip-card { min-height: 0; padding: 25px 22px; }
-            #services.ip-suite .ip-service-item--expansion .ip-card__head { flex-direction: row; }
-            #services.ip-suite .ip-service-item--expansion .ip-card__icon { width: 55px; height: 55px; flex-basis: 55px; }
-            #services.ip-suite .ip-service-item--expansion .ip-card__title { font-size: 20px; }
-            #services.ip-suite .ip-service-belt {
-                grid-template-columns: minmax(0, 1fr);
-                gap: 15px;
-                margin-top: 14px;
-                padding: 22px;
-            }
-            #services.ip-suite .ip-service-belt .ip-card__desc {
-                padding: 13px 0 0;
-                border-top: 1px solid var(--gem-line);
-                border-left: 0;
-            }
-            #services.ip-suite .ip-service-belt .ip-card__list {
-                grid-column: auto;
-                grid-template-columns: minmax(0, 1fr);
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            #services.ip-suite .ip-card,
-            #services.ip-suite .ip-card::before,
-            #services.ip-suite .ip-card__icon,
-            #services.ip-suite .ip-service-belt { transition: none !important; }
-        }
-    </style>
-
-    <!-- 3. CORE SERVICES -->
-    <section class="ip-suite position-relative" id="services" data-aos="fade-up" data-aos-duration="700">
-        <canvas class="constellation-left-top"></canvas>
-
-        <div class="container position-relative" style="z-index:2;">
-            <div class="ip-suite__head text-center" data-aos="fade-down" data-aos-delay="80">
-                <span class="ip-pill">Solutions Overview</span>
-                <h2 class="ip-title">Core Corporate Entity Services</h2>
-                <p class="ip-sub">An integrated suite of legal entity management solutions designed for international businesses and holding operations.</p>
-            </div>
-
-            <div class="ip-services-grid">
-                <div class="ip-service-item ip-service-item--company" data-aos="fade-up" data-aos-delay="0">
-                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
-                        <div class="ip-card__head">
-                            <h3 class="ip-card__title" itemprop="name">Company Incorporation</h3>
-                            <img src="<?= $img ?>/company-corporation.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
-                        </div>
-                        <span class="ip-card__divider"></span>
-                        <p class="ip-card__desc" itemprop="description">Fast-track local and cross-border entity setup with complete legal incorporation across premier global financial hubs.</p>
-                        <ul class="ip-card__list">
-                            <li>Entity classification &amp; structuring</li>
-                            <li>Statutory registration filings</li>
-                            <li>Operational setup &amp; local tax IDs</li>
-                        </ul>
-                    </article>
-                </div>
-
-                <div class="ip-service-item ip-service-item--expansion" data-aos="fade-up" data-aos-delay="100">
-                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
-                        <div class="ip-card__head">
-                            <h3 class="ip-card__title" itemprop="name">Global Business Expansion</h3>
-                            <img src="<?= $img ?>/global-business.svg" alt="" class="ip-card__icon" width="76" height="76" loading="lazy" decoding="async">
-                        </div>
-                        <span class="ip-card__divider"></span>
-                        <p class="ip-card__desc" itemprop="description">Seamlessly enter target international markets with structured market-entry blueprints and administrative backing.</p>
-                        <ul class="ip-card__list">
-                            <li>Cross-border legal structuring</li>
-                            <li>Jurisdictional readiness audits</li>
-                            <li>Operational launch management</li>
-                        </ul>
-                    </article>
-                </div>
-
-                <div class="ip-service-item ip-service-item--registered" data-aos="fade-up" data-aos-delay="150">
-                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
-                        <div class="ip-card__head">
-                            <h3 class="ip-card__title" itemprop="name">Registered Office Services</h3>
-                            <img src="<?= $img ?>/registered.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
-                        </div>
-                        <span class="ip-card__divider"></span>
-                        <p class="ip-card__desc" itemprop="description">Fulfill statutory address obligations using official commercial addresses and local mail processing networks.</p>
-                        <ul class="ip-card__list">
-                            <li>Official corporate address provision</li>
-                            <li>Mail scan &amp; legal correspondence</li>
-                            <li>Statutory representation support</li>
-                        </ul>
-                    </article>
-                </div>
-
-                <div class="ip-service-item ip-service-item--secretary" data-aos="fade-up" data-aos-delay="80">
-                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
-                        <div class="ip-card__head">
-                            <h3 class="ip-card__title" itemprop="name">Corporate Secretarial</h3>
-                            <img src="<?= $img ?>/corporate-sacratrail.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
-                        </div>
-                        <span class="ip-card__divider"></span>
-                        <p class="ip-card__desc" itemprop="description">Maintain accurate statutory minute books, board resolutions, and officer appointment registries.</p>
-                        <ul class="ip-card__list">
-                            <li>Board resolution drafting</li>
-                            <li>Share register &amp; director changes</li>
-                            <li>Statutory minute book</li>
-                        </ul>
-                    </article>
-                </div>
-
-                <div class="ip-service-item ip-service-item--annual" data-aos="fade-up" data-aos-delay="120">
-                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
-                        <div class="ip-card__head">
-                            <h3 class="ip-card__title" itemprop="name">Annual Compliance</h3>
-                            <img src="<?= $img ?>/annual-compliance.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
-                        </div>
-                        <span class="ip-card__divider"></span>
-                        <p class="ip-card__desc" itemprop="description">Guarantee on-time submission of mandatory annual returns, financial statements, and regulatory declarations.</p>
-                        <ul class="ip-card__list">
-                            <li>Automated filing deadline alerts</li>
-                            <li>Annual return submissions</li>
-                            <li>Regulatory portal synchronization</li>
-                        </ul>
-                    </article>
-                </div>
-
-                <div class="ip-service-item ip-service-item--governance" data-aos="fade-up" data-aos-delay="100">
-                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
-                        <div class="ip-card__head">
-                            <h3 class="ip-card__title" itemprop="name">Entity Governance</h3>
-                            <img src="<?= $img ?>/entity-governance.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
-                        </div>
-                        <span class="ip-card__divider"></span>
-                        <p class="ip-card__desc" itemprop="description">Implement unified governance standards across subsidiaries to maintain full visibility and risk control.</p>
-                        <ul class="ip-card__list">
-                            <li>Entity health scoring</li>
-                            <li>Cross-border corporate consistency</li>
-                            <li>Director oversight management</li>
-                        </ul>
-                    </article>
-                </div>
-
-                <div class="ip-service-item ip-service-item--records" data-aos="fade-up" data-aos-delay="150">
-                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
-                        <div class="ip-card__head">
-                            <h3 class="ip-card__title" itemprop="name">Statutory Record Management</h3>
-                            <img src="<?= $img ?>/record-management.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
-                        </div>
-                        <span class="ip-card__divider"></span>
-                        <p class="ip-card__desc" itemprop="description">Centralize ownership structures, certificates, and constitutional documents in secure, audit-ready vaults.</p>
-                        <ul class="ip-card__list">
-                            <li>Encrypted document repository</li>
-                            <li>Real-time audit log tracking</li>
-                            <li>Role-based access permissions</li>
-                        </ul>
-                    </article>
-                </div>
-
-                <div class="ip-service-item ip-service-item--licensing" data-aos="fade-up" data-aos-delay="100">
-                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
-                        <div class="ip-card__head">
-                            <h3 class="ip-card__title" itemprop="name">Business License Management</h3>
-                            <img src="<?= $img ?>/contract_1.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
-                        </div>
-                        <span class="ip-card__divider"></span>
-                        <p class="ip-card__desc" itemprop="description">Acquire, track, and renew specialized industry permits and municipal business licenses automatically.</p>
-                        <ul class="ip-card__list">
-                            <li>Permit acquisition &amp; renewal</li>
-                            <li>Local authority coordination</li>
-                            <li>License gap analysis</li>
-                        </ul>
-                    </article>
-                </div>
-            </div>
-
-            <!-- Final service intentionally displayed as a wide horizontal belt. -->
-            <article class="ip-service-belt" itemscope itemtype="https://schema.org/Service" data-aos="fade-up" data-aos-delay="100">
-                <div class="ip-service-belt__identity">
-                    <img src="<?= $img ?>/compliance-monitoring.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
-                    <h3 class="ip-card__title" itemprop="name">Compliance Monitoring</h3>
-                </div>
-                <p class="ip-card__desc" itemprop="description">Gain active tracking over regulatory changes and corporate status across every region of operation.</p>
-                <ul class="ip-card__list">
-                    <li>Real-time status tracking</li>
-                    <li>Jurisdictional law update alerts</li>
-                    <li>Interactive compliance dashboards</li>
-                </ul>
-            </article>
         </div>
     </section>
 
@@ -1517,7 +921,7 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
                         </svg>
                     </div>
                     <h3 class="csp-item-title">Single point of accountability</h3>
-                    <p class="csp-item-desc">Manage all your subsidiaries, filings, and governance tasks through one dedicated partner and centralized contact rather than juggling fragmented vendors.</p>
+                    <p class="csp-item-desc">Manage all your subsidiaries, filingsand governance tasks through one dedicated partner and centralized contact rather than juggling fragmented vendors.</p>
                 </div>
 
                 <!-- 4. Standardized & transparent governance -->
@@ -1533,8 +937,8 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
                             <path d="M18.5 31C18.5 28.2 21 26.5 24 26.5C27 26.5 29.5 28.2 29.5 31"></path>
                         </svg>
                     </div>
-                    <h3 class="csp-item-title">Standardized &amp; transparent governance</h3>
-                    <p class="csp-item-desc">Gain clear visibility into entity structures, statutory records, and compliance status with structured workflows and audit-ready documentation.</p>
+                    <h3 class="csp-item-title">Standardized & transparent governance</h3>
+                    <p class="csp-item-desc">Gain clear visibility into entity structures, statutory recordsand compliance status with structured workflows and audit-ready documentation.</p>
                 </div>
 
                 <!-- 5. Scalable lifecycle support -->
@@ -1563,87 +967,690 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
                         </svg>
                     </div>
                     <h3 class="csp-item-title">Proactive regulatory risk mitigation</h3>
-                    <p class="csp-item-desc">Stay ahead of shifting local regulations and filing deadlines with timely advisory alerts that reduce penalties, delays, and compliance exposure.</p>
+                    <p class="csp-item-desc">Stay ahead of shifting local regulations and filing deadlines with timely advisory alerts that reduce penalties, delaysand compliance exposure.</p>
                 </div>
             </div>
         </div>
     </section>
-    
-    <style>
-        .sec-stats-belt {
-            background-color: var(--gold-banner-bg);
-            color: var(--white);
-            padding: 50px 20px;
+
+    <section class="gem-section" id="global-entity-management">
+        <style>
+            .gem-section {
+            background-color: #f1f2f6;
+            padding: 80px 0;
             overflow: hidden;
-        }
+            }
 
-        .sec-stats-belt::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: -100%;
-            width: 50%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
-            animation: statsShimmer 7s infinite ease-in-out;
-            pointer-events: none;
-        }
+            .gem-diagram-wrap {
+            position: relative;
+            background-color: #f1f2f6;
+            border-radius: 16px;
+            padding: 12px;
+            /* Softly fades the white edges of entity-overview.webp into #f1f2f6 */
+            -webkit-mask-image: radial-gradient(ellipse 84% 82% at 50% 50%, #000 72%, rgba(0, 0, 0, 0.55) 88%, transparent 100%);
+            mask-image: radial-gradient(ellipse 84% 82% at 50% 50%, #000 72%, rgba(0, 0, 0, 0.55) 88%, transparent 100%);
+            }
 
-        @keyframes statsShimmer {
-            0% { left: -100%; }
-            50%, 100% { left: 200%; }
-        }
-
-        .sec-stats-belt .stats-container {
-            max-width: 1140px;
-            margin: 0 auto;
-        }
-
-        .sec-stats-belt .stats-heading {
-            text-align: center;
-            font-size: 2rem;
-            font-weight: 500;
-            color: var(--white);
-            margin-bottom: 20px;
-            letter-spacing: 0.5px;
-        }
-
-        .sec-stats-belt .stats-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 35px;
-        }
-
-        .sec-stats-belt .stat-item {
-            text-align: left;
-            padding: 15px;
-            border-left: 1px solid rgba(255, 255, 255, 0.25);
-            transition: transform 0.3s ease;
-        }
-
-        .sec-stats-belt .stat-item:hover {
-            transform: translateY(-4px);
-        }
-
-        .sec-stats-belt .stat-number {
-            font-size: 2.5rem;
-            font-weight: 700;
-            line-height: 1.15;
-            color: var(--white);
-            margin-bottom: 10px;
+            .gem-diagram-img {
             display: block;
-        }
+            width: 100%;
+            height: auto;
+            /* Multiplies white pixels into #f1f2f6 while keeping dark text/icons crisp */
+            mix-blend-mode: multiply;
+            filter: contrast(1.06) brightness(1.01);
+            }
 
-        .sec-stats-belt .stat-desc {
-            font-size: 0.95rem;
-            font-weight: 300;
-            line-height: 1.55;
-            color: rgba(255, 255, 255, 0.92);
-            margin: 0;
-        }
-    </style>
+            .gem-title {
+            font-size: clamp(2rem, 3.4vw, 2.5rem);
+            font-weight: 600;
+            line-height: 1.15;
+            color: #0d0f12;
+            letter-spacing: -0.02em;
+            /* margin-bottom: 1.25rem; */
+            }
+
+            .gem-divider {
+                width: 60px;
+                height: 2px;
+                background-color: #b59449;
+                margin: 24px 0 24px auto;
+            }
+
+            .gem-text {
+            font-size: 1.05rem;
+            line-height: 1.75;
+            color: #4a4e54;
+            max-width: 520px;
+            margin-bottom: 0;
+            }
+
+            @media (max-width: 991.98px) {
+                .gem-section {
+                    padding: 60px 0;
+                }
+
+                .gem-content {
+                    text-align: center;
+                    margin-top: 2rem;
+                }
+
+                .gem-divider {
+                    margin-left: auto;
+                    margin-right: auto;
+                }
+
+                .gem-text {
+                    margin-left: auto;
+                    margin-right: auto;
+                }
+            }
+        </style>
+        <div class="container">
+            <div class="row align-items-center g-4 g-lg-5">
+                <div class="col-lg-7" data-aos="fade-right" data-aos-duration="800" data-aos-once="true">
+                <div class="gem-diagram-wrap">
+                    <img
+                    src="<?= $img; ?>/entity-overview.webp"
+                    alt="Global Entity Management overview: Company Formation, Fund Services, Corporate Advisory, Compliance and Regulatory Supportand Private Wealth and Family Offices"
+                    class="gem-diagram-img"
+                    />
+                </div>
+                </div>
+
+                <div class="col-lg-5 text-end" data-aos="fade-left" data-aos-duration="800" data-aos-delay="120" data-aos-once="true">
+                <div class="gem-content">
+                    <h2 class="gem-title">What is Global Entity Management?</h2>
+                    <div class="gem-divider"></div>
+                    <p class="gem-text">
+                    Global Entity Management (GEM) is a centralized corporate governance framework that ensures a multinational organization's subsidiaries, branchesand legal entities remain fully compliant with regional statutory regulations, annual filingsand corporate secretarial laws worldwide.
+                    </p>
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. CORE SERVICES -->
+    <section class="ip-suite position-relative" id="services" data-aos="fade-up" data-aos-duration="700">
+        <style>
+            #services.ip-suite {
+                --gem-gold: #b38f51;
+                --gem-ink: #202124;
+                --gem-muted: #686b72;
+                --gem-line: #e4e5e9;
+                position: relative;
+                isolation: isolate;
+                overflow: hidden;
+                padding: clamp(64px, 7vw, 104px) 0;
+                background: #fff;
+            }
+
+            #services.ip-suite .ip-constellation {
+                position: absolute;
+                inset: 0;
+                z-index: -1;
+                width: 100%;
+                height: 100%;
+                pointer-events: none;
+                opacity: .16;
+            }
+
+            #services.ip-suite .ip-suite__head {
+                max-width: 760px;
+                margin: 0 auto clamp(34px, 4vw, 54px);
+            }
+
+            #services.ip-suite .ip-suite__head .ip-title {
+                margin: 0 0 14px;
+                color: var(--gem-ink);
+                font-family: inherit;
+                font-size: clamp(28px, 3vw, 40px);
+                font-weight: 600;
+                letter-spacing: -.7px;
+                line-height: 1.2;
+            }
+
+            #services.ip-suite .ip-suite__head .ip-sub {
+                max-width: 680px;
+                margin: 0 auto;
+                color: var(--gem-muted);
+                font-size: 15px;
+                font-weight: 400;
+                line-height: 1.8;
+            }
+
+            /* Deliberate editorial grid: boxed cards, one tall centre card. */
+            #services.ip-suite .ip-services-grid {
+                display: grid;
+                grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr) minmax(0, 1fr);
+                grid-template-areas:
+                    "company registered secretary"
+                    "annual expansion governance"
+                    "records expansion licensing";
+                grid-template-rows: repeat(3, minmax(205px, auto));
+                gap: 20px;
+                align-items: stretch;
+            }
+
+            #services.ip-suite .ip-service-item { min-width: 0; min-height: 0; }
+            #services.ip-suite .ip-service-item--company { grid-area: company; }
+            #services.ip-suite .ip-service-item--expansion { grid-area: expansion; }
+            #services.ip-suite .ip-service-item--registered { grid-area: registered; }
+            #services.ip-suite .ip-service-item--secretary { grid-area: secretary; }
+            #services.ip-suite .ip-service-item--annual { grid-area: annual; }
+            #services.ip-suite .ip-service-item--governance { grid-area: governance; }
+            #services.ip-suite .ip-service-item--records { grid-area: records; }
+            #services.ip-suite .ip-service-item--licensing { grid-area: licensing; }
+
+            #services.ip-suite .ip-card {
+                position: relative;
+                display: flex;
+                width: 100%;
+                height: 100%;
+                min-height: 205px;
+                flex-direction: column;
+                padding: clamp(21px, 2.1vw, 29px);
+                overflow: hidden;
+                border: 1px solid rgba(32, 33, 36, .09);
+                border-radius: 5px;
+                background: #fff;
+                box-shadow: 0 8px 24px rgba(28, 31, 38, .045);
+                transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+            }
+
+            #services.ip-suite .ip-card::before {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 0;
+                height: 3px;
+                background: var(--gem-gold);
+                content: "";
+                transition: width .3s ease;
+            }
+
+            #services.ip-suite .ip-card:hover {
+                transform: translateY(-6px);
+                border-color: rgba(179, 143, 81, .42);
+                box-shadow: 0 17px 38px rgba(28, 31, 38, .10);
+            }
+            #services.ip-suite .ip-card:hover::before { width: 100%; }
+
+            #services.ip-suite .ip-card__head {
+                display: flex;
+                min-height: 57px;
+                align-items: flex-start;
+                justify-content: space-between;
+                gap: 12px;
+            }
+
+            #services.ip-suite .ip-card__title {
+                margin: 0;
+                color: var(--gem-ink);
+                font-family: inherit;
+                font-size: clamp(16px, 1.25vw, 19px);
+                font-weight: 600;
+                letter-spacing: -.2px;
+                line-height: 1.4;
+            }
+
+            #services.ip-suite .ip-card__icon {
+                display: block;
+                width: 45px;
+                height: 45px;
+                flex: 0 0 45px;
+                object-fit: contain;
+                object-position: center;
+                opacity: .9;
+                transition: transform .3s ease;
+            }
+            #services.ip-suite .ip-card:hover .ip-card__icon { transform: translateY(-3px) scale(1.06); }
+
+            #services.ip-suite .ip-card__icon {
+                filter: brightness(0) saturate(100%) invert(71%) sepia(52%) saturate(621%) hue-rotate(346deg) brightness(71%) contrast(82%);
+            }
+
+            #services.ip-suite .ip-card__desc {
+                margin: 0 0 15px;
+                color: var(--gem-muted);
+                font-size: 15px;
+                font-weight: 400;
+                line-height: 1.7;
+            }
+
+            #services.ip-suite .ip-card__list {
+                display: grid;
+                gap: 7px;
+                margin: auto 0 0;
+                padding: 0;
+                list-style: none;
+            }
+
+            #services.ip-suite .ip-card__list li {
+                position: relative;
+                padding-left: 15px;
+                color: #555961;
+                font-size: 13px;
+                font-weight: 400;
+                line-height: 1.5;
+            }
+            #services.ip-suite .ip-card__list li::before {
+                position: absolute;
+                top: .58em;
+                left: 0;
+                width: 5px;
+                height: 5px;
+                border-radius: 50%;
+                background: var(--gem-gold);
+                content: "";
+            }
+
+            /* Tall centre feature card — still a box, not a circular/AI-style tile. */
+            #services.ip-suite .ip-service-item--expansion .ip-card {
+                justify-content: center;
+                min-height: 100%;
+                padding: clamp(28px, 3vw, 42px);
+                border-color: rgba(179, 143, 81, .34);
+                background: #fff;
+                text-align: center;
+            }
+            #services.ip-suite .ip-service-item--expansion .ip-card__head {
+                min-height: 0;
+                flex-direction: column-reverse;
+                align-items: center;
+                gap: 18px;
+            }
+            #services.ip-suite .ip-service-item--expansion .ip-card__icon {
+                width: 76px;
+                height: 76px;
+                flex-basis: 76px;
+            }
+            #services.ip-suite .ip-service-item--expansion .ip-card__title {
+                max-width: 270px;
+                font-size: clamp(21px, 1.8vw, 27px);
+                line-height: 1.3;
+            }
+            #services.ip-suite .ip-service-item--expansion .ip-card__divider { margin: 20px auto 16px; }
+            #services.ip-suite .ip-service-item--expansion .ip-card__desc {
+                /* max-width: 340px; */
+                margin: 0 auto 20px;
+                font-size: 15px;
+                line-height: 1.8;
+                text-align: start;
+            }
+            #services.ip-suite .ip-service-item--expansion .ip-card__list {
+                width: 100%;
+                /* max-width: 290px; */
+                margin: 0 auto;
+                text-align: left;
+            }
+
+            /* Last service is intentionally a horizontal belt-style panel. */
+            #services.ip-suite .ip-service-belt {
+                display: grid;
+                grid-template-columns: minmax(210px, .9fr) minmax(250px, 1.2fr) minmax(260px, 1.2fr);
+                align-items: center;
+                gap: 26px;
+                margin-top: 22px;
+                padding: 25px clamp(22px, 3vw, 38px);
+                border: 1px solid rgba(179, 143, 81, .3);
+                border-radius: 5px;
+                background: #fff;
+                box-shadow: 0 8px 24px rgba(28, 31, 38, .045);
+                transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+            }
+            #services.ip-suite .ip-service-belt:hover {
+                transform: translateY(-6px);
+                border-color: rgba(179, 143, 81, .6);
+                box-shadow: 0 14px 30px rgba(28, 31, 38, .08);
+            }
+            #services.ip-suite .ip-service-belt__identity {
+                display: flex;
+                align-items: center;
+                gap: 16px;
+            }
+            #services.ip-suite .ip-service-belt__identity .ip-card__icon {
+                width: 52px;
+                height: 52px;
+                flex-basis: 52px;
+            }
+            #services.ip-suite .ip-service-belt__identity .ip-card__title {
+                margin: 0;
+                color: var(--gem-ink);
+                font-size: 18px;
+                font-weight: 600;
+                line-height: 1.4;
+            }
+            #services.ip-suite .ip-service-belt .ip-card__desc {
+                margin: 0;
+                padding-left: 24px;
+                border-left: 1px solid var(--gem-line);
+                font-size: 13px;
+                line-height: 1.75;
+            }
+            #services.ip-suite .ip-service-belt .ip-card__list {
+                display: grid;
+                /* grid-template-columns: repeat(2, minmax(0, 1fr)); */
+                gap: 8px 18px;
+                margin: 0;
+            }
+
+            @media (max-width: 1199.98px) {
+                #services.ip-suite .ip-services-grid { gap: 16px; grid-template-rows: repeat(3, minmax(220px, auto)); }
+                #services.ip-suite .ip-card { padding: 21px; }
+                #services.ip-suite .ip-card__icon { width: 39px; height: 39px; flex-basis: 39px; }
+                #services.ip-suite .ip-service-belt { gap: 20px; }
+            }
+
+            @media (max-width: 991.98px) {
+                #services.ip-suite .ip-services-grid {
+                    grid-template-columns: repeat(2, minmax(0, 1fr));
+                    grid-template-areas:
+                        "company registered"
+                        "secretary annual"
+                        "expansion expansion"
+                        "governance records"
+                        "licensing licensing";
+                    grid-template-rows: auto;
+                }
+                #services.ip-suite .ip-card { min-height: 220px; }
+                #services.ip-suite .ip-service-item--expansion .ip-card {
+                    min-height: 280px;
+                    text-align: left;
+                }
+                #services.ip-suite .ip-service-item--expansion .ip-card__head {
+                    flex-direction: row;
+                    align-items: center;
+                }
+                #services.ip-suite .ip-service-item--expansion .ip-card__divider { margin-left: 0; }
+                #services.ip-suite .ip-service-item--expansion .ip-card__desc,
+                #services.ip-suite .ip-service-item--expansion .ip-card__list { margin-left: 0; }
+                #services.ip-suite .ip-service-belt {
+                    grid-template-columns: 1fr 1.2fr;
+                }
+                #services.ip-suite .ip-service-belt .ip-card__list {
+                    grid-column: 1 / -1;
+                    grid-template-columns: repeat(3, minmax(0, 1fr));
+                }
+            }
+
+            @media (max-width: 575.98px) {
+                #services.ip-suite { padding: 58px 0; }
+                #services.ip-suite .ip-suite__head { margin-bottom: 28px; }
+                #services.ip-suite .ip-suite__head .ip-title { font-size: 27px; letter-spacing: -.4px; }
+                #services.ip-suite .ip-suite__head .ip-sub { font-size: 13px; line-height: 1.75; }
+                #services.ip-suite .ip-services-grid {
+                    grid-template-columns: minmax(0, 1fr);
+                    grid-template-areas:
+                        "company"
+                        "registered"
+                        "secretary"
+                        "annual"
+                        "expansion"
+                        "governance"
+                        "records"
+                        "licensing";
+                    gap: 13px;
+                }
+                #services.ip-suite .ip-card { min-height: 0; padding: 22px; }
+                #services.ip-suite .ip-card__head { min-height: 0; }
+                #services.ip-suite .ip-service-item--expansion .ip-card { min-height: 0; padding: 25px 22px; }
+                #services.ip-suite .ip-service-item--expansion .ip-card__head { flex-direction: row; }
+                #services.ip-suite .ip-service-item--expansion .ip-card__icon { width: 55px; height: 55px; flex-basis: 55px; }
+                #services.ip-suite .ip-service-item--expansion .ip-card__title { font-size: 20px; }
+                #services.ip-suite .ip-service-belt {
+                    grid-template-columns: minmax(0, 1fr);
+                    gap: 15px;
+                    margin-top: 14px;
+                    padding: 22px;
+                }
+                #services.ip-suite .ip-service-belt .ip-card__desc {
+                    padding: 13px 0 0;
+                    border-top: 1px solid var(--gem-line);
+                    border-left: 0;
+                }
+                #services.ip-suite .ip-service-belt .ip-card__list {
+                    grid-column: auto;
+                    grid-template-columns: minmax(0, 1fr);
+                }
+            }
+
+            @media (prefers-reduced-motion: reduce) {
+                #services.ip-suite .ip-card,
+                #services.ip-suite .ip-card::before,
+                #services.ip-suite .ip-card__icon,
+                #services.ip-suite .ip-service-belt { transition: none !important; }
+            }
+        </style>
+        <canvas class="constellation-left-top"></canvas>
+
+        <div class="container position-relative" style="z-index:2;">
+            <div class="ip-suite__head text-center" data-aos="fade-down" data-aos-delay="80">
+                <h2 class="ip-title">Core Corporate Entity Services</h2>
+                <p class="ip-sub">An integrated suite of legal entity management solutions designed for international businesses and holding operations.</p>
+            </div>
+
+            <div class="ip-services-grid">
+                <div class="ip-service-item ip-service-item--company" data-aos="fade-up" data-aos-delay="0">
+                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
+                        <div class="ip-card__head">
+                            <h3 class="ip-card__title" itemprop="name">Company Incorporation</h3>
+                            <img src="<?= $img ?>/company-corporation.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                        </div>
+                        <span class="ip-card__divider"></span>
+                        <p class="ip-card__desc" itemprop="description">Fast-track local and cross-border entity setup with complete legal incorporation across premier global financial hubs.</p>
+                        <ul class="ip-card__list">
+                            <li>Entity classification & structuring</li>
+                            <li>Statutory registration filings</li>
+                            <li>Operational setup & local tax IDs</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="ip-service-item ip-service-item--expansion" data-aos="fade-up" data-aos-delay="100">
+                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
+                        <div class="ip-card__head">
+                            <h3 class="ip-card__title" itemprop="name">Global Business Expansion</h3>
+                            <img src="<?= $img ?>/global-business.svg" alt="" class="ip-card__icon" width="76" height="76" loading="lazy" decoding="async">
+                        </div>
+                        <span class="ip-card__divider"></span>
+                        <p class="ip-card__desc" itemprop="description">Seamlessly enter target international markets with structured market-entry blueprints and administrative backing.</p>
+                        <ul class="ip-card__list">
+                            <li>Cross-border legal structuring</li>
+                            <li>Jurisdictional readiness audits</li>
+                            <li>Operational launch management</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="ip-service-item ip-service-item--registered" data-aos="fade-up" data-aos-delay="150">
+                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
+                        <div class="ip-card__head">
+                            <h3 class="ip-card__title" itemprop="name">Registered Office Services</h3>
+                            <img src="<?= $img ?>/registered.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                        </div>
+                        <span class="ip-card__divider"></span>
+                        <p class="ip-card__desc" itemprop="description">Fulfill statutory address obligations using official commercial addresses and local mail processing networks.</p>
+                        <ul class="ip-card__list">
+                            <li>Official corporate address provision</li>
+                            <li>Mail scan & legal correspondence</li>
+                            <li>Statutory representation support</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="ip-service-item ip-service-item--secretary" data-aos="fade-up" data-aos-delay="80">
+                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
+                        <div class="ip-card__head">
+                            <h3 class="ip-card__title" itemprop="name">Corporate Secretarial</h3>
+                            <img src="<?= $img ?>/corporate-sacratrail.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                        </div>
+                        <span class="ip-card__divider"></span>
+                        <p class="ip-card__desc" itemprop="description">Maintain accurate statutory minute books, board resolutionsand officer appointment registries.</p>
+                        <ul class="ip-card__list">
+                            <li>Board resolution drafting</li>
+                            <li>Share register & director changes</li>
+                            <li>Statutory minute book</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="ip-service-item ip-service-item--annual" data-aos="fade-up" data-aos-delay="120">
+                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
+                        <div class="ip-card__head">
+                            <h3 class="ip-card__title" itemprop="name">Annual Compliance</h3>
+                            <img src="<?= $img ?>/annual-compliance.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                        </div>
+                        <span class="ip-card__divider"></span>
+                        <p class="ip-card__desc" itemprop="description">Guarantee on-time submission of mandatory annual returns, financial statementsand regulatory declarations.</p>
+                        <ul class="ip-card__list">
+                            <li>Automated filing deadline alerts</li>
+                            <li>Annual return submissions</li>
+                            <li>Regulatory portal synchronization</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="ip-service-item ip-service-item--governance" data-aos="fade-up" data-aos-delay="100">
+                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
+                        <div class="ip-card__head">
+                            <h3 class="ip-card__title" itemprop="name">Entity Governance</h3>
+                            <img src="<?= $img ?>/entity-governance.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                        </div>
+                        <span class="ip-card__divider"></span>
+                        <p class="ip-card__desc" itemprop="description">Implement unified governance standards across subsidiaries to maintain full visibility and risk control.</p>
+                        <ul class="ip-card__list">
+                            <li>Entity health scoring</li>
+                            <li>Cross-border corporate consistency</li>
+                            <li>Director oversight management</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="ip-service-item ip-service-item--records" data-aos="fade-up" data-aos-delay="150">
+                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
+                        <div class="ip-card__head">
+                            <h3 class="ip-card__title" itemprop="name">Statutory Record Management</h3>
+                            <img src="<?= $img ?>/record-management.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                        </div>
+                        <span class="ip-card__divider"></span>
+                        <p class="ip-card__desc" itemprop="description">Centralize ownership structures, certificatesand constitutional documents in secure, audit-ready vaults.</p>
+                        <ul class="ip-card__list">
+                            <li>Encrypted document repository</li>
+                            <li>Real-time audit log tracking</li>
+                            <li>Role-based access permissions</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="ip-service-item ip-service-item--licensing" data-aos="fade-up" data-aos-delay="100">
+                    <article class="ip-card" itemscope itemtype="https://schema.org/Service">
+                        <div class="ip-card__head">
+                            <h3 class="ip-card__title" itemprop="name">Business License Management</h3>
+                            <img src="<?= $img ?>/contract_1.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                        </div>
+                        <span class="ip-card__divider"></span>
+                        <p class="ip-card__desc" itemprop="description">Acquire, trackand renew specialized industry permits and municipal business licenses automatically.</p>
+                        <ul class="ip-card__list">
+                            <li>Permit acquisition & renewal</li>
+                            <li>Local authority coordination</li>
+                            <li>License gap analysis</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Final service intentionally displayed as a wide horizontal belt. -->
+            <article class="ip-service-belt" itemscope itemtype="https://schema.org/Service" data-aos="fade-up" data-aos-delay="100">
+                <div class="ip-service-belt__identity">
+                    <img src="<?= $img ?>/compliance-monitoring.svg" alt="" class="ip-card__icon" width="56" height="56" loading="lazy" decoding="async">
+                    <h3 class="ip-card__title" itemprop="name">Compliance Monitoring</h3>
+                </div>
+                <p class="ip-card__desc" itemprop="description">Gain active tracking over regulatory changes and corporate status across every region of operation.</p>
+                <ul class="ip-card__list">
+                    <li>Real-time status tracking</li>
+                    <li>Jurisdictional law update alerts</li>
+                    <li>Interactive compliance dashboards</li>
+                </ul>
+            </article>
+        </div>
+    </section>
+    
     <!-- 4. TRUST & KEY METRICS BELT SECTION (Gold Banner) -->
     <section class="sec-stats-belt" aria-labelledby="stats-title">
+        <style>
+            .sec-stats-belt {
+                background-color: var(--gold-banner-bg);
+                color: var(--white);
+                padding: 50px 20px;
+                overflow: hidden;
+            }
+
+            .sec-stats-belt::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: -100%;
+                width: 50%;
+                height: 100%;
+                background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+                animation: statsShimmer 7s infinite ease-in-out;
+                pointer-events: none;
+            }
+
+            @keyframes statsShimmer {
+                0% { left: -100%; }
+                50%, 100% { left: 200%; }
+            }
+
+            .sec-stats-belt .stats-container {
+                max-width: 1140px;
+                margin: 0 auto;
+            }
+
+            .sec-stats-belt .stats-heading {
+                text-align: center;
+                font-size: 2rem;
+                font-weight: 500;
+                color: var(--white);
+                margin-bottom: 20px;
+                letter-spacing: 0.5px;
+            }
+
+            .sec-stats-belt .stats-grid {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+                gap: 35px;
+            }
+
+            .sec-stats-belt .stat-item {
+                text-align: left;
+                padding: 15px;
+                border-left: 1px solid rgba(255, 255, 255, 0.25);
+                transition: transform 0.3s ease;
+            }
+
+            .sec-stats-belt .stat-item:hover {
+                transform: translateY(-4px);
+            }
+
+            .sec-stats-belt .stat-number {
+                font-size: 2.5rem;
+                font-weight: 700;
+                line-height: 1.15;
+                color: var(--white);
+                margin-bottom: 10px;
+                display: block;
+            }
+
+            .sec-stats-belt .stat-desc {
+                font-size: 0.95rem;
+                font-weight: 300;
+                line-height: 1.55;
+                color: rgba(255, 255, 255, 0.92);
+                margin: 0;
+            }
+        </style>
         <div class="stats-container">
             <h2 id="stats-title" class="stats-heading">You're in good hands</h2>
             
@@ -1676,9 +1683,8 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
         <canvas class="constellation-left-top"></canvas>
         <div class="container">
             <div class="section-header text-center" data-aos="fade-up" data-aos-delay="80">
-                <span class="ip-pill">Comprehensive Coverage</span>
                 <h2 class="ip-title">Our Global Entity Management Capabilities</h2>
-                <p class="ip-sub">Seamlessly manage corporate compliance, governance, and entity lifecycles across key international jurisdictions.</p>
+                <p class="ip-sub">Seamlessly manage corporate compliance, governanceand entity lifecycles across key international jurisdictions.</p>
             </div>
 
             <div class="solutions-grid">
@@ -1688,7 +1694,7 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 7v14M21 7v14M6 10h4M6 14h4M6 18h4M14 10h4M14 14h4M14 18h4M9 3l3-2 3 2"/></svg>
                         </div>
                         <h3>Global Incorporation & Setup</h3>
-                        <p>Rapid setup of subsidiaries, branch offices, and holding companies tailored to local regulatory frameworks.</p>
+                        <p>Rapid setup of subsidiaries, branch officesand holding companies tailored to local regulatory frameworks.</p>
                         <ul class="feature-list">
                             <li>Local entity registration</li>
                             <li>Tax ID & bank account setup support</li>
@@ -1728,57 +1734,101 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
     </section>
 
     <!-- 5. PROCESS WORKFLOW (Section AOS: fade-right) -->
-    <section class="gem-process-section position-relative" id="how-it-works" data-aos="fade-left" data-aos-duration="700">
+    <section class="gem-process-section position-relative overflow-hidden py-5" id="how-it-works">
+        <style>
+            .ec-card{position:relative;height:100%;max-width:300px;margin:auto;padding-top:14px;display:flex;flex-direction:column;transition:translate .3s}
+            .ec-card:hover{translate:0 -8px}
+            .ec-icon{position:relative;z-index:2;width:92px;height:92px;margin:0 auto -54px;border-radius:50%;background:var(--dark);color:#fff;
+            border:4px solid #fff;box-shadow:0 0 0 7px var(--dark);display:flex;align-items:center;justify-content:center;font-size:2.3rem}
+            .ec-icon i{transition:scale .3s}
+            .ec-card:hover .ec-icon i{scale:1.18}
+            .ec-body{flex:1;display:flex;flex-direction:column;color:#fff;background:var(--main);border-radius:14px 14px 0 0;overflow:hidden;
+            clip-path:polygon(0 0,100% 0,100% calc(100% - 24px),50% 100%,0 calc(100% - 24px))}
+            .ec-body h3{min-height:126px;margin:0;padding:66px 16px 8px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:1.08rem;font-weight:700;line-height:1.3}
+            .ec-num{position:relative;height:64px;display:flex;align-items:center;padding-left:20px;font-size:1.25rem;font-weight:800}
+            .ec-num::before,.ec-num::after{content:"";position:absolute;inset:0}
+            .ec-num::before{background:var(--light);clip-path:polygon(0 0,100% 55%,0 100%)}
+            .ec-num::after{background:var(--light);clip-path:polygon(0 100%,100% 55%,100% 100%)}
+            .ec-num span{position:relative;z-index:1}
+            .ec-body p{flex:1;margin:0;padding:14px 18px 46px;background:var(--light);text-align:center;font-size:.9rem;line-height:1.55}
+
+            /* Animation: cards rise, then icons pop */
+            .ec-row.js .ec-wrap{opacity:0;translate:0 50px;transition:.7s cubic-bezier(.22,1,.36,1) var(--d)}
+            .ec-row.js .ec-icon{scale:0;transition:scale .5s cubic-bezier(.3,1.7,.5,1) calc(var(--d) + .4s)}
+            .ec-row.js.in .ec-wrap{opacity:1;translate:0 0}
+            .ec-row.js.in .ec-icon{scale:1}
+            @media (prefers-reduced-motion:reduce){.ec-row *{transition:none!important}}
+        </style>
         <canvas class="constellation-right-top"></canvas>
         <div class="container">
-            <div class="section-header text-center" data-aos="fade-down" data-aos-delay="80">
+            <div class="section-header text-center mb-4">
                 <span class="ip-pill">Structured Workflow</span>
                 <h2 class="ip-title">How We Streamline Your Global Entities</h2>
                 <p class="ip-sub">A simple 4-step framework to consolidate multi-country entity operations and eliminate administrative friction.</p>
             </div>
 
-            <div class="process-steps">
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="0">
-                    <div class="step-item">
-                        <div class="step-number">01</div>
-                        <h3>Discovery & Audit</h3>
-                        <p>We review your global entities, assessing current legal status, active filings, and compliance standing.</p>
+            <div class="row g-4 ec-row">
+                <div class="col-sm-6 col-lg-3 ec-wrap" style="--d:0s">
+                    <div class="ec-card" style="--dark:#4f2d5c;--main:#70407f;--light:#9862a8">
+                        <div class="ec-icon" aria-hidden="true"><i class="bi bi-search"></i></div>
+                        <div class="ec-body">
+                            <h3 class="text-white">Discovery & Audit</h3>
+                            <div class="ec-num"><span>01</span></div>
+                            <p>We review your global entities, assessing current legal status, active filingsand compliance standing.</p>
+                        </div>
                     </div>
                 </div>
-
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="100">
-                    <div class="step-item">
-                        <div class="step-number">02</div>
-                        <h3>Centralized Onboarding</h3>
-                        <p>Migrate all legal records, key renewal dates, and ownership structures into a single organized structure.</p>
+                <div class="col-sm-6 col-lg-3 ec-wrap" style="--d:.2s">
+                    <div class="ec-card" style="--dark:#8c2108;--main:#d2330f;--light:#f05f3b">
+                        <div class="ec-icon" aria-hidden="true"><i class="bi bi-database-check"></i></div>
+                        <div class="ec-body">
+                            <h3 class="text-white">Centralized Onboarding</h3>
+                            <div class="ec-num"><span>02</span></div>
+                            <p>Migrate all legal records, key renewal datesand ownership structures into a single organized structure.</p>
+                        </div>
                     </div>
                 </div>
-
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="200">
-                    <div class="step-item">
-                        <div class="step-number">03</div>
-                        <h3>Local Execution</h3>
-                        <p>Deploy dedicated local corporate secretarial experts to manage filings and handle regulatory updates.</p>
+                <div class="col-sm-6 col-lg-3 ec-wrap" style="--d:.4s">
+                    <div class="ec-card" style="--dark:#04506b;--main:#05769d;--light:#089dcb">
+                        <div class="ec-icon" aria-hidden="true"><i class="bi bi-globe2"></i></div>
+                        <div class="ec-body">
+                            <h3 class="text-white">Local Execution</h3>
+                            <div class="ec-num"><span>03</span></div>
+                            <p>Deploy dedicated local corporate secretarial experts to manage filings and handle regulatory updates.</p>
+                        </div>
                     </div>
                 </div>
-
-                <div class="gem-div-anim" data-aos="fade-up" data-aos-delay="300">
-                    <div class="step-item">
-                        <div class="step-number">04</div>
-                        <h3>Continuous Oversight</h3>
-                        <p>Proactive renewal tracking, regular health checks, and complete oversight across all active jurisdictions.</p>
+                <div class="col-sm-6 col-lg-3 ec-wrap" style="--d:.6s">
+                    <div class="ec-card" style="--dark:#365222;--main:#507e32;--light:#6ca940">
+                        <div class="ec-icon" aria-hidden="true"><i class="bi bi-shield-check"></i></div>
+                        <div class="ec-body">
+                            <h3 class="text-white">Continuous Oversight</h3>
+                            <div class="ec-num"><span>04</span></div>
+                            <p>Proactive renewal tracking, regular health checksand complete oversight across all active jurisdictions.</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
+        <script>
+            (() => {
+                const row = document.querySelector('.ec-row');
+                if (!row || !('IntersectionObserver' in window)) return;
+                row.classList.add('js');
+                new IntersectionObserver(([e], o) => {
+                    if (e.isIntersecting) { row.classList.add('in'); o.disconnect(); }
+                }, { threshold: .15 }).observe(row);
+            })();
+        </script>
     </section>
+
+
 
     <!-- 6. GLOBAL REACH (Section AOS: fade-left) -->
     <section class="gem-reach-section position-relative" id="global-reach" data-aos="fade-right" data-aos-duration="700">
         <canvas class="constellation-left-top"></canvas>
         <div class="container">
             <div class="section-header text-center" data-aos="fade-up" data-aos-delay="80">
-                <span class="ip-pill">Worldwide Support</span>
                 <h2 class="ip-title">Global Reach Across Major Financial Hubs</h2>
                 <p class="ip-sub">Maintain consistent governance and regulatory compliance across all major international markets with localized expertise.</p>
             </div>
@@ -1786,9 +1836,8 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
             <div class="reach-grid">
                 <div class="gem-div-anim" data-aos="zoom-in" data-aos-delay="0">
                     <div class="reach-card">
-                        <div class="reach-region">Americas</div>
                         <h3>North & Latin America</h3>
-                        <p>Full support for cross-border operations, entity formations, and ongoing governance compliance across key Western economies.</p>
+                        <p>Full support for cross-border operations, entity formationsand ongoing governance compliance across key Western economies.</p>
                         <ul class="reach-list">
                             <li>United States (Delaware & Multi-State)</li>
                             <li>Cayman Islands & BVI</li>
@@ -1799,7 +1848,6 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
 
                 <div class="gem-div-anim" data-aos="zoom-in" data-aos-delay="120">
                     <div class="reach-card">
-                        <div class="reach-region">EMEA</div>
                         <h3>Europe, Middle East & Africa</h3>
                         <p>Navigate complex regional legal requirements and statutory reporting obligations across European and Gulf centers.</p>
                         <ul class="reach-list">
@@ -1812,9 +1860,8 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
 
                 <div class="gem-div-anim" data-aos="zoom-in" data-aos-delay="240">
                     <div class="reach-card">
-                        <div class="reach-region">APAC</div>
                         <h3>Asia-Pacific</h3>
-                        <p>Streamline corporate actions, directorship services, and local annual filings throughout rapidly expanding Asian commercial hubs.</p>
+                        <p>Streamline corporate actions, directorship servicesand local annual filings throughout rapidly expanding Asian commercial hubs.</p>
                         <ul class="reach-list">
                             <li>Singapore & Hong Kong</li>
                             <li>Australia & New Zealand</li>

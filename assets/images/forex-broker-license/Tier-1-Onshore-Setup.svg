@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Tier-1 onshore setup</title>
+  <g stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 24 30 12l21 12H9Z" />
+    <path d="M12 28h36M15 30v17M24 30v17M33 30v17M42 30v17M10 50h40M8 55h44" />
+    <path d="M30 12V7M27 7h6" />
+    <circle cx="47" cy="45" r="10" fill="white" />
+    <path d="m42.5 45 3 3 6-6" />
+  </g>
+</svg>

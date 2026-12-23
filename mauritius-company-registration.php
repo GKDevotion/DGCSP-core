@@ -297,7 +297,7 @@ include ROOT_PATH . '/elements/header.php';
           "@id": "https://example.com/#organization",
           "name": "Mauritius Corporate Formation Services",
           "url": "https://example.com",
-          "description": "Professional Mauritius company incorporation, Global Business License (GBC), Authorised Company formation, and offshore corporate bank account opening.",
+          "description": "Professional Mauritius company incorporation, Global Business License (GBC), Authorised Company formationand offshore corporate bank account opening.",
           "telephone": "+2304000000"
         },
         {
@@ -427,7 +427,7 @@ include ROOT_PATH . '/elements/header.php';
                 <div class="nav-num-badge badge-c1">01</div>
                 <div>
                     <h2 class="h3 mb-0">Popular Business Entities in Mauritius</h2>
-                    <p class="text-muted mb-0">Compare legal parameters, FSC licensing requirements, tax benefits, and setup timelines.</p>
+                    <p class="text-muted mb-0">Compare legal parameters, FSC licensing requirements, tax benefitsand setup timelines.</p>
                 </div>
             </div>
 
@@ -435,7 +435,7 @@ include ROOT_PATH . '/elements/header.php';
             <div class="aeo-summary-box" data-aos="fade-up">
                 <h3 class="h6 font-weight-bold text-uppercase text-dark mb-2"><i class="fa-solid fa-circle-info me-2"></i>AEO Quick Key Takeaway</h3>
                 <p class="mb-0 fs-6">
-                    For foreign investors conducting cross-border trading, holding, or investment activities, the <strong>Global Business Company (GBC)</strong> is the primary vehicle. It qualifies for a 3% effective corporate tax rate via an 80% partial exemption, has access to double tax treaties, and requires 2 resident directors. For offshore holding with zero tax, the <strong>Authorised Company (AC)</strong> offers tax-exempt status.
+                    For foreign investors conducting cross-border trading, holding, or investment activities, the <strong>Global Business Company (GBC)</strong> is the primary vehicle. It qualifies for a 3% effective corporate tax rate via an 80% partial exemption, has access to double tax treatiesand requires 2 resident directors. For offshore holding with zero tax, the <strong>Authorised Company (AC)</strong> offers tax-exempt status.
                 </p>
             </div>
 
@@ -614,7 +614,7 @@ include ROOT_PATH . '/elements/header.php';
                             <i class="fa-solid fa-check check-icon"></i>
                             <div>
                                 <h4 class="h6 fw-bold mb-1">Attractive 3% Effective Corporate Tax</h4>
-                                <p class="text-muted small mb-0">Through the 80% Partial Exemption regime on foreign dividends, interest, and reinsurance, GBC entities achieve a net corporate tax rate of just 3% with 0% capital gains tax and 0% dividend withholding tax.</p>
+                                <p class="text-muted small mb-0">Through the 80% Partial Exemption regime on foreign dividends, interestand reinsurance, GBC entities achieve a net corporate tax rate of just 3% with 0% capital gains tax and 0% dividend withholding tax.</p>
                             </div>
                         </div>
 
@@ -622,7 +622,7 @@ include ROOT_PATH . '/elements/header.php';
                             <i class="fa-solid fa-check check-icon"></i>
                             <div>
                                 <h4 class="h6 fw-bold mb-1">Extensive DTAA & IPPA Network</h4>
-                                <p class="text-muted small mb-0">Double Tax Avoidance Agreements with 45+ countries (including India, China, and African nations) combined with Investment Promotion Agreements make Mauritius the ultimate gateway to Africa and Asia.</p>
+                                <p class="text-muted small mb-0">Double Tax Avoidance Agreements with 45+ countries (including India, Chinaand African nations) combined with Investment Promotion Agreements make Mauritius the ultimate gateway to Africa and Asia.</p>
                             </div>
                         </div>
 
@@ -630,7 +630,7 @@ include ROOT_PATH . '/elements/header.php';
                             <i class="fa-solid fa-check check-icon"></i>
                             <div>
                                 <h4 class="h6 fw-bold mb-1">#1 Business Environment in Africa</h4>
-                                <p class="text-muted small mb-0">Ranked 1st in Africa for ease of doing business, legal protection, political stability, and bilingual (English/French) professional workforce.</p>
+                                <p class="text-muted small mb-0">Ranked 1st in Africa for ease of doing business, legal protection, political stabilityand bilingual (English/French) professional workforce.</p>
                             </div>
                         </div>
                     </div>
@@ -647,7 +647,7 @@ include ROOT_PATH . '/elements/header.php';
                             <i class="fa-solid fa-xmark cross-icon"></i>
                             <div>
                                 <h4 class="h6 fw-bold mb-1">Economic Substance Requirements for GBC</h4>
-                                <p class="text-muted small mb-0">To claim the 80% partial tax exemption, a GBC must employ local staff, incur minimum annual operating expenditure in Mauritius, and have 2 resident directors.</p>
+                                <p class="text-muted small mb-0">To claim the 80% partial tax exemption, a GBC must employ local staff, incur minimum annual operating expenditure in Mauritiusand have 2 resident directors.</p>
                             </div>
                         </div>
 
@@ -655,7 +655,7 @@ include ROOT_PATH . '/elements/header.php';
                             <i class="fa-solid fa-xmark cross-icon"></i>
                             <div>
                                 <h4 class="h6 fw-bold mb-1">Rigorous Banking KYC & AML Vetting</h4>
-                                <p class="text-muted small mb-0">Mauritius financial institutions adhere strictly to OECD, FATF, and EU AML frameworks, requiring detailed source-of-wealth proof from foreign ultimate beneficial owners (UBOs).</p>
+                                <p class="text-muted small mb-0">Mauritius financial institutions adhere strictly to OECD, FATFand EU AML frameworks, requiring detailed source-of-wealth proof from foreign ultimate beneficial owners (UBOs).</p>
                             </div>
                         </div>
 
@@ -799,7 +799,7 @@ include ROOT_PATH . '/elements/header.php';
                     <div class="p-4 rounded-4 bg-light text-center border h-100">
                         <div class="display-6 fw-bold text-dark mb-1">0%</div>
                         <div class="fw-semibold">Withholding Tax</div>
-                        <p class="small text-muted mb-0 mt-2">0% withholding tax on dividends, interest, and royalties paid abroad.</p>
+                        <p class="small text-muted mb-0 mt-2">0% withholding tax on dividends, interestand royalties paid abroad.</p>
                     </div>
                 </div>
                 <div class="col-md-3">

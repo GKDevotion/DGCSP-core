@@ -769,7 +769,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
             <span class="rh-gold-text">Hub</span>
           </h1>
           <p class="rh-hero-lead mb-4">
-            Access world-class research whitepapers, executive frameworks, industry benchmarks, and actionable operational toolkits.
+            Access world-class research whitepapers, executive frameworks, industry benchmarksand actionable operational toolkits.
           </p>
 
           <form class="rh-search-box d-flex align-items-center" id="rhSearchForm" role="search">
@@ -888,7 +888,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
             </p>
 
             <blockquote class="v2-takeaway ps-3 mb-4">
-              &ldquo;Sustainable AI scale comes from disciplined governance, modular cloud foundations, and clear unit economics—not one-off pilots.&rdquo;
+              &ldquo;Sustainable AI scale comes from disciplined governance, modular cloud foundationsand clear unit economics—not one-off pilots.&rdquo;
             </blockquote>
 
             <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 pt-2">
@@ -975,7 +975,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                 M&amp;A Acquisition Due Diligence Checklist
               </h3>
               <p class="pt-tk-card-desc">
-                120+ point audit checklist covering legal, financial, and tech assets.
+                120+ point audit checklist covering legal, financialand tech assets.
               </p>
             </div>
 
@@ -1135,7 +1135,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
           </h2>
 
           <p class="mx-auto mb-4" style="max-width: 540px; color: #555b64; line-height: 1.65;">
-            Our expert research analysts build tailored financial models, enterprise benchmarks, and regulatory compliance kits specific to your business requirements.
+            Our expert research analysts build tailored financial models, enterprise benchmarksand regulatory compliance kits specific to your business requirements.
           </p>
 
           <a

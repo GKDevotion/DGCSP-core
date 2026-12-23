@@ -329,7 +329,7 @@ include ROOT_PATH . '/elements/header.php';
           "name": "UK Corporate Registration Services",
           "url": "https://example.com",
           "logo": "https://example.com/logo.png",
-          "description": "Professional UK company incorporation, foreign entity formation, and corporate bank account opening since 2003.",
+          "description": "Professional UK company incorporation, foreign entity formationand corporate bank account opening since 2003.",
           "telephone": "+442079460000",
           "priceRange": "$$$"
         },
@@ -373,7 +373,7 @@ include ROOT_PATH . '/elements/header.php';
               "name": "What is the corporate tax rate in the UK for 2026?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "The main UK corporate tax rate is 25%. The standard VAT rate is 20%, and there is 0% withholding tax on dividend payments."
+                "text": "The main UK corporate tax rate is 25%. The standard VAT rate is 20%and there is 0% withholding tax on dividend payments."
               }
             }
           ]
@@ -390,7 +390,7 @@ include ROOT_PATH . '/elements/header.php';
                     <span class="badge-gold mb-3"><i class="fa-solid fa-award me-1"></i> Established Expertise Since 2003</span>
                     <h1 class="display-4 fw-extrabold mb-3">How to Register a Company in UK in <span style="color: var(--gold-primary);">2026</span></h1>
                     <p class="lead text-muted mb-4">
-                        Assisting global entrepreneurs with seamless UK company incorporation, corporate bank account setup, local employee recruitment, visa strategies, and virtual office rentals.
+                        Assisting global entrepreneurs with seamless UK company incorporation, corporate bank account setup, local employee recruitment, visa strategiesand virtual office rentals.
                     </p>
                     
                     <p class="mb-4 text-dark font-weight-500">
@@ -472,7 +472,7 @@ include ROOT_PATH . '/elements/header.php';
                 <div class="index-number num-01">01</div>
                 <div>
                     <h2 class="h3 mb-0">Popular Business Entities in UK</h2>
-                    <p class="text-muted mb-0">Compare legal requirements, setup timelines, and tax rates across entities.</p>
+                    <p class="text-muted mb-0">Compare legal requirements, setup timelinesand tax rates across entities.</p>
                 </div>
             </div>
 
@@ -480,7 +480,7 @@ include ROOT_PATH . '/elements/header.php';
             <div class="aeo-summary-box" data-aos="fade-up">
                 <h3 class="h6 font-weight-bold text-uppercase text-dark mb-2"><i class="fa-solid fa-circle-info me-2"></i>AEO Direct Key Takeaway</h3>
                 <p class="mb-0 fs-6">
-                    For 95% of foreign investors, the <strong>UK Private Limited Company (LLC)</strong> is the optimal business structure. It offers 100% foreign ownership, setup in 2 weeks, minimum capital of just £1, no local director requirements, and limited legal liability.
+                    For 95% of foreign investors, the <strong>UK Private Limited Company (LLC)</strong> is the optimal business structure. It offers 100% foreign ownership, setup in 2 weeks, minimum capital of just £1, no local director requirementsand limited legal liability.
                 </p>
             </div>
 
@@ -737,7 +737,7 @@ include ROOT_PATH . '/elements/header.php';
                             <i class="fa-solid fa-check check-icon"></i>
                             <div>
                                 <h4 class="h6 fw-bold mb-1">Globally reputable jurisdiction</h4>
-                                <p class="text-muted small mb-0">Recognized as one of the <strong>top 10 most competitive economies in the world</strong> by the World Economic Forum due to strong infrastructure, financial markets, and macro stability.</p>
+                                <p class="text-muted small mb-0">Recognized as one of the <strong>top 10 most competitive economies in the world</strong> by the World Economic Forum due to strong infrastructure, financial marketsand macro stability.</p>
                             </div>
                         </div>
 
@@ -745,7 +745,7 @@ include ROOT_PATH . '/elements/header.php';
                             <i class="fa-solid fa-check check-icon"></i>
                             <div>
                                 <h4 class="h6 fw-bold mb-1">Attractive tax & dividend regime</h4>
-                                <p class="text-muted small mb-0">Competitive corporate tax rates, no dividend withholding tax, and extensive double-taxation treaties globally.</p>
+                                <p class="text-muted small mb-0">Competitive corporate tax rates, no dividend withholding taxand extensive double-taxation treaties globally.</p>
                             </div>
                         </div>
                     </div>
@@ -871,7 +871,7 @@ include ROOT_PATH . '/elements/header.php';
                 <div class="index-number num-04">04</div>
                 <div>
                     <h2 class="h3 mb-0">Additional Support Services</h2>
-                    <p class="text-muted mb-0">Banking relationships, UK tax & accounting rates, and foreign business visa pathways.</p>
+                    <p class="text-muted mb-0">Banking relationships, UK tax & accounting ratesand foreign business visa pathways.</p>
                 </div>
             </div>
 

@@ -874,7 +874,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
     <div class="hero-banner-desktop-wrap d-none d-lg-flex" data-aos="fade-left" data-aos-duration="800" data-aos-anchor-placement="top-bottom">
       <img
         src="<?= $img; ?>/crypto-forex-solution.png"
-        alt="Crypto and Forex Licensing Solution — VASP License shield, Bitcoin and Ethereum coins, candlestick chart, FOREX badge, LICENSE document, and BANK building"
+        alt="Crypto and Forex Licensing Solution — VASP License shield, Bitcoin and Ethereum coins, candlestick chart, FOREX badge, LICENSE documentand BANK building"
         class="hero-banner-visual"
         onerror="this.onerror=null;this.src='https://placehold.co/1200x500/f7f8f8/9f7d3a?text=crypto-forex-solution.png';"
       />
@@ -888,7 +888,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
             <span class="hero-accent">Licensing Solution</span>
           </h1>
           <p class="hero-description">
-            Devotion Global Customer Service Provider offers regulatory registration, VASP approvals, offshore crypto licensing, Forex broker setups, and corporate banking solutions worldwide.
+            Devotion Global Customer Service Provider offers regulatory registration, VASP approvals, offshore crypto licensing, Forex broker setupsand corporate banking solutions worldwide.
           </p>
           <a href="#consultation" id="requestConsultationBtn" class="btn btn-consultation" role="button">
             Request Consultation
@@ -899,7 +899,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
       <div class="hero-banner-mobile-wrap d-lg-none" data-aos="fade-up" data-aos-duration="750" data-aos-delay="100" data-aos-anchor-placement="top-bottom">
         <img
           src="<?= $img; ?>/crypto-forex-solution.png"
-          alt="Crypto and Forex Licensing Solution — VASP License shield, Bitcoin and Ethereum coins, candlestick chart, FOREX badge, LICENSE document, and BANK building"
+          alt="Crypto and Forex Licensing Solution — VASP License shield, Bitcoin and Ethereum coins, candlestick chart, FOREX badge, LICENSE documentand BANK building"
           class="hero-banner-visual"
           onerror="this.onerror=null;this.src='https://placehold.co/900x420/f7f8f8/9f7d3a?text=crypto-forex-solution.png';"
         />
@@ -917,7 +917,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
         <div class="col-lg-6" data-aos="fade-left" data-aos-duration="700">
           <h2 class="fw-bold fs-1 text-dark mb-4">What is a Crypto Currency License by Devotion Global?</h2>
           <p class="text-secondary fs-6 lh-lg mb-0">
-            A Cryptocurrency License (or Virtual Asset Service Provider - VASP registration) is a regulatory authorization that permits companies to legally offer crypto exchange services, digital wallet custody, payment processing, and token launch solutions. Devotion Global manages end-to-end licensing in leading crypto jurisdictions—including Dubai (VARA), Lithuania, El Salvador, Labuan, and offshore regions—providing corporate setup, AML compliance policies, and banking integrations.
+            A Cryptocurrency License (or Virtual Asset Service Provider - VASP registration) is a regulatory authorization that permits companies to legally offer crypto exchange services, digital wallet custody, payment processingand token launch solutions. Devotion Global manages end-to-end licensing in leading crypto jurisdictions—including Dubai (VARA), Lithuania, El Salvador, Labuanand offshore regions—providing corporate setup, AML compliance policiesand banking integrations.
           </p>
         </div>
       </div>
@@ -926,27 +926,139 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
 
   <!-- Stats Belt Section -->
   <section class="dg-stats-belt">
-    <div class="container">
-      <div class="dg-stats-grid">
-        <div class="dg-stat-block" data-aos="fade-up" data-aos-delay="0" data-aos-duration="600" data-aos-anchor-placement="top-bottom">
+  <style>
+    .dg-stats-belt {
+      --belt-bg: #ab8139;
+      --belt-surface: rgba(255, 255, 255, 0.11);
+      --belt-surface-hover: rgba(255, 255, 255, 0.18);
+      --belt-border: rgba(255, 255, 255, 0.24);
+      --belt-border-hover: rgba(255, 255, 255, 0.52);
+      --belt-accent: #fff3d6;
+      position: relative;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(255, 243, 214, 0.22), transparent 65%),
+        linear-gradient(180deg, #b58a40 0%, var(--belt-bg) 100%);
+      padding: 34px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.28);
+      border-bottom: 1px solid rgba(72, 50, 14, 0.26);
+      overflow: hidden;
+    }
+
+    .dg-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .dg-stat-block {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 18px;
+      border-radius: 12px;
+      background: var(--belt-surface);
+      border: 1px solid var(--belt-border);
+      backdrop-filter: blur(4px);
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.32s ease,
+                  background-color 0.32s ease,
+                  box-shadow 0.32s ease;
+    }
+
+    .dg-stat-block:hover {
+      transform: translateY(-4px);
+      background: var(--belt-surface-hover);
+      border-color: var(--belt-border-hover);
+      box-shadow: 0 12px 24px rgba(66, 46, 12, 0.2);
+    }
+
+    .dg-stat-accent {
+      width: 4px;
+      align-self: stretch;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #ffffff, var(--belt-accent));
+      flex: 0 0 auto;
+    }
+
+    .dg-stat-content {
+      min-width: 0;
+    }
+
+    .dg-stat-heading {
+      font-size: clamp(1.2rem, 1.75vw, 1.55rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .dg-stat-caption {
+      font-size: 0.82rem;
+      line-height: 1.38;
+      color: rgba(255, 255, 255, 0.88);
+      font-weight: 500;
+    }
+
+    @media (max-width: 1199.98px) {
+      .dg-stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 575.98px) {
+      .dg-stats-belt {
+        padding: 26px 0;
+      }
+
+      .dg-stats-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .dg-stat-block {
+        padding: 14px 16px;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <div class="dg-stats-grid">
+      <div class="dg-stat-block" data-aos="fade-up" data-aos-delay="0" data-aos-duration="600" data-aos-anchor-placement="top-bottom">
+        <span class="dg-stat-accent" aria-hidden="true"></span>
+        <div class="dg-stat-content">
           <div class="dg-stat-heading">50+</div>
-          <div class="dg-stat-caption">Global Legal<br>Options</div>
+          <div class="dg-stat-caption">Global Legal Options</div>
         </div>
-        <div class="dg-stat-block" data-aos="fade-up" data-aos-delay="100" data-aos-duration="600" data-aos-anchor-placement="top-bottom">
+      </div>
+
+      <div class="dg-stat-block" data-aos="fade-up" data-aos-delay="100" data-aos-duration="600" data-aos-anchor-placement="top-bottom">
+        <span class="dg-stat-accent" aria-hidden="true"></span>
+        <div class="dg-stat-content">
           <div class="dg-stat-heading">VASP &amp; CASP</div>
-          <div class="dg-stat-caption">Regulatory<br>Expertise</div>
+          <div class="dg-stat-caption">Regulatory Expertise</div>
         </div>
-        <div class="dg-stat-block" data-aos="fade-up" data-aos-delay="200" data-aos-duration="600" data-aos-anchor-placement="top-bottom">
+      </div>
+
+      <div class="dg-stat-block" data-aos="fade-up" data-aos-delay="200" data-aos-duration="600" data-aos-anchor-placement="top-bottom">
+        <span class="dg-stat-accent" aria-hidden="true"></span>
+        <div class="dg-stat-content">
           <div class="dg-stat-heading">Crypto Banking</div>
-          <div class="dg-stat-caption">Fiat &amp; Off-Ramp<br>Setup</div>
+          <div class="dg-stat-caption">Fiat &amp; Off-Ramp Setup</div>
         </div>
-        <div class="dg-stat-block" data-aos="fade-up" data-aos-delay="300" data-aos-duration="600" data-aos-anchor-placement="top-bottom">
+      </div>
+
+      <div class="dg-stat-block" data-aos="fade-up" data-aos-delay="300" data-aos-duration="600" data-aos-anchor-placement="top-bottom">
+        <span class="dg-stat-accent" aria-hidden="true"></span>
+        <div class="dg-stat-content">
           <div class="dg-stat-heading">AML/KYC</div>
-          <div class="dg-stat-caption">Complete<br>Compliance</div>
+          <div class="dg-stat-caption">Complete Compliance</div>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
   <!-- Cryptocurrency & VASP Licensing Section -->
   <section class="dg-vasp-section">
@@ -954,7 +1066,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
       <div class="text-center" data-aos="fade-up" data-aos-duration="500" data-aos-anchor-placement="top-bottom">
         <h2 class="dg-vasp-heading">Cryptocurrency &amp; VASP Licensing</h2>
         <p class="dg-vasp-subtitle">
-          Comprehensive corporate structures designed for Web3, crypto exchanges, and digital asset firms.
+          Comprehensive corporate structures designed for Web3, crypto exchangesand digital asset firms.
         </p>
       </div>
 
@@ -962,13 +1074,13 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
         <div class="col" data-aos="fade-up" data-aos-delay="0" data-aos-duration="500" data-aos-anchor-placement="top-bottom">
           <div class="dg-vasp-card-wrap">
             <div class="dg-vasp-icon-box">
-              <img src="<?= $img; ?>/vasp-excange-license.png" alt="VASP Exchange License">
+              <img src="<?= $img; ?>/VASP-Exchange-License.svg" alt="VASP Exchange License">
             </div>
             <div class="dg-vasp-card">
               <h3 class="dg-vasp-card-title">VASP Exchange<br>License</h3>
               <div class="dg-vasp-divider"></div>
               <p class="dg-vasp-card-text">
-                Operate centralized or decentralized crypto spot and derivatives exchanges with compliant order matching, AML monitoring, and fiat processing.
+                Operate centralized or decentralized crypto spot and derivatives exchanges with compliant order matching, AML monitoringand fiat processing.
               </p>
             </div>
           </div>
@@ -977,13 +1089,13 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
         <div class="col" data-aos="fade-up" data-aos-delay="80" data-aos-duration="500" data-aos-anchor-placement="top-bottom">
           <div class="dg-vasp-card-wrap">
             <div class="dg-vasp-icon-box">
-              <img src="<?= $img; ?>/degital-wallet-custody.png" alt="Digital Wallet Custody">
+              <img src="<?= $img; ?>/Digital-Wallet-Custody.svg" alt="Digital Wallet Custody">
             </div>
             <div class="dg-vasp-card">
               <h3 class="dg-vasp-card-title">Digital Wallet<br>Custody</h3>
               <div class="dg-vasp-divider"></div>
               <p class="dg-vasp-card-text">
-                Secure regulatory permission to store, manage, and safeguard digital asset private keys on behalf of retail and institutional clients.
+                Secure regulatory permission to store, manageand safeguard digital asset private keys on behalf of retail and institutional clients.
               </p>
             </div>
           </div>
@@ -992,7 +1104,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
         <div class="col" data-aos="fade-up" data-aos-delay="160" data-aos-duration="500" data-aos-anchor-placement="top-bottom">
           <div class="dg-vasp-card-wrap">
             <div class="dg-vasp-icon-box">
-              <img src="<?= $img; ?>/crypto-mercant-ramp.png" alt="Crypto Merchant & Off-Ramp">
+              <img src="<?= $img; ?>/Crypto-Merchant-Off-Ramp.svg" alt="Crypto Merchant & Off-Ramp">
             </div>
             <div class="dg-vasp-card">
               <h3 class="dg-vasp-card-title">Crypto Merchant<br>&amp; Off-Ramp</h3>
@@ -1007,13 +1119,13 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
         <div class="col" data-aos="fade-up" data-aos-delay="240" data-aos-duration="500" data-aos-anchor-placement="top-bottom">
           <div class="dg-vasp-card-wrap">
             <div class="dg-vasp-icon-box">
-              <img src="<?= $img; ?>/token-issuance-setup.png" alt="Token Issuance & ICO/STO Setup">
+              <img src="<?= $img; ?>/Token-Issuance-ICO-STO-Setup.svg" alt="Token Issuance & ICO/STO Setup">
             </div>
             <div class="dg-vasp-card">
               <h3 class="dg-vasp-card-title">Token Issuance &amp;<br>ICO/STO Setup</h3>
               <div class="dg-vasp-divider"></div>
               <p class="dg-vasp-card-text">
-                Launch compliant token offerings with legal opinions, whitepaper compliance reviews, and legal token issuer corporate structures.
+                Launch compliant token offerings with legal opinions, whitepaper compliance reviewsand legal token issuer corporate structures.
               </p>
             </div>
           </div>
@@ -1024,42 +1136,267 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
 
   <!-- Forex Broker Licensing Solutions Section -->
   <section class="dg-forex-bg-section">
-    <div class="container dg-forex-bg-inner">
-      <div class="row">
-        <div class="col-lg-8">
-          <div data-aos="fade-up" data-aos-duration="500" data-aos-anchor-placement="top-bottom">
-            <h2 class="dg-forex-bg-heading">Forex Broker Licensing Solutions</h2>
-            <p class="dg-forex-bg-subtitle">
-              Establish legal credibility across global FX markets with established licenses.
-            </p>
-          </div>
+  <style>
+    .dg-forex-bg-section {
+      --gold: var(--gold-primary, #c49a45);
+      --gold-deep: var(--gold-hover, #a67d2e);
+      background-color: #ffffff;
+      color: #0b0d10;
+      padding: 96px 0 104px;
+    }
 
-          <div class="row row-cols-1 row-cols-sm-3 g-4">
-            <div class="col" data-aos="fade-up" data-aos-delay="0" data-aos-duration="500" data-aos-anchor-placement="top-bottom">
+    /* Left Sticky Summary Column */
+    .dg-forex-intro {
+      position: sticky;
+      top: 96px;
+    }
+
+    .dg-forex-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold-deep);
+      background-color: rgba(196, 154, 69, 0.12);
+      border: 1px solid rgba(196, 154, 69, 0.3);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .dg-forex-bg-heading {
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      font-weight: 700;
+      color: #0b0d10;
+      letter-spacing: -0.35px;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .dg-forex-bg-subtitle {
+      font-size: 0.98rem;
+      line-height: 1.7;
+      color: #4b5563;
+      margin-bottom: 28px;
+    }
+
+    .dg-forex-summary-box {
+      background-color: #f8f8fa;
+      border: 1px solid #e5e7eb;
+      border-left: 3px solid var(--gold);
+      border-radius: 14px;
+      padding: 20px 22px;
+    }
+
+    .dg-forex-summary-label {
+      font-size: 0.73rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #6b7280;
+      margin-bottom: 6px;
+    }
+
+    .dg-forex-summary-copy {
+      font-size: 0.88rem;
+      line-height: 1.65;
+      color: #374151;
+      margin: 0 0 16px;
+    }
+
+    .dg-forex-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .dg-forex-pills span {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: #111827;
+      background-color: #ffffff;
+      border: 1px solid #e2e4ea;
+      border-radius: 999px;
+      padding: 5px 11px;
+    }
+
+    /* Right Track List */
+    .dg-forex-tracks {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .dg-forex-track-card {
+      position: relative;
+      display: grid;
+      grid-template-columns: 72px 1fr;
+      align-items: start;
+      gap: 20px;
+      background-color: #f9f9fb;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 26px 26px 30px;
+      overflow: hidden;
+      transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.36s ease,
+                  border-color 0.36s ease,
+                  background-color 0.36s ease;
+    }
+
+    .dg-forex-track-card:hover {
+      background-color: #ffffff;
+      transform: translateY(-6px);
+      border-color: #d4b475;
+      box-shadow: 0 16px 34px rgba(15, 23, 42, 0.07);
+    }
+
+    .dg-forex-num-badge {
+      width: 64px;
+      height: 64px;
+      border-radius: 14px;
+      background-color: #ffffff;
+      border: 1px solid rgba(196, 154, 69, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--gold-deep);
+      transition: background-color 0.35s ease, color 0.35s ease, transform 0.35s ease;
+    }
+
+    .dg-forex-track-card:hover .dg-forex-num-badge {
+      background-color: var(--gold);
+      color: #ffffff;
+      transform: scale(1.04);
+    }
+
+    .dg-forex-bg-col-title {
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: #0b0d10;
+      line-height: 1.3;
+      margin: 0 0 8px;
+    }
+
+    .dg-forex-bg-col-text {
+      font-size: 0.9rem;
+      line-height: 1.72;
+      color: #4b5563;
+      margin: 0;
+    }
+
+    /* Centered Bottom Line -> Full Width on Hover */
+    .dg-forex-track-bar {
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      transform: translateX(-50%);
+      width: 72px;
+      height: 3px;
+      border-radius: 999px 999px 0 0;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      transition: width 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+                  background 0.35s ease;
+    }
+
+    .dg-forex-track-card:hover .dg-forex-track-bar {
+      width: 100%;
+      border-radius: 0;
+      background: var(--gold);
+    }
+
+    @media (max-width: 991.98px) {
+      .dg-forex-intro {
+        position: static;
+        margin-bottom: 12px;
+      }
+    }
+
+    @media (max-width: 575.98px) {
+      .dg-forex-bg-section {
+        padding: 68px 0 78px;
+      }
+      .dg-forex-track-card {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding: 22px 20px 26px;
+      }
+      .dg-forex-num-badge {
+        width: 48px;
+        height: 48px;
+        font-size: 0.92rem;
+      }
+    }
+  </style>
+
+  <div class="container dg-forex-bg-inner">
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-5">
+        <div class="dg-forex-intro" data-aos="fade-up" data-aos-duration="500" data-aos-anchor-placement="top-bottom">
+          <span class="dg-forex-eyebrow">Global FX Structuring</span>
+          <h2 class="dg-forex-bg-heading">Forex Broker Licensing Solutions</h2>
+          <p class="dg-forex-bg-subtitle">
+            Establish legal credibility across global FX markets with established licenses.
+          </p>
+
+          <div class="dg-forex-summary-box">
+            <div class="dg-forex-summary-label">Coverage Highlights</div>
+            <p class="dg-forex-summary-copy">
+              Structured entity setup paired with regulatory readiness, banking pathwaysand trading infrastructure.
+            </p>
+            <div class="dg-forex-pills">
+              <span>VFSC / FSC / FSA</span>
+              <span>CySEC / FCA</span>
+              <span>MT4 / MT5 / cTrader</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="dg-forex-tracks">
+          <div class="dg-forex-track-card" data-aos="fade-up" data-aos-delay="0" data-aos-duration="500" data-aos-anchor-placement="top-bottom">
+            <div class="dg-forex-num-badge">01</div>
+            <div>
               <h3 class="dg-forex-bg-col-title">Offshore Forex Setup</h3>
               <p class="dg-forex-bg-col-text">
                 Fast-track licensing in cost-effective regions like Vanuatu (VFSC), Mauritius (FSC), or Seychelles (FSA) with lower starting capital.
               </p>
             </div>
+            <div class="dg-forex-track-bar" aria-hidden="true"></div>
+          </div>
 
-            <div class="col" data-aos="fade-up" data-aos-delay="80" data-aos-duration="500" data-aos-anchor-placement="top-bottom">
+          <div class="dg-forex-track-card" data-aos="fade-up" data-aos-delay="80" data-aos-duration="500" data-aos-anchor-placement="top-bottom">
+            <div class="dg-forex-num-badge">02</div>
+            <div>
               <h3 class="dg-forex-bg-col-title">Tier-1 European Licenses</h3>
               <p class="dg-forex-bg-col-text">
                 Secure premium regulatory status with Cyprus (CySEC) or the UK (FCA) for passporting rights across European markets.
               </p>
             </div>
+            <div class="dg-forex-track-bar" aria-hidden="true"></div>
+          </div>
 
-            <div class="col" data-aos="fade-up" data-aos-delay="160" data-aos-duration="500" data-aos-anchor-placement="top-bottom">
+          <div class="dg-forex-track-card" data-aos="fade-up" data-aos-delay="160" data-aos-duration="500" data-aos-anchor-placement="top-bottom">
+            <div class="dg-forex-num-badge">03</div>
+            <div>
               <h3 class="dg-forex-bg-col-title">Hybrid Crypto/FX Setup</h3>
               <p class="dg-forex-bg-col-text">
                 Integrate MetaTrader/cTrader engines alongside crypto wallet infrastructures to service multi-asset traders.
               </p>
             </div>
+            <div class="dg-forex-track-bar" aria-hidden="true"></div>
           </div>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
   <!-- Our Licensing Process Section -->
   <section class="dg-process-section">
@@ -1085,7 +1422,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
               <div class="dg-process-step-num">01</div>
               <h3 class="dg-process-step-title">Jurisdiction Selection</h3>
               <p class="dg-process-step-desc">
-                We assess your business goals, target countries, and available capital to select the ideal VASP or FX framework.
+                We assess your business goals, target countriesand available capital to select the ideal VASP or FX framework.
               </p>
             </div>
 
@@ -1093,7 +1430,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
               <div class="dg-process-step-num">02</div>
               <h3 class="dg-process-step-title">Corporate Structuring</h3>
               <p class="dg-process-step-desc">
-                We draft corporate articles, incorporate local operating entities, and assign local compliance officers or directors.
+                We draft corporate articles, incorporate local operating entitiesand assign local compliance officers or directors.
               </p>
             </div>
 
@@ -1101,7 +1438,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
               <div class="dg-process-step-num">03</div>
               <h3 class="dg-process-step-title">Filing &amp; Compliance</h3>
               <p class="dg-process-step-desc">
-                Our regulatory legal team prepares AML/KYC policies, cyber audit documentation, and formal regulatory applications.
+                Our regulatory legal team prepares AML/KYC policies, cyber audit documentationand formal regulatory applications.
               </p>
             </div>
 
@@ -1109,7 +1446,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
               <div class="dg-process-step-num">04</div>
               <h3 class="dg-process-step-title">Banking &amp; Integration</h3>
               <p class="dg-process-step-desc">
-                Following approval, we setup dedicated corporate accounts, crypto payment rails, and platform technology bridges.
+                Following approval, we setup dedicated corporate accounts, crypto payment railsand platform technology bridges.
               </p>
             </div>
           </div>
@@ -1120,66 +1457,366 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
 
   <!-- Jurisdiction Comparison Matrix Section -->
   <section class="dg-matrix-section">
-    <div class="container">
-      <div class="text-center" data-aos="fade-up" data-aos-duration="500" data-aos-anchor-placement="top-bottom">
-        <h2 class="dg-matrix-heading">Jurisdiction Comparison Matrix</h2>
-        <p class="dg-matrix-subtitle">
-          Select the jurisdiction that aligns with your capital requirements and operating timeline.
-        </p>
+  <style>
+    .dg-matrix-section {
+      --gold: var(--gold-primary, #ab8139);
+      --gold-deep: var(--gold-hover, #8f6928);
+      background-color: #ffffff;
+      padding: 90px 0 100px;
+    }
+
+    .dg-matrix-heading {
+      font-size: clamp(1.75rem, 3vw, 2.35rem);
+      font-weight: 700;
+      color: #0b0d10;
+      margin-bottom: 12px;
+      letter-spacing: -0.3px;
+    }
+
+    .dg-matrix-subtitle {
+      max-width: 600px;
+      margin: 0 auto 52px;
+      font-size: 0.96rem;
+      line-height: 1.65;
+      color: #6b7280;
+    }
+
+    /* 5-Card Balanced Grid */
+    .dg-matrix-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .dg-matrix-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      background-color: #f9f9fb;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 24px 20px 28px;
+      overflow: hidden;
+      transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.36s ease,
+                  border-color 0.36s ease,
+                  background-color 0.36s ease;
+    }
+
+    .dg-matrix-card:hover {
+      background-color: #ffffff;
+      transform: translateY(-8px);
+      border-color: #d4b475;
+      box-shadow: 0 18px 36px rgba(15, 23, 42, 0.08);
+    }
+
+    .dg-matrix-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .dg-sector-tag {
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: #374151;
+      background-color: #eceae4;
+      padding: 4px 9px;
+      border-radius: 999px;
+      line-height: 1.2;
+    }
+
+    .dg-capital-badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--gold-deep);
+      background-color: rgba(171, 129, 57, 0.14);
+      border: 1px solid rgba(171, 129, 57, 0.32);
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+      line-height: 1.2;
+    }
+
+    .dg-jur-title {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: #0b0d10;
+      margin: 0 0 16px;
+      line-height: 1.3;
+    }
+
+    .dg-matrix-specs {
+      display: grid;
+      gap: 11px;
+      padding: 14px 0;
+      border-top: 1px solid #e5e7eb;
+      border-bottom: 1px solid #e5e7eb;
+      margin-bottom: 16px;
+    }
+
+    .dg-spec-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .dg-spec-label {
+      font-size: 0.69rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #6b7280;
+      font-weight: 600;
+    }
+
+    .dg-spec-value {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #111827;
+      line-height: 1.35;
+    }
+
+    /* Visual Capital Meter */
+    .dg-meter-wrap {
+      margin-top: auto;
+    }
+
+    .dg-meter-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.75rem;
+      color: #6b7280;
+      margin-bottom: 6px;
+    }
+
+    .dg-meter-head strong {
+      color: var(--gold-deep);
+      font-weight: 700;
+    }
+
+    .dg-meter-track {
+      width: 100%;
+      height: 6px;
+      background-color: #e5e7eb;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .dg-meter-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #d4b475, var(--gold));
+    }
+
+    .dg-meter-low { width: 28%; }
+    .dg-meter-moderate { width: 62%; }
+    .dg-meter-high { width: 94%; }
+
+    /* Centered Bottom Line -> Full Card Width on Hover */
+    .dg-matrix-bar {
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      transform: translateX(-50%);
+      width: 72px;
+      height: 3px;
+      border-radius: 999px 999px 0 0;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      transition: width 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+                  background 0.35s ease;
+    }
+
+    .dg-matrix-card:hover .dg-matrix-bar {
+      width: 100%;
+      border-radius: 0;
+      background: var(--gold);
+    }
+
+    @media (max-width: 1399.98px) {
+      .dg-matrix-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 991.98px) {
+      .dg-matrix-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 575.98px) {
+      .dg-matrix-section {
+        padding: 65px 0 75px;
+      }
+      .dg-matrix-subtitle {
+        margin-bottom: 36px;
+      }
+      .dg-matrix-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+      .dg-matrix-card {
+        padding: 22px 20px 26px;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <div class="text-center" data-aos="fade-up" data-aos-duration="500" data-aos-anchor-placement="top-bottom">
+      <h2 class="dg-matrix-heading">Jurisdiction Comparison Matrix</h2>
+      <p class="dg-matrix-subtitle">
+        Select the jurisdiction that aligns with your capital requirements and operating timeline.
+      </p>
+    </div>
+
+    <div class="dg-matrix-grid">
+      <div class="dg-matrix-card" data-aos="fade-up" data-aos-delay="120" data-aos-duration="450" data-aos-anchor-placement="top-bottom">
+        <div class="dg-matrix-card-top">
+          <span class="dg-sector-tag">Crypto</span>
+          <span class="dg-capital-badge">Moderate</span>
+        </div>
+        <h3 class="dg-jur-title">Lithuania</h3>
+        <div class="dg-matrix-specs">
+          <div class="dg-spec-item">
+            <span class="dg-spec-label">License / Status</span>
+            <span class="dg-spec-value">VASP / CASP Framework</span>
+          </div>
+          <div class="dg-spec-item">
+            <span class="dg-spec-label">Est. Timeline</span>
+            <span class="dg-spec-value">2 – 3 Months</span>
+          </div>
+        </div>
+        <div class="dg-meter-wrap">
+          <div class="dg-meter-head">
+            <span>Min. Capital</span>
+            <strong>Moderate</strong>
+          </div>
+          <div class="dg-meter-track">
+            <div class="dg-meter-fill dg-meter-moderate"></div>
+          </div>
+        </div>
+        <div class="dg-matrix-bar" aria-hidden="true"></div>
       </div>
 
-      <div class="dg-matrix-table-wrap" data-aos="fade-up" data-aos-delay="100" data-aos-duration="600" data-aos-anchor-placement="top-bottom">
-        <table class="dg-matrix-table">
-          <thead>
-            <tr>
-              <th>Jurisdiction</th>
-              <th>Sector</th>
-              <th>License / Status</th>
-              <th>Est. Timeline</th>
-              <th>Min. Capital</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr data-aos="fade-up" data-aos-delay="120" data-aos-duration="450" data-aos-anchor-placement="top-bottom">
-              <td>Lithuania</td>
-              <td>Crypto</td>
-              <td>VASP / CASP Framework</td>
-              <td>2 – 3 Months</td>
-              <td><span class="dg-capital-badge">Moderate</span></td>
-            </tr>
-            <tr data-aos="fade-up" data-aos-delay="160" data-aos-duration="450" data-aos-anchor-placement="top-bottom">
-              <td>Dubai (VARA)</td>
-              <td>Crypto</td>
-              <td>Virtual Asset Service Provider</td>
-              <td>3 – 5 Months</td>
-              <td><span class="dg-capital-badge">High</span></td>
-            </tr>
-            <tr data-aos="fade-up" data-aos-delay="200" data-aos-duration="450" data-aos-anchor-placement="top-bottom">
-              <td>El Salvador</td>
-              <td>Crypto / Bitcoin</td>
-              <td>Digital Asset Service Provider (DASP)</td>
-              <td>2 – 4 Months.</td>
-              <td><span class="dg-capital-badge">Low</span></td>
-            </tr>
-            <tr data-aos="fade-up" data-aos-delay="240" data-aos-duration="450" data-aos-anchor-placement="top-bottom">
-              <td>Vanuatu (VFSC)</td>
-              <td>Forex / Crypto Class B</td>
-              <td>Financial Dealers License</td>
-              <td>2 – 3 Months</td>
-              <td><span class="dg-capital-badge">Low</span></td>
-            </tr>
-            <tr data-aos="fade-up" data-aos-delay="280" data-aos-duration="450" data-aos-anchor-placement="top-bottom">
-              <td>Labuan (LFSA)</td>
-              <td>Forex / Digital Asset</td>
-              <td>Money Broking License</td>
-              <td>4 – 6 Months</td>
-              <td><span class="dg-capital-badge">Moderate</span></td>
-            </tr>
-          </tbody>
-        </table>
+      <div class="dg-matrix-card" data-aos="fade-up" data-aos-delay="160" data-aos-duration="450" data-aos-anchor-placement="top-bottom">
+        <div class="dg-matrix-card-top">
+          <span class="dg-sector-tag">Crypto</span>
+          <span class="dg-capital-badge">High</span>
+        </div>
+        <h3 class="dg-jur-title">Dubai (VARA)</h3>
+        <div class="dg-matrix-specs">
+          <div class="dg-spec-item">
+            <span class="dg-spec-label">License / Status</span>
+            <span class="dg-spec-value">Virtual Asset Service Provider</span>
+          </div>
+          <div class="dg-spec-item">
+            <span class="dg-spec-label">Est. Timeline</span>
+            <span class="dg-spec-value">3 – 5 Months</span>
+          </div>
+        </div>
+        <div class="dg-meter-wrap">
+          <div class="dg-meter-head">
+            <span>Min. Capital</span>
+            <strong>High</strong>
+          </div>
+          <div class="dg-meter-track">
+            <div class="dg-meter-fill dg-meter-high"></div>
+          </div>
+        </div>
+        <div class="dg-matrix-bar" aria-hidden="true"></div>
+      </div>
+
+      <div class="dg-matrix-card" data-aos="fade-up" data-aos-delay="200" data-aos-duration="450" data-aos-anchor-placement="top-bottom">
+        <div class="dg-matrix-card-top">
+          <span class="dg-sector-tag">Crypto / Bitcoin</span>
+          <span class="dg-capital-badge">Low</span>
+        </div>
+        <h3 class="dg-jur-title">El Salvador</h3>
+        <div class="dg-matrix-specs">
+          <div class="dg-spec-item">
+            <span class="dg-spec-label">License / Status</span>
+            <span class="dg-spec-value">Digital Asset Service Provider (DASP)</span>
+          </div>
+          <div class="dg-spec-item">
+            <span class="dg-spec-label">Est. Timeline</span>
+            <span class="dg-spec-value">2 – 4 Months</span>
+          </div>
+        </div>
+        <div class="dg-meter-wrap">
+          <div class="dg-meter-head">
+            <span>Min. Capital</span>
+            <strong>Low</strong>
+          </div>
+          <div class="dg-meter-track">
+            <div class="dg-meter-fill dg-meter-low"></div>
+          </div>
+        </div>
+        <div class="dg-matrix-bar" aria-hidden="true"></div>
+      </div>
+
+      <div class="dg-matrix-card" data-aos="fade-up" data-aos-delay="240" data-aos-duration="450" data-aos-anchor-placement="top-bottom">
+        <div class="dg-matrix-card-top">
+          <span class="dg-sector-tag">Forex / Crypto Class B</span>
+          <span class="dg-capital-badge">Low</span>
+        </div>
+        <h3 class="dg-jur-title">Vanuatu (VFSC)</h3>
+        <div class="dg-matrix-specs">
+          <div class="dg-spec-item">
+            <span class="dg-spec-label">License / Status</span>
+            <span class="dg-spec-value">Financial Dealers License</span>
+          </div>
+          <div class="dg-spec-item">
+            <span class="dg-spec-label">Est. Timeline</span>
+            <span class="dg-spec-value">2 – 3 Months</span>
+          </div>
+        </div>
+        <div class="dg-meter-wrap">
+          <div class="dg-meter-head">
+            <span>Min. Capital</span>
+            <strong>Low</strong>
+          </div>
+          <div class="dg-meter-track">
+            <div class="dg-meter-fill dg-meter-low"></div>
+          </div>
+        </div>
+        <div class="dg-matrix-bar" aria-hidden="true"></div>
+      </div>
+
+      <div class="dg-matrix-card" data-aos="fade-up" data-aos-delay="280" data-aos-duration="450" data-aos-anchor-placement="top-bottom">
+        <div class="dg-matrix-card-top">
+          <span class="dg-sector-tag">Forex / Digital Asset</span>
+          <span class="dg-capital-badge">Moderate</span>
+        </div>
+        <h3 class="dg-jur-title">Labuan (LFSA)</h3>
+        <div class="dg-matrix-specs">
+          <div class="dg-spec-item">
+            <span class="dg-spec-label">License / Status</span>
+            <span class="dg-spec-value">Money Broking License</span>
+          </div>
+          <div class="dg-spec-item">
+            <span class="dg-spec-label">Est. Timeline</span>
+            <span class="dg-spec-value">4 – 6 Months</span>
+          </div>
+        </div>
+        <div class="dg-meter-wrap">
+          <div class="dg-meter-head">
+            <span>Min. Capital</span>
+            <strong>Moderate</strong>
+          </div>
+          <div class="dg-meter-track">
+            <div class="dg-meter-fill dg-meter-moderate"></div>
+          </div>
+        </div>
+        <div class="dg-matrix-bar" aria-hidden="true"></div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
   <!-- Call To Action Section -->
   <section id="consultation" class="dg-cta-section">

@@ -1025,7 +1025,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
           </p>
 
           <blockquote class="v2-takeaway ps-3 mb-4">
-            &ldquo;Sustainable AI scale comes from disciplined governance, modular cloud foundations, and clear unit economics—not one-off pilots.&rdquo;
+            &ldquo;Sustainable AI scale comes from disciplined governance, modular cloud foundationsand clear unit economics—not one-off pilots.&rdquo;
           </blockquote>
 
           <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 pt-2">
@@ -1088,7 +1088,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
               <span>4 Sessions &bull; 1h 40m Total</span>
             </div>
             <p class="series-card-desc">
-              Master real-world enterprise deployment strategies, vendor evaluation, and mitigation of generative AI hallucinations.
+              Master real-world enterprise deployment strategies, vendor evaluationand mitigation of generative AI hallucinations.
             </p>
             <button type="button" class="series-unlock-btn">
               <span>Unlock Series</span>
@@ -1132,7 +1132,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
             <span class="series-part-badge">6-Part Series</span>
             <img
               src="<?= $img; ?>/Executive-Financial-Strategy-Insights.png"
-              alt="Financial charts, calculator, pen, and laptop on an executive desk"
+              alt="Financial charts, calculator, penand laptop on an executive desk"
             >
           </div>
           <div class="series-card-body">
@@ -1142,7 +1142,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
               <span>6 Sessions &bull; 4h 15m Total</span>
             </div>
             <p class="series-card-desc">
-              Valuation dynamics, venture debt structuring, and modern cross-border M&amp;A strategy for growing organizations.
+              Valuation dynamics, venture debt structuringand modern cross-border M&amp;A strategy for growing organizations.
             </p>
             <button type="button" class="series-unlock-btn">
               <span>Unlock Series</span>
@@ -1184,7 +1184,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
           <div class="partner-circle-frame">
             <img
               src="<?= $img; ?>/full-Interested-in-Hosting-an-Executive-Webinar.png"
-              alt="Executive webinar setup featuring a studio microphone, laptop panel session, coffee cup, and notebook"
+              alt="Executive webinar setup featuring a studio microphone, laptop panel session, coffee cupand notebook"
               class="partner-circle-img"
             >
           </div>
@@ -1207,7 +1207,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
         <div class="partner-rule" aria-hidden="true"></div>
 
         <p class="partner-copy mb-4">
-          We collaborate with renowned thinkers, C-suite executives, and industry tech leaders to co-create high-impact interactive masterclasses and panel discussions.
+          We collaborate with renowned thinkers, C-suite executivesand industry tech leaders to co-create high-impact interactive masterclasses and panel discussions.
         </p>
 
         <a href="#speaker-application" class="partner-action-btn">

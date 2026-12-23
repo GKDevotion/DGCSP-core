@@ -2127,7 +2127,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                     </div>
                     <h3 class="devotion-corp-card-title">Banking &amp; payments</h3>
                     <p class="devotion-corp-card-desc">
-                        We help you explain how money moves through your business, from supplier payments to customer receipts, and prepare supporting documents for the bank.
+                        We help you explain how money moves through your business, from supplier payments to customer receiptsand prepare supporting documents for the bank.
                     </p>
                     <div class="devotion-corp-card-foot">
                         <span>Treasury &amp; Onboarding</span>

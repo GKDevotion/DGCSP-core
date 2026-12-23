@@ -46,7 +46,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
     }
     .gem-page .ip-line {
         display: block;
-        width: 48px;
+        width: 100px;
         height: 2px;
         background: var(--gem-gold);
         margin: 20px 0 20px auto;
@@ -691,7 +691,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                 <div class="col-lg-6 col-md-8">
                     <div class="gem-div-anim" data-aos="fade-right" data-aos-delay="0">
                         <h1>Your Global Presence,<br><span class="ip-gold">Our Expertise.</span></h1>
-                        <p>Centralize governance, accelerate cross-border expansion, and maintain strict jurisdictional compliance across your international corporate structures.</p>
+                        <p>Centralize governance, accelerate cross-border expansionand maintain strict jurisdictional compliance across your international corporate structures.</p>
                         <a href="#contact" class="ip-btn">Consult an Entity Expert</a>
                     </div>
                 </div>
@@ -746,7 +746,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
         </style>
         <div class="statement-belt-inner">
             <p>
-                Clear financial records and well-coordinated tax administration help businesses make informed decisions and meet their responsibilities. Devotion Global CSP supports the organization of accounting information and coordinates with your appointed accountants and tax advisers across relevant jurisdictions.
+                Devotion Global CSP organizes your accounting records and coordinates with local accountants and tax advisers to support informed decisions and tax compliance.
             </p>
         </div>
     </section>
@@ -820,7 +820,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                 height: 46px;
                 stroke: currentColor;
                 fill: none;
-                stroke-width: 1.75;
+                stroke-width: 1;
                 stroke-linecap: round;
                 stroke-linejoin: round;
             }
@@ -887,9 +887,9 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                     <div class="csp-icon" aria-hidden="true">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open-text preview-icon"><path d="M12 5v16"/><path d="M16 13h2"/><path d="M16 9h2"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/><path d="M6 13h2"/><path d="M6 9h2"/></svg>
                     </div>
-                    <h3 class="csp-item-title">Organized financial information</h3>
+                    <h3 class="csp-item-title">Global compliance</h3>
                     <p class="csp-item-desc">
-                      Keep accounting documents, supporting records, and requests easier to locate and review.
+                      Keep accounting documents, supporting recordsand requests easier to locate and review.
                     </p>
                 </div>
 
@@ -900,7 +900,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                     </div>
                     <h3 class="csp-item-title">Clear coordination with advisers</h3>
                     <p class="csp-item-desc">
-                      Connect your business with appointed accountants, auditors, and tax professionals.
+                      Connect your business with appointed accountants, auditorsand tax professionals.
                     </p>
                 </div>
 
@@ -933,7 +933,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                     </div>
                     <h3 class="csp-item-title">Support shaped around your business</h3>
                     <p class="csp-item-desc">
-                      Coordinate workflows around your entities, finance teams, and professional providers.
+                      Coordinate workflows around your entities, finance teamsand professional providers.
                     </p>
                 </div>
 
@@ -944,7 +944,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                     </div>
                     <h3 class="csp-item-title">Ongoing administrative continuity</h3>
                     <p class="csp-item-desc">
-                      Know which documents, actions, and follow-ups are outstanding at each stage.
+                      Know which documents, actionsand follow-ups are outstanding at each stage.
                     </p>
                 </div>
             </div>
@@ -953,187 +953,40 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
 
     <section class="ip-about">
         <style>
-            .accounting-svg g[data-aos] {
-                transform-box: fill-box;
-                transform-origin: center bottom;
+            .accounting-visual-wrap {
+                position: relative;
+                border-radius: 18px;
+                overflow: hidden;
+                background-color: #f1f2f6;
             }
 
-            .svg-float-slow {
-                animation: svgFloatSlow 5.5s ease-in-out infinite;
+            .accounting-img {
+                width: 100%;
+                height: auto;
+                display: block;
+                object-fit: contain;
+                mix-blend-mode: multiply;
+                transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
             }
 
-            .svg-float-mid {
-                animation: svgFloatMid 4.2s ease-in-out infinite;
-            }
-
-            @keyframes svgFloatSlow {
-                0%, 100% {
-                transform: translateY(0px);
-                }
-                50% {
-                transform: translateY(-7px);
-                }
-            }
-
-            @keyframes svgFloatMid {
-                0%, 100% {
-                transform: translateY(0px);
-                }
-                50% {
-                transform: translateY(-5px);
-                }
-            }
         </style>
+
         <div class="container position-relative" style="z-index: 2;">
             <div class="row align-items-center g-5">
-                <div class="col-lg-6" data-aos="fade-right">
-                    <svg
-                        viewBox="0 0 820 500"
-                        class="accounting-svg w-100 h-auto d-block"
-                        role="img"
-                        aria-label="Global Accounting and Corporate Tax Services infographic"
+                <div class="col-lg-7" data-aos="fade-right">
+                    <div class="accounting-visual-wrap">
+                        <img
+                            src="<?= $img; ?>/what-are-global-accounting-corporate-tax-service.svg"
+                            alt="Global Accounting and Corporate Tax Services infographic"
+                            class="accounting-img"
                         >
-                        <!-- 1. Small Gold Dot Stem -->
-                        <g data-aos="fade-up" data-aos-duration="650" data-aos-delay="50">
-                            <line x1="145" y1="500" x2="145" y2="256" stroke="#a67c2e" stroke-width="2.5" />
-                            <circle cx="145" cy="256" r="9.5" fill="#a67c2e" />
-                        </g>
-
-                        <!-- 2. Blue Notes / Percent Circle -->
-                        <g data-aos="zoom-in" data-aos-duration="700" data-aos-delay="120">
-                            <g class="svg-float-slow">
-                            <line x1="188" y1="500" x2="188" y2="138" stroke="#2357a8" stroke-width="3" />
-                            <circle cx="188" cy="138" r="29" fill="#2357a8" />
-                            <g transform="translate(188, 138)" fill="#ffffff">
-                                <rect x="-15" y="-11" width="18" height="14" rx="2" fill="none" stroke="#ffffff" stroke-width="2" />
-                                <rect x="-11" y="-15" width="18" height="14" rx="2" fill="#2357a8" stroke="#ffffff" stroke-width="2" />
-                                <circle cx="-2" cy="-8" r="3" fill="none" stroke="#ffffff" stroke-width="1.5" />
-                                <circle cx="9" cy="6" r="8" fill="#ffffff" />
-                                <text x="9" y="9.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2357a8">%</text>
-                            </g>
-                            </g>
-                        </g>
-
-                        <!-- 3. Small Grey Network Dollar Circle -->
-                        <g data-aos="fade-up" data-aos-duration="700" data-aos-delay="180">
-                            <g class="svg-float-mid">
-                            <line x1="236" y1="500" x2="236" y2="402" stroke="#85827c" stroke-width="2.2" />
-                            <circle cx="236" cy="402" r="32" fill="#85827c" />
-                            <g transform="translate(236, 402)" stroke="#ffffff" stroke-width="1.7" fill="none">
-                                <circle cx="0" cy="0" r="9.5" />
-                                <text x="0" y="3.5" text-anchor="middle" stroke="none" fill="#ffffff" font-size="11" font-weight="700">$</text>
-                                <path d="M-21 -9 H-13 L-9 -4 M-21 0 H-10 M-21 9 H-13 L-9 4" />
-                                <path d="M21 -9 H13 L9 -4 M21 0 H10 M21 9 H13 L9 4" />
-                                <circle cx="-22" cy="-9" r="1.8" fill="#ffffff" />
-                                <circle cx="-22" cy="0" r="1.8" fill="#ffffff" />
-                                <circle cx="-22" cy="9" r="1.8" fill="#ffffff" />
-                                <circle cx="22" cy="-9" r="1.8" fill="#ffffff" />
-                                <circle cx="22" cy="0" r="1.8" fill="#ffffff" />
-                                <circle cx="22" cy="9" r="1.8" fill="#ffffff" />
-                            </g>
-                            </g>
-                        </g>
-
-                        <!-- 4. Gold Calculator & Document Circle -->
-                        <g data-aos="zoom-in" data-aos-duration="750" data-aos-delay="220">
-                            <g class="svg-float-slow">
-                            <line x1="278" y1="500" x2="278" y2="236" stroke="#a67c2e" stroke-width="3" />
-                            <circle cx="278" cy="236" r="55" fill="#a67c2e" />
-                            <g transform="translate(278, 236)" stroke="#ffffff" stroke-width="2.6" fill="none">
-                                <rect x="-24" y="-6" width="21" height="29" rx="2" fill="#a67c2e" />
-                                <path d="M-19 1 H-8 M-19 8 H-15 M-12 8 H-8 M-19 15 H-15 M-12 15 H-8" stroke-width="2.2" />
-                                <path d="M-3 -27 H15 L23 -19 V14 H-3 Z" fill="#a67c2e" />
-                                <path d="M15 -27 V-19 H23" stroke-width="2" />
-                                <path d="M3 -12 H17 M3 -5 H17 M3 2 H14" stroke-width="2.2" />
-                            </g>
-                            </g>
-                        </g>
-
-                        <!-- 5. Top Grey Growth Chart Circle -->
-                        <g data-aos="fade-down" data-aos-duration="750" data-aos-delay="280">
-                            <g class="svg-float-mid">
-                            <line x1="347" y1="500" x2="347" y2="92" stroke="#85827c" stroke-width="2.6" />
-                            <circle cx="347" cy="92" r="39" fill="#85827c" />
-                            <g transform="translate(347, 92)" fill="#ffffff">
-                                <rect x="-17" y="9" width="6" height="9" />
-                                <rect x="-7" y="2" width="6" height="16" />
-                                <rect x="3" y="-6" width="6" height="24" />
-                                <rect x="13" y="-12" width="6" height="30" />
-                                <path d="M-17 0 L4 -17 L15 -17" fill="none" stroke="#ffffff" stroke-width="2.4" />
-                                <path d="M11 -22 L18 -17 L11 -12" fill="none" stroke="#ffffff" stroke-width="2.4" />
-                                <text x="0" y="-14" text-anchor="middle" font-size="15" font-weight="700">$</text>
-                            </g>
-                            </g>
-                        </g>
-
-                        <!-- 6. Blue Circular Currency Exchange -->
-                        <g data-aos="zoom-in" data-aos-duration="700" data-aos-delay="320">
-                            <g class="svg-float-slow">
-                            <line x1="414" y1="500" x2="414" y2="332" stroke="#2357a8" stroke-width="2.8" />
-                            <circle cx="414" cy="332" r="35" fill="#2357a8" />
-                            <g transform="translate(414, 332)" fill="none" stroke="#ffffff" stroke-width="2.4">
-                                <path d="M-14 -8 A16 16 0 0 1 13 -9" />
-                                <polyline points="9,-13 14,-8 8,-4" />
-                                <path d="M14 8 A16 16 0 0 1 -13 9" />
-                                <polyline points="-9,13 -14,8 -8,4" />
-                                <text x="0" y="5" text-anchor="middle" stroke="none" fill="#ffffff" font-size="17" font-weight="700">$</text>
-                            </g>
-                            </g>
-                        </g>
-
-                        <!-- 7. Small Blue Dot Stem -->
-                        <g data-aos="fade-up" data-aos-duration="650" data-aos-delay="360">
-                            <line x1="466" y1="500" x2="466" y2="404" stroke="#2357a8" stroke-width="2.2" />
-                            <circle cx="466" cy="404" r="9.5" fill="#2357a8" />
-                        </g>
-
-                        <!-- 8. Hero Gold Ledger Book Circle -->
-                        <g data-aos="zoom-in" data-aos-duration="850" data-aos-delay="200">
-                            <g class="svg-float-slow">
-                            <line x1="513" y1="500" x2="513" y2="185" stroke="#a67c2e" stroke-width="3.6" />
-                            <circle cx="513" cy="185" r="74" fill="#a67c2e" />
-                            <g transform="translate(513, 185)" fill="#ffffff">
-                                <path d="M-24 -32 H22 V-24 H-20 A6 6 0 0 0 -26 -18 V20 A6 6 0 0 0 -20 26 H-14 V-16 H26 V34 H-20 A12 12 0 0 1 -32 22 V-20 A12 12 0 0 1 -20 -32 Z" />
-                                <rect x="-5" y="-2" width="5" height="12" />
-                                <rect x="3" y="-8" width="5" height="18" />
-                                <rect x="11" y="-4" width="5" height="14" />
-                                <rect x="-5" y="15" width="21" height="6" />
-                            </g>
-                            </g>
-                        </g>
-
-                        <!-- 9. Grey Advisor / CFO Circle -->
-                        <g data-aos="fade-up" data-aos-duration="700" data-aos-delay="390">
-                            <g class="svg-float-mid">
-                            <line x1="569" y1="500" x2="569" y2="356" stroke="#85827c" stroke-width="2.4" />
-                            <circle cx="569" cy="356" r="31" fill="#85827c" />
-                            <g transform="translate(569, 356)" fill="#ffffff">
-                                <circle cx="0" cy="-7" r="7.5" />
-                                <path d="M-16 15 C-15 5, -7 2, 0 2 C7 2, 15 5, 16 15 Z" />
-                                <rect x="-5.5" y="7" width="11" height="13" rx="1" fill="#85827c" stroke="#ffffff" stroke-width="1.5" />
-                            </g>
-                            </g>
-                        </g>
-
-                        <!-- 10. Gold Handshake & Cash Circle -->
-                        <g data-aos="zoom-in" data-aos-duration="750" data-aos-delay="430">
-                            <g class="svg-float-slow">
-                            <line x1="636" y1="500" x2="636" y2="420" stroke="#a67c2e" stroke-width="3" />
-                            <circle cx="636" cy="420" r="52" fill="#a67c2e" />
-                            <g transform="translate(636, 420)" fill="#ffffff">
-                                <rect x="-20" y="-22" width="40" height="18" rx="2" fill="none" stroke="#ffffff" stroke-width="2.8" />
-                                <circle cx="0" cy="-13" r="5.5" />
-                                <path d="M-30 5 H-18 L-6 15 L4 8 L15 16 L30 16 V32 H14 L3 25 L-7 32 L-30 28 Z" />
-                            </g>
-                            </g>
-                        </g>
-                    </svg>
+                    </div>
                 </div>
 
-                <div class="col-lg-6 text-end mb-4" data-aos="fade-left" data-aos-delay="150">
+                <div class="col-lg-5 text-end mb-4" data-aos="fade-left" data-aos-delay="150">
                     <h2 class="ip-title">What are Global Accounting &amp; Corporate Tax Services?</h2>
                     <span class="ip-line"></span>
-                    <p><strong>Global Accounting &amp; Tax Advisory</strong> encompasses multi-currency bookkeeping, statutory financial reporting, international payroll processing, corporate tax compliance, transfer pricing, and fractional CFO advisory, ensuring international entities remain legally compliant across every operational jurisdiction.</p>
+                    <p><strong>Global Accounting &amp; Tax Advisory</strong> encompasses multi-currency bookkeeping, statutory financial reporting, international payroll processing, corporate tax compliance, transfer pricingand fractional CFO advisory, ensuring international entities remain legally compliant across every operational jurisdiction.</p>
                 </div>
             </div>
         </div>
@@ -1324,6 +1177,10 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                 font-weight: 600;
                 letter-spacing: -.2px;
                 line-height: 1.4;
+            }
+
+            #services.ip-suite .ip-card__icon {
+                filter: brightness(0) saturate(100%) invert(71%) sepia(52%) saturate(621%) hue-rotate(346deg) brightness(71%) contrast(82%);
             }
 
             #services.ip-suite .ip-card__icon {
@@ -2063,7 +1920,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                             <div class="step-number">01</div>
                             <h3>Understand Your Finance Setup</h3>
                             <p>
-                            We learn about your entities, reporting cycles, jurisdictions, finance team, and appointed advisers.
+                            We learn about your entities, reporting cycles, jurisdictions, finance teamand appointed advisers.
                             </p>
                         </div>
                     </div>
@@ -2073,7 +1930,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                             <div class="step-number">02</div>
                             <h3>Organize Records & Timelines</h3>
                             <p>
-                            We coordinate document lists, reporting dates, and information responsibilities across the relevant entities.
+                            We coordinate document lists, reporting datesand information responsibilities across the relevant entities.
                             </p>
                         </div>
                     </div>
@@ -2083,7 +1940,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                             <div class="step-number">03</div>
                             <h3>Coordinate with Professionals</h3>
                             <p>
-                            We help route records and follow-up requests between your business and appointed accounting, audit, and tax professionals.
+                            We help route records and follow-up requests between your business and appointed accounting, auditand tax professionals.
                             </p>
                         </div>
                     </div>
@@ -2112,7 +1969,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                     Our Accounting & Tax Services
                     </h2>
                     <p class="governance-copy mb-2">
-                        Bring financial record coordination, reporting administration, and adviser communication into a clear process.
+                        Bring financial record coordination, reporting administrationand adviser communication into a clear process.
                     </p>
                     <p class="governance-copy mb-2">
                         Partner with Devotion Global CSP to organize accounting information and coordinate tax administration across your operational territories.
@@ -2127,7 +1984,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                     <div class="governance-media-wrap text-center text-lg-end">
                     <img
                         src="<?= $img; ?>/optimize-your-global-entity-today.png"
-                        alt="3D calculator, tax and accounting blocks, and folders on a pedestal"
+                        alt="3D calculator, tax and accounting blocksand folders on a pedestal"
                         class="img-fluid governance-img d-block ms-lg-auto"
                     />
                     </div>
@@ -2229,7 +2086,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
             .standing-banner-copy {
                 font-size: clamp(0.9rem, 1.1vw, 1rem);
                 line-height: 1.5;
-                color: #252729;
+                color: #fff;
                 font-weight: 400;
             }
 
@@ -2332,7 +2189,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                         <h3 class="step-heading fw-medium mb-3">Step 04</h3>
                         <div class="step-progress step-progress-4 mb-3" aria-hidden="true"></div>
                         <p class="step-text mb-0">
-                            We prepare reports, provide financial advice, finalize accounts, and submit the
+                            We prepare reports, provide financial advice, finalize accountsand submit the
                             necessary documents to the relevant authorities.
                         </p>
                     </div>
@@ -2463,7 +2320,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
 
                     <p class="gem-governance-panel__lead"
                       data-aos="fade-up" data-aos-duration="600" data-aos-delay="180">
-                        Accounting and tax administration across jurisdictions depends on accurate information, organized supporting documents, and timely coordination with qualified professionals.
+                        Accounting and tax administration across jurisdictions depends on accurate information, organized supporting documentsand timely coordination with qualified professionals.
                     </p>
 
                     <div class="gem-governance-panel__action d-none"
@@ -2505,7 +2362,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                         <div class="gem-governance-panel__item-copy">
                             <h3>Reporting timelines</h3>
                             <p>
-                              Track information requests, reporting dates, and responsibilities across entities.
+                              Track information requests, reporting datesand responsibilities across entities.
                             </p>
                         </div>
                         <svg class="gem-governance-panel__icon" viewBox="0 0 48 48" aria-hidden="true">
@@ -2520,7 +2377,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                         <div class="gem-governance-panel__item-copy">
                             <h3>Professional coordination</h3>
                             <p>
-                              Coordinate with appointed accountants, auditors, and tax advisers in each relevant jurisdiction.
+                              Coordinate with appointed accountants, auditorsand tax advisers in each relevant jurisdiction.
                             </p>
                         </div>
                         <svg class="gem-governance-panel__icon" viewBox="0 0 48 48" aria-hidden="true">

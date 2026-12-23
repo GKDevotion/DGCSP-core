@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Corporate banking and payment service providers</title>
+  <g stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 23 25 14l17 9H8Z" />
+    <path d="M11 27h28M14 29v15M22 29v15M30 29v15M10 47h30" />
+    <rect x="31" y="36" width="25" height="17" rx="3" fill="white" />
+    <path d="M31 42h25M36 48h6" />
+    <path d="M47 12c4 0 7 3 7 7M54 19l-3-2M17 55h15" />
+  </g>
+</svg>

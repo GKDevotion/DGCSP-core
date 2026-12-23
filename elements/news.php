@@ -80,7 +80,7 @@
         <div class="mb-4 col-lg-8">
         <h2 class="fw-bold fs-2 mb-2">News & Insights</h2>
         <p class="text-white-50 small mb-0 lh-base">
-            Things move fast in the business world, and so should your business. Stay ahead of the curve with latest news and events related to doing business in Hong Kong.
+            Things move fast in the business worldand so should your business. Stay ahead of the curve with latest news and events related to doing business in Hong Kong.
         </p>
         </div>
 

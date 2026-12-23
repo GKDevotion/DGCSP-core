@@ -268,7 +268,7 @@ include ROOT_PATH . '/elements/header.php';
       "@context": "https://schema.org",
       "@type": "FinancialService",
       "name": "Healy Consultants Group - India Corporate Services",
-      "description": "Assisting international clients with company registration, regulatory compliance, bank accounts, and taxation in India.",
+      "description": "Assisting international clients with company registration, regulatory compliance, bank accountsand taxation in India.",
       "url": "https://www.healyconsultants.com/india-company-registration/",
       "logo": "https://www.healyconsultants.com/images/logo.png",
       "address": {
@@ -293,7 +293,7 @@ include ROOT_PATH . '/elements/header.php';
           "name": "What is the timeline to register a company in India in 2026?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The entire process takes approximately 4 months (16 weeks), including engagement planning (1 week), company incorporation (2 months), corporate bank account approval (1 month), and internet banking setup."
+            "text": "The entire process takes approximately 4 months (16 weeks), including engagement planning (1 week), company incorporation (2 months), corporate bank account approval (1 month)and internet banking setup."
           }
         },
         {
@@ -309,7 +309,7 @@ include ROOT_PATH . '/elements/header.php';
           "name": "What are the corporate tax rates for companies in India?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Resident companies pay between 20% to 30% corporate tax. Non-resident companies are subject to 40% tax. Dividend Distribution Tax (DDT) is 15%, and GST ranges from 0% to 28%."
+            "text": "Resident companies pay between 20% to 30% corporate tax. Non-resident companies are subject to 40% tax. Dividend Distribution Tax (DDT) is 15%and GST ranges from 0% to 28%."
           }
         }
       ]
@@ -411,7 +411,7 @@ include ROOT_PATH . '/elements/header.php';
                 <div class="section-title text-center" data-aos="fade-up">
                     <span class="section-badge">01</span>
                     <h2 class="section-heading">Popular Business Entities in India</h2>
-                    <p class="text-muted">Compare features across LLC, LLP, EPZ Company, Branch Office, and Project Office</p>
+                    <p class="text-muted">Compare features across LLC, LLP, EPZ Company, Branch Officeand Project Office</p>
                 </div>
 
                 <div class="table-responsive-container" data-aos="fade-up">
@@ -617,7 +617,7 @@ include ROOT_PATH . '/elements/header.php';
 
                             <div class="mb-4">
                                 <h4 class="h6 fw-bold text-dark mb-1"><i class="fa-solid fa-check text-success me-2"></i> Low Operation Cost</h4>
-                                <p class="small text-muted mb-0">The costs to establish and run a business in India are relatively low compared to other countries, translating to higher net profit. Businesses benefit from low paid-up capital requirements, low average salary levels, and affordable electricity prices.</p>
+                                <p class="small text-muted mb-0">The costs to establish and run a business in India are relatively low compared to other countries, translating to higher net profit. Businesses benefit from low paid-up capital requirements, low average salary levelsand affordable electricity prices.</p>
                             </div>
 
                             <div class="mb-3">
@@ -649,7 +649,7 @@ include ROOT_PATH . '/elements/header.php';
 
                             <div class="mb-4">
                                 <h4 class="h6 fw-bold text-dark mb-1"><i class="fa-solid fa-xmark text-danger me-2"></i> High Taxation & Statutory Compliance</h4>
-                                <p class="small text-muted mb-0">Companies are subject to <strong>surcharges starting from 2% up to 12%</strong>, along with a <strong>Health & Education Cess of 4%</strong> on top of base corporate taxes. Businesses may also be liable for Dividend Distribution Tax (DDT), withholding tax, and GST compliance.</p>
+                                <p class="small text-muted mb-0">Companies are subject to <strong>surcharges starting from 2% up to 12%</strong>, along with a <strong>Health & Education Cess of 4%</strong> on top of base corporate taxes. Businesses may also be liable for Dividend Distribution Tax (DDT), withholding taxand GST compliance.</p>
                             </div>
 
                             <div class="p-3 bg-white rounded-3 border mt-4">
@@ -773,7 +773,7 @@ include ROOT_PATH . '/elements/header.php';
                 <div class="section-title text-center" data-aos="fade-up">
                     <span class="section-badge">04</span>
                     <h2 class="section-heading">Additional Support Services</h2>
-                    <p class="text-muted">Bank accounts, tax compliance, and immigration solutions</p>
+                    <p class="text-muted">Bank accounts, tax complianceand immigration solutions</p>
                 </div>
 
                 <!-- Banking Sub-Section -->
@@ -781,7 +781,7 @@ include ROOT_PATH . '/elements/header.php';
                     <h3 class="h4 fw-bold text-dark mb-2"><i class="fa-solid fa-piggy-bank text-warning me-2"></i> Opening a Corporate Bank Account for an India Company</h3>
                     <p class="text-muted small">
                         Healy Consultants Group recommends these 6 top tier international & local banks: 
-                        <strong>Citibank, HSBC, Standard Chartered Bank, Barclays, HDFC Bank, and ICICI Bank</strong>. 
+                        <strong>Citibank, HSBC, Standard Chartered Bank, Barclays, HDFC Bankand ICICI Bank</strong>. 
                         Engaging a professional service provider will increase bank account approval success rate. Our fee for this service is US$4,950. 
                         We also assist to obtain approval from the <strong>Reserve Bank of India (RBI)</strong> to repatriate funds from India.
                     </p>

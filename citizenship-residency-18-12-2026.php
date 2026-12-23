@@ -1772,7 +1772,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
       </h1>
 
       <p class="hero-description" data-reveal="fade-up" data-delay="460">
-        Protect family capital, acquire sovereign mobility, and legally optimize multi-jurisdictional tax liabilities with tailor-made dual citizenship pathways.
+        Protect family capital, acquire sovereign mobilityand legally optimize multi-jurisdictional tax liabilities with tailor-made dual citizenship pathways.
       </p>
 
       <ul class="hero-highlights" data-reveal="fade-up" data-delay="580">
@@ -1822,7 +1822,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
         <span class="suite-badge">Interactive Suite</span>
         <h2 class="estimator-title">Residency &amp; Citizenship Investment Estimator</h2>
         <p class="estimator-subtitle">
-          Simulate required capital thresholds, processing lead times, and global mobility advantages based on your strategic sovereign goals.
+          Simulate required capital thresholds, processing lead timesand global mobility advantages based on your strategic sovereign goals.
         </p>
       </div>
 
@@ -1913,7 +1913,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
       <span class="section-kicker-badge">Sovereign Portfolio</span>
       <h2 class="section-heading">Featured Global Programs</h2>
       <p class="section-subtext">
-        Simulate required capital thresholds, processing lead times, and global mobility advantages based on your strategic sovereign goals.
+        Simulate required capital thresholds, processing lead timesand global mobility advantages based on your strategic sovereign goals.
       </p>
     </div>
 
@@ -2005,7 +2005,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
       <span class="matrix-badge">Strategic Comparison</span>
       <h2 class="matrix-heading">Sovereign Tax &amp; Mobility Matrix</h2>
       <p class="matrix-subtext">
-        Cross-jurisdictional evaluation of physical residency duties, personal tax structures, and capital safeguards.
+        Cross-jurisdictional evaluation of physical residency duties, personal tax structuresand capital safeguards.
       </p>
     </div>
 
@@ -2132,7 +2132,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
         <div class="step-col is-odd" data-reveal="fade-up" data-delay="340">
           <div class="step-text-box">
             <h3 class="step-title">Legal Dossier<br>Compilation</h3>
-            <p class="step-desc">Complete legal preparation, official translations, apostilles, and notarizations by licensed immigration attorneys.</p>
+            <p class="step-desc">Complete legal preparation, official translations, apostillesand notarizations by licensed immigration attorneys.</p>
           </div>
           <div class="step-medallion">
             <svg viewBox="0 0 48 48"><path d="M11 8h16l5 5v15" /><path d="M11 8v28h12" /><circle cx="19" cy="15" r="3" /><path d="M17.8 15l1 1 2-2" /><line x1="15" y1="22" x2="25" y2="22" /><line x1="15" y1="27" x2="22" y2="27" /><rect x="24" y="35" width="12" height="3.5" rx="1" /><path d="M27 25l5-5 4 4-5 5z" /><line x1="33" y1="26" x2="39" y2="32" /></svg>
@@ -2168,7 +2168,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
           </div>
           <div class="step-text-box">
             <h3 class="step-title">Passport &amp;<br>Identity Handover</h3>
-            <p class="step-desc">Hand delivery of naturalization certificates, passports, national IDs, and ongoing family legacy maintenance.</p>
+            <p class="step-desc">Hand delivery of naturalization certificates, passports, national IDsand ongoing family legacy maintenance.</p>
           </div>
           <div class="step-footer-marker"><div class="stem-line"></div><div class="step-num-circle">6</div></div>
         </div>
@@ -2343,7 +2343,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
             </div>
           </div>
           <div class="card-divider"></div>
-          <p class="card-copy">Pre-screening against international sanctions, law enforcement, and PEP databases.</p>
+          <p class="card-copy">Pre-screening against international sanctions, law enforcementand PEP databases.</p>
         </div>
       </div>
 
@@ -2542,7 +2542,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
 
       <div class="col-12 col-lg-6" data-reveal="fade-left" data-delay="140">
         <div class="eligibility-visual-wrap">
-          <img src="<?= $img; ?>/Eligibility-Review.png" alt="Eligibility Review Globe, Passport, and Security Shield" class="eligibility-visual-img" loading="lazy" />
+          <img src="<?= $img; ?>/Eligibility-Review.png" alt="Eligibility Review Globe, Passportand Security Shield" class="eligibility-visual-img" loading="lazy" />
         </div>
       </div>
     </div>
