@@ -1777,7 +1777,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
 
         <div class="row g-3 mx-auto rs-grid">
             <div class="col-md-6">
-                <div class="rs-item rs-l" style="--c:#ff9933;--d:0s">
+                <div class="rs-item rs-l" style="--c:#ab8139;--d:0s">
                     <span class="rs-petal" aria-hidden="true"></span>
                     <div class="rs-card">
                         <div class="flex-grow-1">
@@ -1789,7 +1789,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                 </div>
             </div>
             <div class="col-md-6">
-                <div class="rs-item rs-r" style="--c:#bb7edb;--d:.3s">
+                <div class="rs-item rs-r" style="--c:#837acd;--d:.3s">
                     <span class="rs-petal" aria-hidden="true"></span>
                     <div class="rs-card">
                         <div class="flex-grow-1">
@@ -1801,7 +1801,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
                 </div>
             </div>
             <div class="col-md-6">
-                <div class="rs-item rs-l rs-b" style="--c:#ff5757;--d:.6s">
+                <div class="rs-item rs-l rs-b" style="--c:#b1aeae;--d:.6s">
                     <span class="rs-petal" aria-hidden="true"></span>
                     <div class="rs-card">
                         <div class="flex-grow-1">

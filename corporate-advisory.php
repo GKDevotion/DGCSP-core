@@ -1733,8 +1733,8 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
 .gp-step{position:relative;display:flex;flex-direction:column;padding:70px 0 65px}
 .gp-bar{position:relative;z-index:3;height:54px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.15rem;color:#fff;background:var(--c);
   clip-path:polygon(0 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,0 100%,16px 50%);margin-right:-8px}
-.gp-step:nth-child(1){--c:#e36c0a;--d:0s}
-.gp-step:nth-child(2){--c:#2f93b0;--d:1.4s}
+.gp-step:nth-child(1){--c:#ab8139;--d:0s}
+.gp-step:nth-child(2){--c:#889397;--d:1.4s}
 .gp-step:nth-child(3){--c:#8a6fa8;--d:2.8s}
 .gp-step:nth-child(4){--c:#4f8c33;--d:4.2s}
 .gp-step:first-child .gp-bar{margin-left:-22.22%}

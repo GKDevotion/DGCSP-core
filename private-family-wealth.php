@@ -1721,364 +1721,394 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp')
 
     <!-- 5. PROCESS WORKFLOW (Section AOS: fade-right) -->
     <section class="gem-process-section position-relative" id="how-it-works">
-    <style>
-        .gem-process-section {
-            --gold: var(--gold-primary, #ab8139);
-            --gold-soft: #c7a25e;
-            --ink: #161a22;
-            --muted: #5e6675;
-            --line: #d4d8df;
-            --surface: #f5f6f8;
-            position: relative;
-            background-color: var(--surface);
-            padding: 88px 0 96px;
-            overflow: hidden;
-        }
-
-        .gem-process-section .constellation-right-top {
-            position: absolute;
-            top: 0;
-            right: 0;
-            width: 340px;
-            height: 220px;
-            pointer-events: none;
-            opacity: 0.55;
-            z-index: 0;
-        }
-
-        .gem-process-section .container {
-            position: relative;
-            z-index: 2;
-        }
-
-        .gem-process-section .section-header {
-            margin: 0 auto 50px;
-        }
-
-        .gem-process-section .ip-title {
-            font-size: clamp(1.85rem, 3vw, 2.45rem);
-            font-weight: 700;
-            letter-spacing: -0.02em;
-            color: var(--ink);
-            margin-bottom: 12px;
-        }
-
-        .gem-process-section .ip-sub {
-            font-size: 1rem;
-            line-height: 1.65;
-            color: var(--muted);
-            margin-bottom: 0;
-        }
-
-        /* Alternating Top / Bottom Stage Track */
-        .gem-stage-track {
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            align-items: center;
-            position: relative;
-            padding: 145px 0;
-        }
-
-        .gem-stage-node {
-            position: relative;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        .gem-stage-circle {
-            position: relative;
-            width: 100%;
-            aspect-ratio: 1 / 1;
-            max-width: 200px;
-            border-radius: 50%;
-            background: #ffffff;
-            border: 2px solid var(--stage-accent, var(--gold));
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 12px 28px rgba(22, 26, 34, 0.05);
-            transition: transform 0.35s ease, box-shadow 0.35s ease;
-        }
-
-        .gem-stage-node:hover .gem-stage-circle {
-            transform: translateY(-4px);
-            box-shadow: 0 18px 36px rgba(22, 26, 34, 0.09);
-        }
-
-        .gem-stage-node--1 { --stage-accent: #a68943; }
-        .gem-stage-node--2 { --stage-accent: #8f7745; }
-        .gem-stage-node--3 { --stage-accent: #6c6f66; }
-        .gem-stage-node--4 { --stage-accent: #3d4959; }
-
-        .gem-stage-icon {
-            width: 58px;
-            height: 58px;
-            border-radius: 14px;
-            background: rgba(171, 129, 57, 0.08);
-            color: var(--stage-accent, var(--gold));
-            display: grid;
-            place-items: center;
-        }
-
-        .gem-stage-icon svg {
-            width: 30px;
-            height: 30px;
-        }
-
-        /* Chevron Ribbon Across Equator */
-        .gem-stage-ribbon {
-            position: relative;
-            width: calc(100% + 20px);
-            margin-top: 8px;
-            height: 35px;
-            background: #ffffff;
-            border-top: 2.5px solid var(--stage-accent, var(--gold));
-            border-bottom: 2.5px solid var(--stage-accent, var(--gold));
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 0 25px;
-            z-index: 3;
-            clip-path: polygon(
-                0 0,
-                calc(100% - 18px) 0,
-                100% 50%,
-                calc(100% - 18px) 100%,
-                0 100%,
-                18px 50%
-            );
-        }
-
-        .gem-stage-node--1 .gem-stage-ribbon {
-            clip-path: polygon(
-                0 0,
-                calc(100% - 18px) 0,
-                100% 50%,
-                calc(100% - 18px) 100%,
-                0 100%
-            );
-            padding-left: 20px;
-        }
-
-        .gem-stage-ribbon-label {
-            font-size: 0.92rem;
-            font-weight: 700;
-            letter-spacing: 0.02em;
-            color: var(--ink);
-        }
-
-        .gem-stage-ribbon-num {
-            font-size: 1rem;
-            font-weight: 800;
-            color: var(--stage-accent, var(--gold));
-            font-variant-numeric: tabular-nums;
-        }
-
-        /* Callout Copy Above / Below Circle */
-        .gem-stage-copy {
-            position: absolute;
-            left: 50%;
-            width: min(290px, 100%);
-            transform: translateX(-50%);
-            text-align: left;
-            padding: 14px 16px;
-        }
-
-        .gem-stage-node--top .gem-stage-copy {
-            bottom: calc(100% + 26px);
-            border-left: 1.5px solid var(--line);
-            border-top: 1.5px solid var(--line);
-            border-top-left-radius: 22px;
-        }
-
-        .gem-stage-node--top .gem-stage-copy::after {
-            content: "";
-            position: absolute;
-            top: -5px;
-            right: -4px;
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-            background: var(--stage-accent, var(--gold));
-        }
-
-        .gem-stage-node--bottom .gem-stage-copy {
-            top: calc(100% + 26px);
-            border-left: 1.5px solid var(--line);
-            border-bottom: 1.5px solid var(--line);
-            border-bottom-left-radius: 22px;
-        }
-
-        .gem-stage-node--bottom .gem-stage-copy::after {
-            content: "";
-            position: absolute;
-            bottom: -5px;
-            right: -4px;
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-            background: var(--stage-accent, var(--gold));
-        }
-
-        .gem-stage-copy h3 {
-            font-size: 1.02rem;
-            font-weight: 700;
-            color: var(--ink);
-            margin-bottom: 6px;
-        }
-
-        .gem-stage-copy p {
-            font-size: 0.88rem;
-            line-height: 1.55;
-            color: var(--muted);
-            margin-bottom: 0;
-        }
-
-        /* Responsive Stack */
-        @media (max-width: 991.98px) {
-            .gem-stage-track {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-                gap: 44px 28px;
-                padding: 12px 0 0;
-            }
-
-            .gem-stage-circle {
-                max-width: 200px;
-            }
-
-            .gem-stage-copy {
-                position: static;
-                transform: none;
-                width: 100%;
-                margin-top: 18px;
-                border: none !important;
-                border-left: 2.5px solid var(--stage-accent, var(--gold)) !important;
-                border-radius: 0 !important;
-                padding: 4px 0 4px 14px;
-            }
-
-            .gem-stage-copy::after {
-                display: none;
-            }
-        }
-
-        @media (max-width: 575.98px) {
+        <style>
             .gem-process-section {
-                padding: 68px 0 76px;
+                --gold: var(--gold-primary, #ab8139);
+                --gold-deep: #8d6828;
+                --ink: #161a22;
+                --muted: #5e6675;
+                --line: #cfd5df;
+                --surface: #ffffff;
+                --card-bg: #f8f9fb;
+                position: relative;
+                background-color: var(--surface);
+                padding: 92px 0 100px;
+                overflow: hidden;
             }
 
-            .gem-stage-track {
-                grid-template-columns: 1fr;
-                gap: 36px;
+            .gem-process-section .constellation-right-top {
+                position: absolute;
+                top: 0;
+                right: 0;
+                width: 340px;
+                height: 220px;
+                pointer-events: none;
+                opacity: 0.45;
+                z-index: 0;
             }
 
-            .gem-stage-ribbon {
+            .gem-process-section .container {
+                position: relative;
+                z-index: 2;
+            }
+
+            .gem-process-section .section-header {
+                /* max-width: 720px; */
+                margin: 0 auto 50px;
+            }
+
+            .gem-process-section .ip-title {
+                font-size: clamp(1.85rem, 3vw, 2.45rem);
+                font-weight: 800;
+                letter-spacing: -0.025em;
+                color: var(--ink);
+                margin-bottom: 12px;
+            }
+
+            .gem-process-section .ip-sub {
+                font-size: 1rem;
+                line-height: 1.65;
+                color: var(--muted);
+                margin-bottom: 0;
+            }
+
+            /* Root Hub ("Your Family Office") */
+            .gem-fo-hub-wrap {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                position: relative;
+            }
+
+            .gem-fo-hub-icon {
+                /* width: 76px;
+                height: 76px; */
+                border-radius: 20px;
+                background: #f9f7f2;
+                border: 1.5px solid rgba(171, 129, 57, 0.35);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: var(--ink);
+                box-shadow: 0 10px 24px rgba(22, 26, 34, 0.06);
+                margin-bottom: 12px;
+                padding: 10px;
+            }
+
+            .gem-fo-hub-icon svg {
+                width: 80px;
+                height: 80px;
+            }
+
+            .gem-fo-hub-label {
+                font-size: 1.05rem;
+                font-weight: 800;
+                color: var(--ink);
+                letter-spacing: -0.01em;
+                margin: 0;
+            }
+
+            /* Connector Bus (Desktop) */
+            .gem-fo-bus {
+                position: relative;
+                height: 54px;
+                max-width: 100%;
+                margin: 0 auto;
+            }
+
+            .gem-fo-bus-drop {
+                position: absolute;
+                top: 0;
+                left: 50%;
+                transform: translateX(-50%);
+                width: 1.5px;
+                height: 26px;
+                background-color: var(--line);
+            }
+
+            .gem-fo-bus-bar {
+                position: absolute;
+                top: 26px;
+                left: 12.5%;
+                right: 12.5%;
+                height: 1.5px;
+                background-color: var(--line);
+            }
+
+            .gem-fo-bus-ticks {
+                display: grid;
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+                height: 100%;
+            }
+
+            .gem-fo-bus-tick {
+                position: relative;
+            }
+
+            .gem-fo-bus-tick::after {
+                content: "";
+                position: absolute;
+                top: 26px;
+                left: 50%;
+                transform: translateX(-50%);
+                width: 1.5px;
+                height: 28px;
+                background-color: var(--line);
+            }
+
+            /* 4-Column Branch Grid */
+            .gem-fo-grid {
+                display: grid;
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+                gap: 20px;
+                align-items: stretch;
+            }
+
+            .gem-fo-card {
+                position: relative;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                height: 100%;
+                background-color: var(--card-bg);
+                border: 1px solid #e4e7ed;
+                border-radius: 18px;
+                padding: 26px 20px 30px;
+                overflow: hidden;
+                transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                            background-color 0.35s ease,
+                            border-color 0.35s ease,
+                            box-shadow 0.35s ease;
+            }
+
+            .gem-fo-card:hover {
+                background-color: #ffffff;
+                transform: translateY(-6px);
+                border-color: rgba(171, 129, 57, 0.6);
+                box-shadow: 0 18px 34px rgba(22, 26, 34, 0.08);
+            }
+
+            /* Hexagon Badge */
+            .gem-fo-hex {
+                position: relative;
+                width: 96px;
+                height: 84px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin-bottom: 16px;
+                transition: transform 0.35s ease;
+            }
+
+            .gem-fo-card:hover .gem-fo-hex {
+                transform: translateY(-3px);
+            }
+
+            .gem-fo-hex svg.gem-fo-hex-shape {
+                position: absolute;
+                inset: 0;
                 width: 100%;
-                clip-path: none;
-                border-radius: 8px;
-                padding: 0 18px;
+                height: 100%;
             }
-        }
-    </style>
 
-    <canvas class="constellation-right-top" aria-hidden="true"></canvas>
+            .gem-fo-hex-icon {
+                position: relative;
+                z-index: 2;
+                width: 34px;
+                height: 34px;
+                color: var(--ink);
+            }
 
-    <div class="container">
-        <div class="section-header text-center" data-aos="fade-up" data-aos-duration="650">
-            <h2 class="ip-title">How We Streamline Your Family Office</h2>
-            <p class="ip-sub">A simple 4-step framework to consolidate multi-country entity operations and eliminate administrative friction.</p>
-        </div>
+            .gem-fo-step-pill {
+                display: inline-flex;
+                align-items: center;
+                gap: 6px;
+                font-size: 0.72rem;
+                font-weight: 800;
+                letter-spacing: 0.09em;
+                text-transform: uppercase;
+                color: var(--gold-deep);
+                background-color: rgba(171, 129, 57, 0.12);
+                border: 1px solid rgba(171, 129, 57, 0.28);
+                padding: 4px 10px;
+                border-radius: 999px;
+                margin-bottom: 10px;
+            }
 
-        <div class="gem-stage-track">
-            <!-- Stage 01 (Callout Above) -->
-            <div class="gem-stage-node gem-stage-node--1 gem-stage-node--top" data-aos="fade-up" data-aos-delay="50" data-aos-duration="650">
-                <div class="gem-stage-copy" data-aos="fade-down" data-aos-delay="140" data-aos-duration="600">
+            .gem-fo-card h3 {
+                font-size: 1.04rem;
+                font-weight: 700;
+                color: var(--ink);
+                line-height: 1.35;
+                margin: 0 0 8px;
+            }
+
+            .gem-fo-card p {
+                font-size: 0.88rem;
+                line-height: 1.62;
+                color: var(--muted);
+                margin: 0;
+            }
+
+            /* Hover-Reactive Bottom Accent Bar (72px -> 100%) */
+            .gem-fo-bar {
+                position: absolute;
+                left: 50%;
+                bottom: 0;
+                transform: translateX(-50%);
+                width: 72px;
+                height: 3px;
+                border-radius: 999px 999px 0 0;
+                /* background: linear-gradient(90deg, transparent, var(--gold), transparent); */
+                transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+                            background 0.3s ease;
+            }
+
+            .gem-fo-card:hover .gem-fo-bar {
+                width: 100%;
+                border-radius: 0;
+                background: var(--gold);
+            }
+
+            @media (max-width: 991.98px) {
+                .gem-fo-bus {
+                    display: none;
+                }
+
+                .gem-fo-hub-wrap {
+                    margin-bottom: 28px;
+                }
+
+                .gem-fo-grid {
+                    grid-template-columns: repeat(2, minmax(0, 1fr));
+                    gap: 18px;
+                }
+            }
+
+            @media (max-width: 575.98px) {
+                .gem-process-section {
+                    padding: 68px 0 76px;
+                }
+
+                .gem-fo-grid {
+                    grid-template-columns: 1fr;
+                    gap: 16px;
+                }
+            }
+        </style>
+
+        <canvas class="constellation-right-top" aria-hidden="true"></canvas>
+
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up" data-aos-duration="650">
+                <h2 class="ip-title">How We Streamline Your Family Office</h2>
+                <p class="ip-sub">A simple 4-step framework to consolidate multi-country entity operations and eliminate administrative friction.</p>
+            </div>
+
+            <!-- Top Family Office Hub -->
+            <div class="gem-fo-hub-wrap" data-aos="zoom-in" data-aos-duration="650">
+                <div class="gem-fo-hub-icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="13" cy="18" r="4.5" stroke="#161a22" stroke-width="2.2" />
+                        <path d="M6.5 34c0-4 3-7 6.5-7 1.6 0 3 .6 4.1 1.6" stroke="#161a22" stroke-width="2.2" />
+                        <circle cx="35" cy="18" r="4.5" stroke="#161a22" stroke-width="2.2" />
+                        <path d="M41.5 34c0-4-3-7-6.5-7-1.6 0-3 .6-4.1 1.6" stroke="#161a22" stroke-width="2.2" />
+                        <circle cx="24" cy="14" r="6" stroke="#ab8139" stroke-width="2.5" />
+                        <path d="M15 36c0-5.4 4-9.5 9-9.5s9 4.1 9 9.5" stroke="#ab8139" stroke-width="2.5" />
+                        <path d="M21 27.5l3 4 3-4" stroke="#ab8139" stroke-width="2.2" />
+                    </svg>
+                </div>
+                <h3 class="gem-fo-hub-label">Your Family Office</h3>
+            </div>
+
+            <!-- Desktop Connector Bus -->
+            <div class="gem-fo-bus" aria-hidden="true" data-aos="fade" data-aos-delay="120" data-aos-duration="500">
+                <span class="gem-fo-bus-drop"></span>
+                <span class="gem-fo-bus-bar"></span>
+                <div class="gem-fo-bus-ticks">
+                    <span class="gem-fo-bus-tick"></span>
+                    <span class="gem-fo-bus-tick"></span>
+                    <span class="gem-fo-bus-tick"></span>
+                    <span class="gem-fo-bus-tick"></span>
+                </div>
+            </div>
+
+            <!-- 4 Process Step Cards -->
+            <div class="gem-fo-grid">
+                <!-- Step 01 -->
+                <div class="gem-fo-card" data-aos="fade-up" data-aos-delay="80" data-aos-duration="650">
+                    <div class="gem-fo-hex" aria-hidden="true">
+                        <svg class="gem-fo-hex-shape" viewBox="0 0 96 84">
+                            <polygon points="25,3 71,3 93,42 71,81 25,81 3,42" fill="#ffffff" stroke="#ab8139" stroke-width="2.2" />
+                        </svg>
+                        <svg class="gem-fo-hex-icon" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 18h6M10 21h4" stroke="#161a22" stroke-width="1.9" />
+                            <path d="M12 3a6 6 0 0 0-3.5 10.9c.9.6 1.5 1.5 1.5 2.6h4c0-1.1.6-2 1.5-2.6A6 6 0 0 0 12 3Z" stroke="#ab8139" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <span class="gem-fo-step-pill">Step 01</span>
                     <h3>Understand Your Priorities</h3>
                     <p>We learn about your family's structures, jurisdictions, current providers and administrative needs.</p>
+                    <div class="gem-fo-bar" aria-hidden="true"></div>
                 </div>
 
-                <div class="gem-stage-circle">
-                    <div class="gem-stage-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                            <path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.9.6 1.5 1.5 1.5 2.6h4c0-1.1.6-2 1.5-2.6A6 6 0 0 0 12 3Z"/>
+                <!-- Step 02 -->
+                <div class="gem-fo-card" data-aos="fade-up" data-aos-delay="160" data-aos-duration="650">
+                    <div class="gem-fo-hex" aria-hidden="true">
+                        <svg class="gem-fo-hex-shape" viewBox="0 0 96 84">
+                            <polygon points="25,3 71,3 93,42 71,81 25,81 3,42" fill="#ffffff" stroke="#9ea6b3" stroke-width="2.2" />
+                        </svg>
+                        <svg class="gem-fo-hex-icon" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="3" stroke="#ab8139" stroke-width="2" />
+                            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z" stroke="#161a22" stroke-width="1.7" />
                         </svg>
                     </div>
-                    <div class="gem-stage-ribbon">
-                        <span class="gem-stage-ribbon-label">Stage</span>
-                        <span class="gem-stage-ribbon-num">01</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Stage 02 (Callout Below) -->
-            <div class="gem-stage-node gem-stage-node--2 gem-stage-node--bottom" data-aos="fade-up" data-aos-delay="150" data-aos-duration="650">
-                <div class="gem-stage-circle">
-                    <div class="gem-stage-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                            <circle cx="12" cy="12" r="3"/>
-                            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/>
-                        </svg>
-                    </div>
-                    <div class="gem-stage-ribbon">
-                        <span class="gem-stage-ribbon-label">Stage</span>
-                        <span class="gem-stage-ribbon-num">02</span>
-                    </div>
-                </div>
-
-                <div class="gem-stage-copy" data-aos="fade-up" data-aos-delay="240" data-aos-duration="600">
+                    <span class="gem-fo-step-pill">Step 02</span>
                     <h3>Organize the Framework</h3>
-                    <p>We map responsibilities, records, key datesand points of contact into a clear working structure.</p>
+                    <p>We map responsibilities, records, key dates, and points of contact into a clear working structure.</p>
+                    <div class="gem-fo-bar" aria-hidden="true"></div>
                 </div>
-            </div>
 
-            <!-- Stage 03 (Callout Above) -->
-            <div class="gem-stage-node gem-stage-node--3 gem-stage-node--top" data-aos="fade-up" data-aos-delay="250" data-aos-duration="650">
-                <div class="gem-stage-copy" data-aos="fade-down" data-aos-delay="340" data-aos-duration="600">
+                <!-- Step 03 -->
+                <div class="gem-fo-card" data-aos="fade-up" data-aos-delay="240" data-aos-duration="650">
+                    <div class="gem-fo-hex" aria-hidden="true">
+                        <svg class="gem-fo-hex-shape" viewBox="0 0 96 84">
+                            <polygon points="25,3 71,3 93,42 71,81 25,81 3,42" fill="#ffffff" stroke="#ab8139" stroke-width="2.2" />
+                        </svg>
+                        <svg class="gem-fo-hex-icon" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" stroke="#161a22" stroke-width="1.9" />
+                            <circle cx="9" cy="7" r="4" stroke="#ab8139" stroke-width="2" />
+                            <path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="#161a22" stroke-width="1.9" />
+                        </svg>
+                    </div>
+                    <span class="gem-fo-step-pill">Step 03</span>
                     <h3>Coordinate the Support</h3>
                     <p>We work with your appointed advisers and service providers to keep agreed administrative tasks moving.</p>
+                    <div class="gem-fo-bar" aria-hidden="true"></div>
                 </div>
 
-                <div class="gem-stage-circle">
-                    <div class="gem-stage-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
-                            <circle cx="9" cy="7" r="4"/>
-                            <path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+                <!-- Step 04 -->
+                <div class="gem-fo-card" data-aos="fade-up" data-aos-delay="320" data-aos-duration="650">
+                    <div class="gem-fo-hex" aria-hidden="true">
+                        <svg class="gem-fo-hex-shape" viewBox="0 0 96 84">
+                            <polygon points="25,3 71,3 93,42 71,81 25,81 3,42" fill="#ffffff" stroke="#9ea6b3" stroke-width="2.2" />
+                        </svg>
+                        <svg class="gem-fo-hex-icon" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12a9 9 0 1 1-2.64-6.36" stroke="#161a22" stroke-width="1.9" />
+                            <path d="M21 3v6h-6" stroke="#ab8139" stroke-width="2" />
+                            <circle cx="12" cy="12" r="2.5" stroke="#ab8139" stroke-width="2" />
                         </svg>
                     </div>
-                    <div class="gem-stage-ribbon">
-                        <span class="gem-stage-ribbon-label">Stage</span>
-                        <span class="gem-stage-ribbon-num">03</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Stage 04 (Callout Below) -->
-            <div class="gem-stage-node gem-stage-node--4 gem-stage-node--bottom" data-aos="fade-up" data-aos-delay="350" data-aos-duration="650">
-                <div class="gem-stage-circle">
-                    <div class="gem-stage-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                            <path d="M21 12a9 9 0 1 1-2.64-6.36"/>
-                            <path d="M21 3v6h-6"/>
-                            <circle cx="12" cy="12" r="2.5"/>
-                        </svg>
-                    </div>
-                    <div class="gem-stage-ribbon">
-                        <span class="gem-stage-ribbon-label">Stage</span>
-                        <span class="gem-stage-ribbon-num">04</span>
-                    </div>
-                </div>
-
-                <div class="gem-stage-copy" data-aos="fade-up" data-aos-delay="440" data-aos-duration="600">
+                    <span class="gem-fo-step-pill">Step 04</span>
                     <h3>Maintain Ongoing Oversight</h3>
-                    <p>We help keep records current, track upcoming requirementsand adapt coordination as your needs evolve.</p>
+                    <p>We help keep records current, track upcoming requirements, and adapt coordination as your needs evolve.</p>
+                    <div class="gem-fo-bar" aria-hidden="true"></div>
                 </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
     <!-- 6. GLOBAL REACH (Section AOS: fade-left) -->
     <section class="gem-reach-section position-relative" id="global-reach" data-aos="fade-right" data-aos-duration="700">

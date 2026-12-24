@@ -1578,105 +1578,155 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
     
     <!-- 4. TRUST & KEY METRICS BELT SECTION (Gold Banner) -->
     <section class="sec-stats-belt" aria-labelledby="stats-title">
-        <style>
-            .sec-stats-belt {
-                background-color: var(--gold-banner-bg);
-                color: var(--white);
-                padding: 50px 20px;
-                overflow: hidden;
-            }
+    <style>
+        .sec-stats-belt {
+            position: relative;
+            background-color: var(--gold-banner-bg, #b88b2a);
+            color: var(--white, #ffffff);
+            padding: clamp(36px, 5vw, 40px) clamp(16px, 3vw, 24px);
+            overflow: hidden;
+        }
 
-            .sec-stats-belt::before {
-                content: '';
-                position: absolute;
-                top: 0;
-                left: -100%;
-                width: 50%;
-                height: 100%;
-                background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
-                animation: statsShimmer 7s infinite ease-in-out;
-                pointer-events: none;
-            }
+        .sec-stats-belt::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            animation: statsShimmer 7s infinite ease-in-out;
+            pointer-events: none;
+        }
 
-            @keyframes statsShimmer {
-                0% { left: -100%; }
-                50%, 100% { left: 200%; }
-            }
+        @keyframes statsShimmer {
+            0% { left: -100%; }
+            50%, 100% { left: 200%; }
+        }
 
-            .sec-stats-belt .stats-container {
-                max-width: 1140px;
-                margin: 0 auto;
-            }
+        .sec-stats-belt .stats-container {
+            position: relative;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
 
+        .sec-stats-belt .stats-heading {
+            text-align: center;
+            font-size: clamp(1.5rem, 2.5vw, 2rem);
+            font-weight: 500;
+            color: var(--white, #ffffff);
+            margin: 0 0 clamp(24px, 3.5vw, 20px);
+            letter-spacing: 0.5px;
+        }
+
+        .sec-stats-belt .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: clamp(20px, 3vw, 35px);
+        }
+
+        .sec-stats-belt .stat-item {
+            text-align: left;
+            padding: 8px 0 8px 20px;
+            border-left: 1px solid rgba(255, 255, 255, 0.25);
+            transition: transform 0.3s ease;
+        }
+
+        .sec-stats-belt .stat-item:hover {
+            transform: translateY(-4px);
+        }
+
+        .sec-stats-belt .stat-number {
+            font-size: clamp(1.85rem, 3vw, 2.5rem);
+            font-weight: 700;
+            line-height: 1.15;
+            color: var(--white, #ffffff);
+            margin-bottom: 8px;
+            display: block;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .sec-stats-belt .stat-desc {
+            font-size: clamp(0.875rem, 1.1vw, 0.95rem);
+            font-weight: 300;
+            line-height: 1.55;
+            color: rgba(255, 255, 255, 0.92);
+            margin: 0;
+        }
+
+        /* Tablet: 2x2 grid */
+        @media (max-width: 992px) {
+            .sec-stats-belt .stats-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 24px 28px;
+            }
+        }
+
+        /* Mobile: single column with horizontal dividers */
+        @media (max-width: 600px) {
             .sec-stats-belt .stats-heading {
-                text-align: center;
-                font-size: 2rem;
-                font-weight: 500;
-                color: var(--white);
-                margin-bottom: 20px;
-                letter-spacing: 0.5px;
+                text-align: left;
             }
 
             .sec-stats-belt .stats-grid {
-                display: grid;
-                grid-template-columns: repeat(4, 1fr);
-                gap: 35px;
+                grid-template-columns: 1fr;
+                gap: 0;
             }
 
             .sec-stats-belt .stat-item {
-                text-align: left;
-                padding: 15px;
-                border-left: 1px solid rgba(255, 255, 255, 0.25);
-                transition: transform 0.3s ease;
+                padding: 18px 0;
+                border-left: none;
+                border-top: 1px solid rgba(255, 255, 255, 0.25);
+            }
+
+            .sec-stats-belt .stat-item:first-child {
+                padding-top: 0;
+                border-top: none;
             }
 
             .sec-stats-belt .stat-item:hover {
-                transform: translateY(-4px);
+                transform: none;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .sec-stats-belt::before {
+                animation: none;
+                display: none;
             }
 
-            .sec-stats-belt .stat-number {
-                font-size: 2.5rem;
-                font-weight: 700;
-                line-height: 1.15;
-                color: var(--white);
-                margin-bottom: 10px;
-                display: block;
+            .sec-stats-belt .stat-item {
+                transition: none;
             }
+        }
+    </style>
 
-            .sec-stats-belt .stat-desc {
-                font-size: 0.95rem;
-                font-weight: 300;
-                line-height: 1.55;
-                color: rgba(255, 255, 255, 0.92);
-                margin: 0;
-            }
-        </style>
-        <div class="stats-container">
-            <h2 id="stats-title" class="stats-heading">You're in good hands</h2>
-            
-            <div class="stats-grid">
-                <div class="stat-item">
-                    <span class="stat-number" data-target="1500" data-suffix="+">1500+</span>
-                    <p class="stat-desc">Legal and entity management experts</p>
-                </div>
+    <div class="stats-container">
+        <h2 id="stats-title" class="stats-heading">You're in good hands</h2>
 
-                <div class="stat-item">
-                    <span class="stat-number" data-target="100" data-suffix="+">100+</span>
-                    <p class="stat-desc">Present in more than 100 countries worldwide</p>
-                </div>
+        <div class="stats-grid">
+            <div class="stat-item">
+                <span class="stat-number" data-target="1500" data-suffix="+">1500+</span>
+                <p class="stat-desc">Legal and entity management experts</p>
+            </div>
 
-                <div class="stat-item">
-                    <span class="stat-number" data-target="200" data-suffix=" k+">200 k+</span>
-                    <p class="stat-desc">Legal entities managed</p>
-                </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="100" data-suffix="+">100+</span>
+                <p class="stat-desc">Present in more than 100 countries worldwide</p>
+            </div>
 
-                <div class="stat-item">
-                    <span class="stat-number" data-target="30" data-suffix=" %">30 %</span>
-                    <p class="stat-desc">of Fortune 500 companies rely on our services</p>
-                </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="200" data-suffix=" k+">200 k+</span>
+                <p class="stat-desc">Legal entities managed</p>
+            </div>
+
+            <div class="stat-item">
+                <span class="stat-number" data-target="30" data-suffix=" %">30 %</span>
+                <p class="stat-desc">of Fortune 500 companies rely on our services</p>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
     <!-- 4. CORE CAPABILITIES (Section AOS: flip-up) -->
     <section class="gem-solutions-section position-relative" id="core-solutions" data-aos="fade-right" data-aos-duration="700">
@@ -1748,17 +1798,17 @@ $img = BASE_URL . BASE_FOLDER . '/assets/images/global-entity-management';
             }
             .ec-card{position:relative;height:100%;max-width:300px;margin:auto;display:flex;flex-direction:column;transition:translate .3s}
             .ec-card:hover{translate:0 -8px}
-            .ec-icon{position:relative;z-index:2;width:88px;height:88px;margin:0 auto -48px;border-radius:50%;color:var(--main);
+            .ec-icon{position:relative;z-index:2;width:88px;height:88px;margin:0 auto -48px;border-radius:50%;color:var(--gold-primary);
             background:rgba(255,255,255,.85);border:2px solid #fff;box-shadow:0 8px 24px rgba(20,24,32,.1),0 0 0 6px rgba(255,255,255,.45);
             display:flex;align-items:center;justify-content:center;font-size:2.2rem}
             .ec-icon i{transition:scale .3s}
             .ec-card:hover .ec-icon i{scale:1.18}
-            .ec-body{flex:1;display:flex;flex-direction:column;text-align:center;border-radius:18px 18px 0 0;border-top:4px solid var(--main);
+            .ec-body{flex:1;display:flex;flex-direction:column;text-align:center;border-radius:18px 18px 0 0;border-top:4px solid var(--gold-primary);
             background:linear-gradient(160deg,rgba(255,255,255,.75),rgba(255,255,255,.4));-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
             clip-path:polygon(0 0,100% 0,100% calc(100% - 50px),50% 100%,0 calc(100% - 50px))}
             .ec-body h3{min-height:126px;margin:0;padding:62px 16px 8px;display:flex;align-items:center;justify-content:center;font-size:1.08rem;font-weight:700;line-height:1.3;color:#141820}
-            .ec-num{position:relative;height:56px;display:flex;align-items:center;padding-left:20px;font-size:1.25rem;font-weight:800;color:var(--main);text-align:left}
-            .ec-num::before{content:"";position:absolute;inset:0;background:var(--main);opacity:.14;clip-path:polygon(0 0,100% 55%,0 100%)}
+            .ec-num{position:relative;height:56px;display:flex;align-items:center;padding-left:20px;font-size:1.25rem;font-weight:800;color:var(--gold-primary);text-align:left}
+            .ec-num::before{content:"";position:absolute;inset:0;background:var(--text-muted);opacity:.14;clip-path:polygon(0 0,100% 55%,0 100%)}
             .ec-num span{position:relative}
             .ec-body p{flex:1;margin:0;padding:14px 18px 50px;font-size:.9rem;line-height:1.6;color:#4a5261}
 

@@ -20,7 +20,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
             position: relative;
             font-family: var(--font-family), sans-serif;
             background-color: var(--gray-color);
-            background-image: url('<?= $img; ?>/global-presence-our-expertise-header-banner.png');
+            background-image: url('<?= $img; ?>/global-presence-our-expertise-header-banner.png?v=.FILE_VERSISON; ?>');
             background-size: cover;
             background-position: center right;
             background-repeat: no-repeat;
@@ -608,7 +608,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
                     data-aos-duration="1100">
 
                     <img
-                        src="<?= $img ?>/why-leading-fund-manager.jpg?v=<?= FILE_VERSISON ?>"
+                        src="<?= $img ?>/why-leading-fund-manager.png?v=<?= FILE_VERSISON ?>"
                         alt="Why leading fund managers partner with us"
                         class="img-fluid"
                     >
@@ -2066,7 +2066,7 @@ $ctaFile = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
         position: relative;
         font-family: var(--font-family), sans-serif;
         background-color: var(--white);
-        background-image: url('<?= $img; ?>/Currency-Coin-Plant-with-Stacked-Savings.png');
+        background-image: url('<?= $img; ?>/Currency-Coin-Plant-with-Stacked-Savings.png?v=<?= FILE_VERSISON;?>');
         background-size: contain;
         background-position: center;
         background-repeat: no-repeat;

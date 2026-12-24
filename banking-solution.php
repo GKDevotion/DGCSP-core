@@ -1722,109 +1722,106 @@ $ctaFile  = file_exists(ROOT_PATH . $imgDir . '/cta-bg.webp?v=' . FILE_VERSISON)
     </section>
 
     <!-- 5. PROCESS WORKFLOW (Section AOS: fade-right) -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <section class="gem-process-section position-relative overflow-hidden py-5" id="how-it-works">
+        <style>
+            .bs-stage{position:relative}
+            .bs-stage svg{display:block;width:100%;height:auto}
+            .bs-list{list-style:none;margin:0;padding:0}
+            .bs-item i{position:absolute;translate:-50% -50%;color:#fff;font-size:clamp(1.6rem,3vw,2.4rem);pointer-events:none}
+            .bs-text{position:absolute}
+            .bs-text h3{font-size:1.05rem;font-weight:700;color:var(--c);margin-bottom:6px}
+            .bs-text p{font-size:.85rem;line-height:1.55;color:#5d6574;margin:0}
+            .bs-seg path{transform-origin:570px 520px;transition:scale .3s}
+            .bs-seg:hover path{scale:1.05}
+            .bs-center{font-size:36px;font-weight:800;fill:#141820;text-anchor:middle}
 
-<style>
-.bs-stage{position:relative}
-.bs-stage svg{display:block;width:100%;height:auto}
-.bs-list{list-style:none;margin:0;padding:0}
-.bs-item i{position:absolute;translate:-50% -50%;color:#fff;font-size:clamp(1.6rem,3vw,2.4rem);pointer-events:none}
-.bs-text{position:absolute}
-.bs-text h3{font-size:1.05rem;font-weight:700;color:var(--c);margin-bottom:6px}
-.bs-text p{font-size:.85rem;line-height:1.55;color:#5d6574;margin:0}
-.bs-seg path{transform-origin:570px 520px;transition:scale .3s}
-.bs-seg:hover path{scale:1.05}
-.bs-center{font-size:36px;font-weight:800;fill:#141820;text-anchor:middle}
+            /* Animation */
+            .bs-stage.js .bs-seg{opacity:0}
+            .bs-stage.js.in .bs-seg{animation:bs-in .8s ease var(--d) forwards}
+            .bs-stage.js :is(.bs-item i,.bs-text){opacity:0}
+            .bs-stage.js.in :is(.bs-item i,.bs-text){animation:bs-in .8s ease calc(var(--d) + .4s) forwards}
+            @keyframes bs-in{to{opacity:1}}
 
-/* Animation */
-.bs-stage.js .bs-seg{opacity:0}
-.bs-stage.js.in .bs-seg{animation:bs-in .8s ease var(--d) forwards}
-.bs-stage.js :is(.bs-item i,.bs-text){opacity:0}
-.bs-stage.js.in :is(.bs-item i,.bs-text){animation:bs-in .8s ease calc(var(--d) + .4s) forwards}
-@keyframes bs-in{to{opacity:1}}
+            @media (min-width:992px) and (max-width:1199.98px){.bs-stage{margin-top:48px}}
+            @media (min-width:1200px) and (max-width:1399.98px){.bs-stage{margin-top:24px}}
 
-@media (min-width:992px) and (max-width:1199.98px){.bs-stage{margin-top:48px}}
-@media (min-width:1200px) and (max-width:1399.98px){.bs-stage{margin-top:24px}}
+            @media (max-width:991.98px){
+            .bs-stage svg{display:none}
+            .bs-item{display:flex;gap:16px;margin-bottom:24px}
+            .bs-item i{position:static;translate:none;flex:0 0 56px;height:56px;border-radius:50%;background:var(--c);display:flex;align-items:center;justify-content:center;font-size:1.5rem}
+            .bs-text{position:static;width:auto!important;text-align:left!important}
+            }
+            @media (prefers-reduced-motion:reduce){.bs-stage *{animation-duration:.01s!important;animation-delay:0s!important;transition:none!important}}
+        </style>
+        <canvas class="constellation-right-top"></canvas>
+        <div class="container">
+            <div class="section-header text-center mb-4">
+                <h2 class="ip-title">How We Streamline Your Banking Support</h2>
+                <p class="ip-sub">A simple 5-step framework to consolidate multi-country entity operations and eliminate administrative friction.</p>
+            </div>
 
-@media (max-width:991.98px){
-  .bs-stage svg{display:none}
-  .bs-item{display:flex;gap:16px;margin-bottom:24px}
-  .bs-item i{position:static;translate:none;flex:0 0 56px;height:56px;border-radius:50%;background:var(--c);display:flex;align-items:center;justify-content:center;font-size:1.5rem}
-  .bs-text{position:static;width:auto!important;text-align:left!important}
-}
-@media (prefers-reduced-motion:reduce){.bs-stage *{animation-duration:.01s!important;animation-delay:0s!important;transition:none!important}}
-</style>
-
-<section class="gem-process-section position-relative overflow-hidden py-5" id="how-it-works">
-    <canvas class="constellation-right-top"></canvas>
-    <div class="container">
-        <div class="section-header text-center mb-4">
-            <h2 class="ip-title">How We Streamline Your Banking Support</h2>
-            <p class="ip-sub">A simple 5-step framework to consolidate multi-country entity operations and eliminate administrative friction.</p>
+            <div class="bs-stage">
+                <svg viewBox="0 120 1140 500" aria-hidden="true">
+                    <path d="M348.9,583.4 A230 230 0 1 1 791.1,583.4 L699.8,557.2 A135 135 0 1 0 440.2,557.2Z" fill="#c4c6c9"/>
+                    <g class="bs-seg" style="--c:#ab8139;--d:0.00s"><path d="M281.6,602.7 A300 300 0 0 1 295.9,398.0 L446.7,465.1 A135 135 0 0 0 440.2,557.2Z" fill="var(--c)"/><path d="M339.3,586.2 A240 240 0 0 1 350.7,422.4 L446.7,465.1 A135 135 0 0 0 440.2,557.2Z" fill="#000" opacity=".12"/></g>
+                    <g class="bs-seg" style="--c:#2f93b0;--d:0.35s"><path d="M302.7,383.8 A300 300 0 0 1 452.8,243.8 L517.3,395.7 A135 135 0 0 0 449.7,458.7Z" fill="var(--c)"/><path d="M356.2,411.0 A240 240 0 0 1 476.2,299.1 L517.3,395.7 A135 135 0 0 0 449.7,458.7Z" fill="#000" opacity=".12"/></g>
+                    <g class="bs-seg" style="--c:#8a6fa8;--d:0.70s"><path d="M467.4,238.1 A300 300 0 0 1 672.6,238.1 L616.2,393.1 A135 135 0 0 0 523.8,393.1Z" fill="var(--c)"/><path d="M487.9,294.5 A240 240 0 0 1 652.1,294.5 L616.2,393.1 A135 135 0 0 0 523.8,393.1Z" fill="#000" opacity=".12"/></g>
+                    <g class="bs-seg" style="--c:#4f8c33;--d:1.05s"><path d="M687.2,243.8 A300 300 0 0 1 837.3,383.8 L690.3,458.7 A135 135 0 0 0 622.7,395.7Z" fill="var(--c)"/><path d="M663.8,299.1 A240 240 0 0 1 783.8,411.0 L690.3,458.7 A135 135 0 0 0 622.7,395.7Z" fill="#000" opacity=".12"/></g>
+                    <g class="bs-seg" style="--c:#a79d9d;--d:1.40s"><path d="M844.1,398.0 A300 300 0 0 1 858.4,602.7 L699.8,557.2 A135 135 0 0 0 693.3,465.1Z" fill="var(--c)"/><path d="M789.3,422.4 A240 240 0 0 1 800.7,586.2 L699.8,557.2 A135 135 0 0 0 693.3,465.1Z" fill="#000" opacity=".12"/></g>
+                    <text class="bs-center" x="570" y="485">BANKING</text>
+                    <text class="bs-center" x="570" y="528">SUPPORT</text>
+                </svg>
+                <ol class="bs-list">
+                    <li class="bs-item" style="--c:#ab8139;--d:0.00s">
+                        <i class="bi bi-bank" style="left:31.19%;top:77.00%" aria-hidden="true"></i>
+                        <div class="bs-text" style="right:78%;top:65.3%;width:22%;text-align:right">
+                            <h3>Understand Your Banking Needs</h3>
+                            <p>We learn about your business structure, operating jurisdictionsand the banking support you are seeking.</p>
+                        </div>
+                    </li>
+                    <li class="bs-item" style="--c:#2f93b0;--d:0.35s">
+                        <i class="bi bi-file-earmark-text" style="left:37.14%;top:48.55%" aria-hidden="true"></i>
+                        <div class="bs-text" style="right:73.5%;top:14.4%;width:23%;text-align:right">
+                            <h3>Map Requirements &amp; Documents</h3>
+                            <p>We coordinate an information checklist based on the institution's stated requirements and organize the relevant corporate records.</p>
+                        </div>
+                    </li>
+                    <li class="bs-item" style="--c:#8a6fa8;--d:0.70s">
+                        <i class="bi bi-send-check" style="left:50.00%;top:37.00%" aria-hidden="true"></i>
+                        <div class="bs-text" style="left:35%;bottom:83.1%;width:30%;text-align:center">
+                            <h3>Coordinate the Application</h3>
+                            <p>We support document submission and help track follow-up questions with your company and appointed advisers.</p>
+                        </div>
+                    </li>
+                    <li class="bs-item" style="--c:#4f8c33;--d:1.05s">
+                        <i class="bi bi-gear" style="left:62.86%;top:48.55%" aria-hidden="true"></i>
+                        <div class="bs-text" style="left:73.5%;top:14.4%;width:23%">
+                            <h3>Support Ongoing Administration</h3>
+                            <p>We help coordinate subsequent information requests, contact updatesand document refreshes.</p>
+                        </div>
+                    </li>
+                    <li class="bs-item" style="--c:#a79d9d;--d:1.40s">
+                        <i class="bi bi-arrow-repeat" style="left:68.81%;top:77.00%" aria-hidden="true"></i>
+                        <div class="bs-text" style="left:78%;top:65.3%;width:22%">
+                            <h3>Review &amp; Optimize</h3>
+                            <p>We periodically review your banking support needs and help coordinate updates as your business, jurisdictions or banking requirements change.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
         </div>
+        <script>
+            (() => {
+                const stage = document.querySelector('.bs-stage');
+                if (!stage || !('IntersectionObserver' in window)) return;
+                stage.classList.add('js');
+                new IntersectionObserver(([e], o) => {
+                    if (e.isIntersecting) { stage.classList.add('in'); o.disconnect(); }
+                }, { threshold: .2 }).observe(stage);
+            })();
+        </script>
+    </section>
 
-        <div class="bs-stage">
-            <svg viewBox="0 120 1140 500" aria-hidden="true">
-<path d="M348.9,583.4 A230 230 0 1 1 791.1,583.4 L699.8,557.2 A135 135 0 1 0 440.2,557.2Z" fill="#c4c6c9"/>
-<g class="bs-seg" style="--c:#e36c0a;--d:0.00s"><path d="M281.6,602.7 A300 300 0 0 1 295.9,398.0 L446.7,465.1 A135 135 0 0 0 440.2,557.2Z" fill="var(--c)"/><path d="M339.3,586.2 A240 240 0 0 1 350.7,422.4 L446.7,465.1 A135 135 0 0 0 440.2,557.2Z" fill="#000" opacity=".12"/></g>
-<g class="bs-seg" style="--c:#2f93b0;--d:0.35s"><path d="M302.7,383.8 A300 300 0 0 1 452.8,243.8 L517.3,395.7 A135 135 0 0 0 449.7,458.7Z" fill="var(--c)"/><path d="M356.2,411.0 A240 240 0 0 1 476.2,299.1 L517.3,395.7 A135 135 0 0 0 449.7,458.7Z" fill="#000" opacity=".12"/></g>
-<g class="bs-seg" style="--c:#8a6fa8;--d:0.70s"><path d="M467.4,238.1 A300 300 0 0 1 672.6,238.1 L616.2,393.1 A135 135 0 0 0 523.8,393.1Z" fill="var(--c)"/><path d="M487.9,294.5 A240 240 0 0 1 652.1,294.5 L616.2,393.1 A135 135 0 0 0 523.8,393.1Z" fill="#000" opacity=".12"/></g>
-<g class="bs-seg" style="--c:#4f8c33;--d:1.05s"><path d="M687.2,243.8 A300 300 0 0 1 837.3,383.8 L690.3,458.7 A135 135 0 0 0 622.7,395.7Z" fill="var(--c)"/><path d="M663.8,299.1 A240 240 0 0 1 783.8,411.0 L690.3,458.7 A135 135 0 0 0 622.7,395.7Z" fill="#000" opacity=".12"/></g>
-<g class="bs-seg" style="--c:#cf4444;--d:1.40s"><path d="M844.1,398.0 A300 300 0 0 1 858.4,602.7 L699.8,557.2 A135 135 0 0 0 693.3,465.1Z" fill="var(--c)"/><path d="M789.3,422.4 A240 240 0 0 1 800.7,586.2 L699.8,557.2 A135 135 0 0 0 693.3,465.1Z" fill="#000" opacity=".12"/></g>
-<text class="bs-center" x="570" y="485">BANKING</text>
-<text class="bs-center" x="570" y="528">SUPPORT</text>
-            </svg>
-            <ol class="bs-list">
-                <li class="bs-item" style="--c:#e36c0a;--d:0.00s">
-                    <i class="bi bi-bank" style="left:31.19%;top:77.00%" aria-hidden="true"></i>
-                    <div class="bs-text" style="right:78%;top:65.3%;width:22%;text-align:right">
-                        <h3>Understand Your Banking Needs</h3>
-                        <p>We learn about your business structure, operating jurisdictionsand the banking support you are seeking.</p>
-                    </div>
-                </li>
-                <li class="bs-item" style="--c:#2f93b0;--d:0.35s">
-                    <i class="bi bi-file-earmark-text" style="left:37.14%;top:48.55%" aria-hidden="true"></i>
-                    <div class="bs-text" style="right:73.5%;top:14.4%;width:23%;text-align:right">
-                        <h3>Map Requirements &amp; Documents</h3>
-                        <p>We coordinate an information checklist based on the institution's stated requirements and organize the relevant corporate records.</p>
-                    </div>
-                </li>
-                <li class="bs-item" style="--c:#8a6fa8;--d:0.70s">
-                    <i class="bi bi-send-check" style="left:50.00%;top:37.00%" aria-hidden="true"></i>
-                    <div class="bs-text" style="left:35%;bottom:83.1%;width:30%;text-align:center">
-                        <h3>Coordinate the Application</h3>
-                        <p>We support document submission and help track follow-up questions with your company and appointed advisers.</p>
-                    </div>
-                </li>
-                <li class="bs-item" style="--c:#4f8c33;--d:1.05s">
-                    <i class="bi bi-gear" style="left:62.86%;top:48.55%" aria-hidden="true"></i>
-                    <div class="bs-text" style="left:73.5%;top:14.4%;width:23%">
-                        <h3>Support Ongoing Administration</h3>
-                        <p>We help coordinate subsequent information requests, contact updatesand document refreshes.</p>
-                    </div>
-                </li>
-                <li class="bs-item" style="--c:#cf4444;--d:1.40s">
-                    <i class="bi bi-arrow-repeat" style="left:68.81%;top:77.00%" aria-hidden="true"></i>
-                    <div class="bs-text" style="left:78%;top:65.3%;width:22%">
-                        <h3>Review &amp; Optimize</h3>
-                        <p>We periodically review your banking support needs and help coordinate updates as your business, jurisdictions or banking requirements change.</p>
-                    </div>
-                </li>
-            </ol>
-        </div>
-    </div>
-</section>
-
-<script>
-(() => {
-    const stage = document.querySelector('.bs-stage');
-    if (!stage || !('IntersectionObserver' in window)) return;
-    stage.classList.add('js');
-    new IntersectionObserver(([e], o) => {
-        if (e.isIntersecting) { stage.classList.add('in'); o.disconnect(); }
-    }, { threshold: .2 }).observe(stage);
-})();
-</script>
 
     <!-- 6. GLOBAL REACH (Section AOS: fade-left) -->
     <section class="gem-reach-section position-relative" id="global-reach" data-aos="fade-right" data-aos-duration="700">
