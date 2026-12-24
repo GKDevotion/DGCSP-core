@@ -76,6 +76,10 @@ include ROOT_PATH . '/elements/header.php';
             background-color: var(--gold-light);
         }
 
+        .bg-gray-light {
+            background-color: var(--brand-grey);
+        }
+
         .bg-golden-gradient {
             background: var(--golden-gradient-background);
         }
@@ -234,7 +238,7 @@ include ROOT_PATH . '/elements/header.php';
             border-radius: var(--card-radius);
             border: 1px solid var(--gold-border);
             padding: 2rem;
-            box-shadow: var(--shadow-card);
+            /* box-shadow: var(--shadow-card); */
             transition: var(--transition);
             height: 100%;
         }
@@ -398,7 +402,7 @@ include ROOT_PATH . '/elements/header.php';
 
         /* Calculator Card */
         .calc-card {
-            background: linear-gradient(145deg, #ffffff 0%, var(--gold-light) 100%);
+            background: #ffffff;
             border: 1px solid var(--gold-primary);
             border-radius: var(--card-radius);
             padding: 2rem;
@@ -498,7 +502,7 @@ include ROOT_PATH . '/elements/header.php';
     </section>
 
     <!-- Table of Contents / Quick Navigation -->
-    <section class="py-5 bg-gold-light" id="guide-toc">
+    <section class="py-5 bg-gray-light" id="guide-toc">
         <div class="container">
             <div class="section-title-wrap" data-aos="fade-up">
                 <h2 class="section-title">Dubai Company Setup Guide</h2>
@@ -630,7 +634,7 @@ include ROOT_PATH . '/elements/header.php';
     </section>
 
     <!-- Pros & Cons Section -->
-    <section class="py-5 bg-golden-gradient" id="advantages">
+    <section class="py-5 bg-gray-light" id="advantages">
         <div class="container">
             <div class="section-title-wrap" data-aos="fade-up">
                 <h2 class="section-title">Advantages & Disadvantages of Dubai Business</h2>
@@ -721,7 +725,7 @@ include ROOT_PATH . '/elements/header.php';
     </section>
 
     <!-- Step by Step Setup Process -->
-    <section class="py-5 bg-gold-light" id="steps">
+    <section class="py-5 bg-gray-light" id="steps">
         <div class="container">
             <div class="section-title-wrap" data-aos="fade-up">
                 <h2 class="section-title">Steps to Incorporate a Company in Dubai</h2>
@@ -888,7 +892,7 @@ include ROOT_PATH . '/elements/header.php';
     </section>
 
     <!-- Mainland Business Setup & Tax Section -->
-    <section class="py-5 bg-gold-light" id="mainland">
+    <section class="py-5 bg-gray-light" id="mainland">
         <div class="container">
             <div class="section-title-wrap" data-aos="fade-up">
                 <h2 class="section-title">Dubai Mainland Company Setup & Tax Regime</h2>
@@ -1001,7 +1005,7 @@ include ROOT_PATH . '/elements/header.php';
     </section>
 
     <!-- Interactive Cost Estimator -->
-    <section class="py-5 bg-gold-light" id="calculator">
+    <section class="py-5 bg-gray-light" id="calculator">
         <div class="container">
             <div class="section-title-wrap" data-aos="fade-up">
                 <h2 class="section-title">Dubai Business Setup Cost Estimator</h2>

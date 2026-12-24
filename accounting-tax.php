@@ -885,7 +885,14 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                 <!-- 1. Organized financial information -->
                 <div class="csp-item">
                     <div class="csp-icon" aria-hidden="true">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open-text preview-icon"><path d="M12 5v16"/><path d="M16 13h2"/><path d="M16 9h2"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/><path d="M6 13h2"/><path d="M6 9h2"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open-text preview-icon">
+                            <path d="M12 5v16"/>
+                            <path d="M16 13h2"/>
+                            <path d="M16 9h2"/>
+                            <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/>
+                            <path d="M6 13h2"/>
+                            <path d="M6 9h2"/>
+                        </svg>
                     </div>
                     <h3 class="csp-item-title">Global compliance</h3>
                     <p class="csp-item-desc">
@@ -1163,10 +1170,10 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
 
             #services.ip-suite .ip-card__head {
                 display: flex;
-                min-height: 57px;
+                min-height: 80px;
                 align-items: flex-start;
                 justify-content: space-between;
-                gap: 12px;
+                gap: 80px;
             }
 
             #services.ip-suite .ip-card__title {
@@ -1185,8 +1192,8 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
 
             #services.ip-suite .ip-card__icon {
                 display: block;
-                width: 45px;
-                height: 45px;
+                width: 65px;
+                height: 65px;
                 flex: 0 0 45px;
                 object-fit: contain;
                 object-position: center;
@@ -1983,7 +1990,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                 <div class="col-12 col-lg-6 align-self-end" data-aos="fade-left" data-aos-duration="750" data-aos-delay="120">
                     <div class="governance-media-wrap text-center text-lg-end">
                     <img
-                        src="<?= $img; ?>/optimize-your-global-entity-today.png"
+                        src="<?= $img; ?>/optimize-your-global-entity-today.png?v=0.0.1"
                         alt="3D calculator, tax and accounting blocksand folders on a pedestal"
                         class="img-fluid governance-img d-block ms-lg-auto"
                     />
@@ -2046,11 +2053,9 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
             </div>
 
             <div class="col-12 col-lg-7" data-aos="fade-left" data-aos-duration="700" data-aos-delay="120">
-                <div class="standing-banner-pill px-4 py-3 px-md-5 py-md-4">
-                <p class="standing-banner-copy mb-0">
-                    With inclusive accounting &amp; tax works, our Certified tax accountants will make sure your
-                    company's financials are properly prepared &amp; strategized to your best interests. Have a
-                    peace of mind that your company's legal obligations will be duly fulfilled.
+                <div class="standing-banner-pill px-3 py-3 px-md-5 py-md-3">
+                <p class="standing-banner-copy mb-0 text-black">
+                    With inclusive accounting & tax works, our Certified tax accountants will make sure your company's financials are properly prepared & strategized to your best interests. Have a peace of mind that your company's legal obligations will be duly fulfilled.
                 </p>
                 </div>
             </div>
@@ -2060,26 +2065,31 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
             .standing-banner-section {
                 background-color: #2f3538;
                 background-image:
-                linear-gradient(90deg, rgba(25, 29, 32, 0.72) 0%, rgba(33, 38, 41, 0.8) 55%, rgba(25, 29, 32, 0.8) 100%),
+                linear-gradient(90deg, rgba(25, 29, 32, 0.2) 0%, rgba(33, 38, 41, 0.1) 55%, rgba(25, 29, 32, 0.1) 100%),
                 url("<?= $img; ?>/maintain-good-standing-simple-steps.png");
                 background-size: cover;
                 background-position: center;
-                min-height: 210px;
+                min-height: 250px;
                 display: flex;
                 align-items: center;
             }
 
+            .standing-banner-copy{
+                font-size: 14px !important;
+            }
+
             .standing-banner-title {
                 font-size: clamp(1.75rem, 2.9vw, 2.5rem);
-                line-height: 1.18;
+                line-height: 1.45;
                 letter-spacing: -0.015em;
-                text-shadow: 0 1px 10px rgba(0, 0, 0, 0.25);
+                /* text-shadow: 0 1px 10px rgba(0, 0, 0, 0.25); */
+                color: #000;
             }
 
             .standing-banner-pill {
-                background-color: rgba(215, 217, 218, 0.52);
-                backdrop-filter: blur(4px);
-                -webkit-backdrop-filter: blur(4px);
+                background-color: rgba(215, 217, 218, 0.8);
+                backdrop-filter: blur(2px);
+                -webkit-backdrop-filter: blur(2px);
                 border-radius: 25px;
             }
 
