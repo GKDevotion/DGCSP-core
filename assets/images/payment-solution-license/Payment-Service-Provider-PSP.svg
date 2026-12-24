@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Payment service provider</title>
+  <g stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="8" y="15" width="34" height="39" rx="4" />
+    <path d="M8 24h34M14 31h22M15 40h3M23 40h3M31 40h3M15 47h3M23 47h3" />
+    <path d="M47 22h9M52 18l4 4-4 4M56 39h-9M51 35l-4 4 4 4" />
+  </g>
+</svg>

@@ -1,0 +1,91 @@
+
+/* =========================================
+   CONSTELLATION CANVAS - BASE STYLING
+========================================= */
+
+canvas[class*="constellation-"] {
+    position: absolute;
+    display: block;
+    pointer-events: none;
+    max-width: none;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    transform: none;
+    image-rendering: auto;
+    z-index: 1;
+}
+
+/* Top-Right Animated Constellation */
+
+.constellation-right-top {
+    top: 0;
+    right: 0;
+    width: 480px;
+    height: 380px;
+}
+
+/* Bottom-Left Animated Constellation */
+
+.constellation-left-bottom {
+    bottom: 0;
+    left: 0;
+    width: 480px;
+    height: 380px;
+}
+
+.constellation-right-bottom {
+    bottom: 0;
+    right: 0;
+    width: 480px;
+    height: 380px;
+}
+
+/* Bottom-Left Animated Constellation */
+
+.constellation-left-top {
+    top: 0;
+    left: 0;
+    width: 480px;
+    height: 380px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991.98px) {
+
+    .constellation-left-bottom {
+        width: 300px;
+        height: 250px;
+        opacity: 0.7;
+    }
+
+    .constellation-right-top {
+        width: 320px;
+        height: 280px;
+        opacity: 0.7;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 575.98px) {
+
+    .constellation-left-bottom {
+        width: 220px;
+        height: 200px;
+        opacity: 0.5;
+    }
+
+    .constellation-right-top {
+        width: 240px;
+        height: 220px;
+        opacity: 0.5;
+    }
+
+}

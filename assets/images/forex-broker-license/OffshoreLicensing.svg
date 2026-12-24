@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Offshore licensing</title>
+  <g stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 27 27 17l19 10H8Z" />
+    <path d="M11 31h32M14 33v12M22 33v12M30 33v12M38 33v12M10 49h34" />
+    <path d="M15 54c2-2 4-2 6 0s4 2 6 0 4-2 6 0 4 2 6 0 4-2 6 0" />
+    <circle cx="47" cy="18" r="9" fill="white" />
+    <path d="M38 18h18M47 9c-2.5 2.5-3.5 5.5-3.5 9s1 6.5 3.5 9M47 9c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9" />
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Money transmitter license</title>
+  <g stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 54V12a3 3 0 0 1 3-3h23l10 10v10" />
+    <path d="M36 9v10h10M17 27h13M17 33h10" />
+    <circle cx="39" cy="43" r="12" fill="white" />
+    <path d="M39 37v12M36 39.5c.5-.7 1.3-1 2.4-1 1.5 0 2.4.7 2.4 1.8 0 2.6-4.8 1.2-4.8 3.7 0 1.1 1 1.8 2.5 1.8 1 0 1.9-.4 2.5-1.1" />
+    <path d="M17 44h7M21 41l3 3-3 3" />
+  </g>
+</svg>

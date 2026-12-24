@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 760" role="img" aria-labelledby="title desc">
+  <title id="title">Private wealth and family office services</title>
+  <desc id="desc">A family estate at the center of a connected framework for governance, succession, administration, and trusted advisers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8f6f0"/><stop offset="1" stop-color="#e9edf1"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c5a66d"/><stop offset="1" stop-color="#98733b"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#263244" flood-opacity=".10"/></filter>
+  </defs>
+  <rect width="1440" height="760" fill="url(#bg)"/>
+  <circle cx="1160" cy="120" r="190" fill="#fff" opacity=".38"/><circle cx="230" cy="650" r="240" fill="#fff" opacity=".34"/>
+  <g fill="none" stroke="#b89a63" stroke-width="2" opacity=".44"><path d="M720 380 390 210M720 380 1050 210M720 380 390 550M720 380 1050 550"/><circle cx="720" cy="380" r="250" stroke-dasharray="4 12"/></g>
+  <g filter="url(#shadow)">
+    <rect x="527" y="219" width="386" height="322" rx="24" fill="#fff"/>
+    <rect x="527" y="219" width="386" height="9" rx="4" fill="url(#gold)"/>
+    <text x="720" y="272" text-anchor="middle" fill="#98733b" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">PRIVATE WEALTH</text>
+    <path d="M636 367 720 302l84 65v91H636z" fill="#f6f2e9" stroke="#b89a63" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M615 369 720 286l105 83" fill="none" stroke="#98733b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="697" y="395" width="46" height="63" rx="4" fill="#d8c49c"/><rect x="654" y="389" width="25" height="25" rx="3" fill="#fff" stroke="#d2d4d8"/><rect x="761" y="389" width="25" height="25" rx="3" fill="#fff" stroke="#d2d4d8"/>
+    <path d="M621 480h198" stroke="#e4e0d6" stroke-width="2"/><text x="720" y="512" text-anchor="middle" fill="#4a4e56" font-family="Arial,sans-serif" font-size="15">A coordinated foundation for generations</text>
+  </g>
+  <g filter="url(#shadow)" font-family="Arial,sans-serif">
+    <g><rect x="126" y="136" width="330" height="148" rx="17" fill="#fff"/><circle cx="176" cy="188" r="24" fill="#f4eee1"/><path d="M164 188h24M176 176v24M166 200c6-7 14-7 20 0" fill="none" stroke="#98733b" stroke-width="2.5" stroke-linecap="round"/><text x="216" y="183" fill="#24262b" font-size="18" font-weight="700">Family governance</text><text x="216" y="211" fill="#747780" font-size="13">Structures, oversight and clear roles</text><text x="216" y="233" fill="#747780" font-size="13">for informed family decisions</text></g>
+    <g><rect x="984" y="136" width="330" height="148" rx="17" fill="#fff"/><circle cx="1034" cy="188" r="24" fill="#f4eee1"/><path d="M1024 195c6-4 14-4 20 0M1028 184a6 6 0 1 1 12 0M1021 203h26" fill="none" stroke="#98733b" stroke-width="2.5" stroke-linecap="round"/><text x="1074" y="183" fill="#24262b" font-size="18" font-weight="700">Succession planning</text><text x="1074" y="211" fill="#747780" font-size="13">Thoughtful continuity planning</text><text x="1074" y="233" fill="#747780" font-size="13">across generations</text></g>
+    <g><rect x="126" y="476" width="330" height="148" rx="17" fill="#fff"/><circle cx="176" cy="528" r="24" fill="#f4eee1"/><rect x="165" y="515" width="22" height="27" rx="2" fill="none" stroke="#98733b" stroke-width="2.5"/><path d="M170 522h12M170 528h12M170 534h8" stroke="#98733b" stroke-width="2" stroke-linecap="round"/><text x="216" y="523" fill="#24262b" font-size="18" font-weight="700">Family office support</text><text x="216" y="551" fill="#747780" font-size="13">Coordinated administration, records</text><text x="216" y="573" fill="#747780" font-size="13">and reporting</text></g>
+    <g><rect x="984" y="476" width="330" height="148" rx="17" fill="#fff"/><circle cx="1034" cy="528" r="24" fill="#f4eee1"/><circle cx="1028" cy="524" r="6" fill="none" stroke="#98733b" stroke-width="2.5"/><circle cx="1041" cy="524" r="6" fill="none" stroke="#98733b" stroke-width="2.5"/><path d="M1019 540c1-7 5-10 9-10M1035 530c5 0 9 3 10 10" fill="none" stroke="#98733b" stroke-width="2.5" stroke-linecap="round"/><text x="1074" y="523" fill="#24262b" font-size="18" font-weight="700">Trusted advisers</text><text x="1074" y="551" fill="#747780" font-size="13">Connected professional expertise</text><text x="1074" y="573" fill="#747780" font-size="13">across key jurisdictions</text></g>
+  </g>
+  <g fill="#c3a66f"><circle cx="485" cy="294" r="5"/><circle cx="955" cy="294" r="5"/><circle cx="485" cy="466" r="5"/><circle cx="955" cy="466" r="5"/></g>
+</svg>
