@@ -1989,7 +1989,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
             .standing-banner-section {
                 background-color: #2f3538;
                 background-image:
-                linear-gradient(90deg, rgba(25, 29, 32, 0.2) 0%, rgba(33, 38, 41, 0.1) 55%, rgba(25, 29, 32, 0.1) 100%),
+                linear-gradient(90deg, rgba(25, 29, 32, 0.75) 0%, rgba(33, 38, 41, 0.75) 55%, rgba(25, 29, 32, 0.75) 100%),
                 url("<?= $img; ?>/maintain-good-standing-simple-steps.png");
                 background-size: cover;
                 background-position: center;
@@ -2007,14 +2007,14 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                 line-height: 1.45;
                 letter-spacing: -0.015em;
                 /* text-shadow: 0 1px 10px rgba(0, 0, 0, 0.25); */
-                color: #000;
             }
 
             .standing-banner-pill {
-                background-color: rgba(215, 217, 218, 0.8);
+                background-color: rgba(215, 217, 218, 0.9);
                 backdrop-filter: blur(2px);
                 -webkit-backdrop-filter: blur(2px);
                 border-radius: 25px;
+                border: 1px solid #fff;
             }
 
             .standing-banner-copy {
@@ -2132,7 +2132,8 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
         </div>
         <style>
             .standing-steps-only{
-                background-color: #f1f2f6;
+                background-color: #fff;
+                 /* #f1f2f6; */
             }
 
             .standing-network-svg {
@@ -2190,82 +2191,84 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
             }
         </style>
     </section>
+    
+    <?php if( false ) {?>
+        <!-- Governance CTA Section (Bootstrap 5 + AOS) -->
+        <section class="governance-cta-section bg-white overflow-hidden pt-4 pt-lg-5" aria-labelledby="governance-cta-heading">
+            <div class="container">
+                <div class="row align-items-center g-4 g-lg-5">
+                    <!-- Left Content -->
+                    <div class="col-12 col-lg-6 pb-4 pb-lg-5" data-aos="fade-right" data-aos-duration="750">
+                        <h2 id="governance-cta-heading" class="governance-heading fw-semibold mb-3">
+                        Our Accounting & Tax Services
+                        </h2>
+                        <p class="governance-copy mb-2">
+                            Bring financial record coordination, reporting administrationand adviser communication into a clear process.
+                        </p>
+                        <p class="governance-copy mb-2">
+                            Partner with Devotion Global CSP to organize accounting information and coordinate tax administration across your operational territories.
+                        </p>
+                        <a href="#contact" class="btn governance-btn rounded-pill px-4 py-2 text-white">
+                            Speak with a CSP Advisor
+                        </a>
+                    </div>
 
-    <!-- Governance CTA Section (Bootstrap 5 + AOS) -->
-    <section class="governance-cta-section bg-white overflow-hidden pt-4 pt-lg-5" aria-labelledby="governance-cta-heading">
-        <div class="container">
-            <div class="row align-items-center g-4 g-lg-5">
-                <!-- Left Content -->
-                <div class="col-12 col-lg-6 pb-4 pb-lg-5" data-aos="fade-right" data-aos-duration="750">
-                    <h2 id="governance-cta-heading" class="governance-heading fw-semibold mb-3">
-                    Our Accounting & Tax Services
-                    </h2>
-                    <p class="governance-copy mb-2">
-                        Bring financial record coordination, reporting administrationand adviser communication into a clear process.
-                    </p>
-                    <p class="governance-copy mb-2">
-                        Partner with Devotion Global CSP to organize accounting information and coordinate tax administration across your operational territories.
-                    </p>
-                    <a href="#contact" class="btn governance-btn rounded-pill px-4 py-2 text-white">
-                        Speak with a CSP Advisor
-                    </a>
-                </div>
-
-                <!-- Right Illustration -->
-                <div class="col-12 col-lg-6 align-self-end" data-aos="fade-left" data-aos-duration="750" data-aos-delay="120">
-                    <div class="governance-media-wrap text-center text-lg-end">
-                    <img
-                        src="<?= $img; ?>/optimize-your-global-entity-today.png?v=0.0.1"
-                        alt="3D calculator, tax and accounting blocksand folders on a pedestal"
-                        class="img-fluid governance-img d-block ms-lg-auto"
-                    />
+                    <!-- Right Illustration -->
+                    <div class="col-12 col-lg-6 align-self-end" data-aos="fade-left" data-aos-duration="750" data-aos-delay="120">
+                        <div class="governance-media-wrap text-center text-lg-end">
+                        <img
+                            src="<?= $img; ?>/optimize-your-global-entity-today.png?v=0.0.1"
+                            alt="3D calculator, tax and accounting blocksand folders on a pedestal"
+                            class="img-fluid governance-img d-block ms-lg-auto"
+                        />
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
 
-        <style>
-            .governance-cta-section {
-                border-top: 1px solid rgba(168, 123, 40, 0.25);
-            }
+            <style>
+                .governance-cta-section {
+                    border-top: 1px solid rgba(168, 123, 40, 0.25);
+                }
 
-            .governance-heading {
-                font-size: clamp(1.75rem, 3.1vw, 2.65rem);
-                line-height: 1.2;
-                letter-spacing: -0.015em;
-                color: #16181a;
-            }
+                .governance-heading {
+                    font-size: clamp(1.75rem, 3.1vw, 2.65rem);
+                    line-height: 1.2;
+                    letter-spacing: -0.015em;
+                    color: #16181a;
+                }
 
-            .governance-copy {
-                font-size: clamp(1rem, 1.35vw, 1.22rem);
-                line-height: 1.55;
-                color: #8c9196;
-                font-weight: 400;
-            }
+                .governance-copy {
+                    font-size: clamp(1rem, 1.35vw, 1.22rem);
+                    line-height: 1.55;
+                    color: #8c9196;
+                    font-weight: 400;
+                }
 
-            .governance-btn {
-                background-color: #a87c29;
-                border-color: #a87c29;
-                font-size: 0.95rem;
-                font-weight: 500;
-                transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
-            }
+                .governance-btn {
+                    background-color: #a87c29;
+                    border-color: #a87c29;
+                    font-size: 0.95rem;
+                    font-weight: 500;
+                    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+                }
 
-            .governance-btn:hover,
-            .governance-btn:focus-visible {
-                background-color: #8f671e;
-                border-color: #8f671e;
-                color: #ffffff;
-                transform: translateY(-1px);
-            }
+                .governance-btn:hover,
+                .governance-btn:focus-visible {
+                    background-color: #8f671e;
+                    border-color: #8f671e;
+                    color: #ffffff;
+                    transform: translateY(-1px);
+                }
 
-            .governance-img {
-                max-height: 410px;
-                width: auto;
-                object-fit: contain;
-            }
-        </style>
-    </section>
+                .governance-img {
+                    max-height: 410px;
+                    width: auto;
+                    object-fit: contain;
+                }
+            </style>
+        </section>
+    <?php }?>
 
     <section class="mu-cta-sec" id="mu-cta-sec" aria-labelledby="mu-cta-title">
         <style>
@@ -2283,7 +2286,7 @@ $obj = BASE_URL . BASE_FOLDER . '/assets/images/objects';
                 padding: clamp(48px, 6vw, 84px) 0;
                 background-color: #2f3538;
                 background-image:
-                linear-gradient(90deg, rgba(25, 29, 32, 0.1) 0%, rgba(33, 38, 41, 0.05) 55%, rgba(25, 29, 32, 0.05) 100%),
+                linear-gradient(90deg, rgba(25, 29, 32, 0.05) 0%, rgba(33, 38, 41, 0.05) 55%, rgba(25, 29, 32, 0.05) 100%),
                 url("<?= $img; ?>/optimize-your-global-entity-governance-today.png");
                 background-size: cover;
                 background-position: center;
